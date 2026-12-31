@@ -8,7 +8,11 @@ A news crossword engine that learns how much a reader can solve. It builds a **9
 
 The goal is **five or six correct answers per reader**. The player keeps trying until it exhausts the clues or reaches its consecutive miss limit.
 
-[One-page explanation](reports/official/Pressgrid_One_Page.pdf) · [Improvement log](reports/official/improvement_log.json) · [Historical results](reports/official/evaluation.json)
+[One-page pitch (PDF)](Pressgrid_Pitch_Sandeep_Bhajantri.pdf) · [Improvement log](reports/official/improvement_log.json) · [Historical results](reports/official/evaluation.json)
+
+## Project pitch
+
+[Read the one-page Pressgrid pitch](Pressgrid_Pitch_Sandeep_Bhajantri.pdf) for the real clue example, reader behaviour, five learning rounds, design choices, historical evidence and limitations. The pitch labels the December games as retests and the separate final run as pending at the time it was written.
 
 ## Run the app
 
