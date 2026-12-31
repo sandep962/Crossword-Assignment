@@ -1,0 +1,23 @@
+{
+  "frozen": "2026-12-31T19:30:27.562629+05:30",
+  "archive": "aaa2481f159d702dd21e5eeed65af278653b4fb529c278263adf9c8a51a12f6a",
+  "files": {
+    "player.py": "cdbbd309152c6a236357940218553e1097f7ef5d1ea27f15ce562767ded93765",
+    "referee.py": "a22fc39695b12bb11bc07733cbae7b952d07324f5fbeac1c9c9be4c497338a0b",
+    "creator.py": "ad0ca7a35c6a609d198de3619dc7302ca24b1a1311c2d13b403176a84ee503f4",
+    "run.py": "883092cdc7c614eb1b4b049aa9bc27c345d8bd82fb98d563a15d7729f3c8d182",
+    "splits.json": "41a61bb161e1217e9db805449fa95a099022b6796075031ec5f52dfecac5ce51",
+    "check_puzzle.py": "f58904bcb1d9f8ab0527a071b03c24d5f310ffdf72af5cc2318b51d5abd18d1b",
+    "collect_news.py": "e3ea1f0c19099ccb8b76c7723674ca00de9499f485d7f18a39fe996ddf39dfde",
+    "reports/official/frozen_creator.json": "5b1857795d1ee4e427d7ffcc30604378bd679cd4512f35787dc89850a8903f16",
+    "reports/official/improvement_log.json": "859efad1989fcf9bd463ab9791479955794a75333bf7afea81efb1950816866e"
+  },
+  "dates": [
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+  ],
+  "submission": "2027-01-03",
+  "policy": "One selection and one play per reader per date. No score-dependent changes. December 31 collected and audited previously. No prior gameplay found.",
+  "dec31": "5b12a719202889587f750d62b0b9d14bfa6eccc0c89e4f9c76b47cd1e4071ff6"
+}

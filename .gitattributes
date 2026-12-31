@@ -5,3 +5,7 @@ splits.json -text
 *.png binary
 *.pdf binary
 creator.py -text
+
+reports/official/frozen_creator.json -text
+reports/official/improvement_log.json -text
+submission/** -text

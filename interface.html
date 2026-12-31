@@ -92,7 +92,7 @@ button:disabled{opacity:.55;cursor:wait}
 </section>
 <div id="game">
 <div class="line intro"><h1 id="heading">December retest</h1><div class="actions"><select id="day" aria-label="Puzzle date"></select><button id="download">↓ Save selected JSON</button><button class="primary" id="bundle">↓ Save all 3 JSONs (ZIP)</button></div></div>
-<div class="brief"><strong>Creator</strong> · One day of news, eight connected answers. December 31–January 2 are reserved for January 3. <strong>Player</strong> · Choose a reader and press Replay to watch the recorded guesses. Only correct guesses fill the grid.</div>
+<div class="brief"><a href="#proof" id="proofLink">Verify results</a> · <strong>Creator</strong> · One day of news, eight connected answers. <span id="reservation">December 31–January 2 are reserved for January 3.</span> <strong>Player</strong> · Choose a reader and press Replay to watch the recorded guesses. Only correct guesses fill the grid.</div>
 <div id="totals" role="status"></div><div class="columns">
 <div>
 <div id="robot"><div class="actions"><select id="persona" aria-label="Reader"></select><button id="start" class="primary">▶ Replay</button><button id="step">Step →</button><button id="all">Watch all 3</button></div><div id="result" role="status"></div></div>
@@ -197,7 +197,7 @@ function init(nextMode,keepSequence=false){
  $('sources').replaceChildren();
  $('sources').parentElement.open=false;
  puzzle=exploring?extra:data.puzzles[$('day').selectedIndex];
- $('heading').textContent=exploring?puzzle.news_date:'December retest';
+ $('heading').textContent=exploring?puzzle.news_date:(data.evidence?'Final puzzles':'December retest');
  $('download').textContent=exploring?(data.calendar?'↓ Save puzzle JSON':'↓ Save generated JSON'):'↓ Save selected JSON';
  state=empty();
  turn=misses=hits=0;
@@ -356,11 +356,42 @@ for(const arm of ['baseline','trained']){
  node('p',(arm==='trained'?'Trained':'Baseline')+' · '+v.hits.reduce((a,b)=>a+b,0)+' of '+ev.days.length*3+' plays in range · '+percent(v.target),panel);
  node('div','',node('div','',panel,'bar')).style.width=percent(v.target);
 }
-node('p','Same daily layouts available to both policies. These dates were previously evaluated. The December puzzles below are a retest.',panel);
+if(!data.evidence)node('p','Same daily layouts available to both policies. These dates were previously evaluated. The December puzzles below are a retest.',panel);
 table(['Date',...names],data.puzzles.map(p=>[p.news_date,...readers.map(id=>p.plays.find(t=>t.persona===id).words_solved)]));
 const scores=data.puzzles.flatMap(p=>p.plays.map(t=>t.words_solved));
 node('p',scores.filter(n=>n===5||n===6).length+' of '+scores.length+' plays reached the 5–6 target.',panel);
 node('button','↓ Save evaluation JSON',panel).onclick=()=>download('evaluation.json',ev);
+const proof=node('section','',panel);
+proof.id='proof';
+proof.style.margin='30px auto';
+node('h2','Verify results',proof);
+node('p','The creator, player and learned counts were frozen on 31 December 2026 at 19:30 IST. The three reserved dates are '+data.freeze.dates.join(', ')+'. December 31 was cached and audited in advance. No prior gameplay was found.',proof);
+const repo='https://github.com/sandep962/Crossword-Assignment/';
+function evidenceLink(label,path){
+ const link=node('a',label,node('p','',proof));
+ link.href=repo+path;
+ link.target='_blank';
+ link.rel='noopener noreferrer';
+}
+evidenceLink('View freeze history on GitHub','commits/main/freeze.json');
+evidenceLink('Inspect all five training updates','blob/main/reports/official/improvement_log.json');
+node('button','↓ Save frozen hashes',proof).onclick=()=>download('freeze.json',data.freeze);
+if(data.evidence){
+ $('watch').textContent='Final puzzles';
+ $('reservation').textContent='Single final run for January 3.';
+ node('p','Saved scores and source records are available for each puzzle. Run python proof.py from the repository to verify the files.',proof);
+ evidenceLink('View final files and article sources','tree/main/submission');
+ node('button','↓ Save final evidence',proof).onclick=()=>download('evidence.json',data.evidence);
+}else{
+ node('p','Final run pending. The December 28–30 scores are retests. Run python proof.py in the repository to check the frozen files.',proof);
+}
+node('p','Hashes verify file integrity. They cannot establish that a puzzle was never played elsewhere.',proof);
+function showProof(){
+ init('learn');
+ proof.scrollIntoView();
+}
+$('proofLink').onclick=showProof;
 init('watch');
+if(location.hash==='#proof')showProof();
 </script></html>
 

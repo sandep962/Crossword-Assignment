@@ -15,10 +15,12 @@ import check_puzzle
 ROOT = Path(__file__).resolve().parent
 
 def build(source, output):
+    submitted = (ROOT/'submission/evidence.json').exists() and source == ROOT/'reports/official'
+    folder = ROOT/'submission' if submitted else source
     puzzles = []
     for i in range(1,4):
         name = f'final-{i}.json'
-        path = source/name
+        path = folder/name
         puzzle = json.loads(path.read_text(encoding='utf8'))
         errors = check_puzzle.check(puzzle)
         if errors or puzzle['puzzle_id']!=name[:-5]:
@@ -28,8 +30,11 @@ def build(source, output):
     with zipfile.ZipFile(bundle, 'w', zipfile.ZIP_DEFLATED) as archive:
         for puzzle in puzzles:
             name = puzzle['puzzle_id']+'.json'
-            archive.writestr(name, (source/name).read_bytes())
+            archive.writestr(name, (folder/name).read_bytes())
     data = dict(puzzles=puzzles, archive=base64.b64encode(bundle.getvalue()).decode('ascii'))
+    data['freeze'] = json.loads((ROOT/'freeze.json').read_text())
+    if submitted:
+        data['evidence'] = json.loads((folder/'evidence.json').read_text())
     for key in ('evaluation','improvement_log'):
         data[key] = json.loads((source/(key+'.json')).read_text(encoding='utf8'))
     if output.name == 'docs':
@@ -40,8 +45,9 @@ def build(source, output):
                     entry = json.loads(path.read_text(encoding='utf8'))
                     entry['puzzle_id'] = 'archive-'+entry['news_date']
                     calendar[entry['news_date']] = entry
-        for puzzle in puzzles:
-            calendar[puzzle['news_date']] = puzzle
+        for path in sorted((ROOT/'reports/official').glob('final-*.json')):
+            entry = json.loads(path.read_text())
+            calendar[entry['news_date']] = entry
         if len(calendar)!=91 or max(calendar)!='2026-12-30':
             raise ValueError('Unexpected archive dates')
         data['calendar'] = calendar

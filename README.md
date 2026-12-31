@@ -130,3 +130,7 @@ python check_puzzle.py reports/official/final-1.json reports/official/final-2.js
 ~~~
 
 With the original cache, `python verify.py --live` also matches source excerpts and replays all archived October and December experiment guesses. The supplied sample is fictional and used only as a format fixture.
+
+## Verify the run
+
+[Open the evidence panel](https://sandep962.github.io/Crossword-Assignment/#proof). Run **python proof.py** to compare the repository with [the frozen hashes](freeze.json). After publication the same command checks the final JSON files, scores and source metadata. The freeze history records the declared dates and file identities before the run.
