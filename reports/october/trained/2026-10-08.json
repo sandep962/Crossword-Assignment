@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-08",
+  "news_date": "2026-10-08",
+  "grid": [
+    "#####B#C#",
+    "###S#L#H#",
+    "C##A#A#I#",
+    "ARCTIC#T#",
+    "N##E#KHAN",
+    "A##N###L#",
+    "D#ADVISER",
+    "A##R#####",
+    "#CHANDRA#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "BLACK",
+      "clue": "India, Liberia Condemn Attacks on Shipping and Seafarers in Gulf, ___ Sea",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India, Liberia Condemn Attacks on Shipping and Seafarers in Gulf, Black Sea",
+        "url": "https://newsonair.gov.in/india-liberia-condemn-attacks-on-shipping-and-seafarers-in-gulf-black-sea/",
+        "published_date": "2026-10-08"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 8,
+      "direction": "down",
+      "answer": "CHITALE",
+      "clue": "Manush Shah-Diya ___ create history; become first Indian mixed doubles pair to \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "Manush Shah-Diya Chitale create history; become first Indian mixed doubles pair to reach WTT Grand Smash semifinals",
+        "url": "https://newsonair.gov.in/manush-shah-diya-chitale-create-history-become-first-indian-mixed-doubles-pair-to-reach-wtt-grand-smash-semifinals/",
+        "published_date": "2026-10-08"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 4,
+      "direction": "down",
+      "answer": "SATENDRA",
+      "clue": "L Murugan Meets Para-Swimmer ___ Singh Lohiya",
+      "topic": "sports",
+      "source": {
+        "title": "L Murugan Meets Para-Swimmer Satendra Singh Lohiya",
+        "url": "https://newsonair.gov.in/l-murugan-meets-para-swimmer-satendra-singh-lohiya/",
+        "published_date": "2026-10-08"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 1,
+      "direction": "down",
+      "answer": "CANADA",
+      "clue": "with ___ adding $51,564 from 2,435 tickets.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ranabaali USA Box Office Advance Sales (8 Days To Go): Only 2.7% Of Final Pre-Sales Of Vijay Deverakonda\u2019s Last Premiere!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1310852",
+        "published_date": "2026-10-08"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "ARCTIC",
+      "clue": "Badminton: PV Sindhu sails into Women\u2019s Singles quarterfinal of ___ Open",
+      "topic": "sports",
+      "source": {
+        "title": "Badminton: PV Sindhu sails into Women\u2019s Singles quarterfinal of Arctic Open",
+        "url": "https://newsonair.gov.in/badminton-pv-sindhu-sails-into-womens-singles-quarterfinal-of-arctic-open/",
+        "published_date": "2026-10-08"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 5,
+      "col": 6,
+      "direction": "across",
+      "answer": "KHAN",
+      "clue": "The friendship between the well-known writer Jeffrey Archer and former India captain, Mansur Ali ___ Pataudi",
+      "topic": "sports",
+      "source": {
+        "title": "A writer, a cricketer and a friendship that lasted nearly 50 years",
+        "url": "https://www.siasat.com/a-writer-a-cricketer-and-a-friendship-that-lasted-nearly-50-years-3554371/",
+        "published_date": "2026-10-08"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 3,
+      "direction": "across",
+      "answer": "ADVISER",
+      "clue": "Principal Scientific ___ to the Government Professor Ajay Kumar Sood was present on the occasion.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MNRE Organises Event to Mark World Hydrogen and Fuel Cell Day in New Delhi",
+        "url": "https://newsonair.gov.in/mnre-organises-event-to-mark-world-hydrogen-and-fuel-cell-day-in-new-delhi/",
+        "published_date": "2026-10-08"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "CHANDRA",
+      "clue": "India Aims for 10% Share of Global 6G Patents and Standards: ___ Sekhar Pemmasani",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India Aims for 10% Share of Global 6G Patents and Standards: Chandra Sekhar Pemmasani",
+        "url": "https://newsonair.gov.in/india-aims-for-10-share-of-global-6g-patents-and-standards-chandra-sekhar-pemmasani/",
+        "published_date": "2026-10-08"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CHITALE"
+        },
+        {
+          "word": "8A",
+          "guess": "CHANDRA"
+        },
+        {
+          "word": "3D",
+          "guess": "SATENDRA"
+        },
+        {
+          "word": "5A",
+          "guess": "ARCTIC"
+        },
+        {
+          "word": "1D",
+          "guess": "BLACK"
+        },
+        {
+          "word": "6A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CHITALE"
+        },
+        {
+          "word": "8A",
+          "guess": "CHANDRA"
+        },
+        {
+          "word": "3D",
+          "guess": "SATENDRA"
+        },
+        {
+          "word": "5A",
+          "guess": "ARCTIC"
+        },
+        {
+          "word": "1D",
+          "guess": "BLACK"
+        },
+        {
+          "word": "4D",
+          "guess": "CANADA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CHITALE"
+        },
+        {
+          "word": "7A",
+          "guess": "ADVISER"
+        },
+        {
+          "word": "8A",
+          "guess": "CHANDRA"
+        },
+        {
+          "word": "3D",
+          "guess": "SATENDRA"
+        },
+        {
+          "word": "5A",
+          "guess": "ARCTIC"
+        },
+        {
+          "word": "1D",
+          "guess": "BLACK"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

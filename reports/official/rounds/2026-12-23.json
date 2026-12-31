@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "rounds/2026-12-23",
+  "news_date": "2026-12-23",
+  "grid": [
+    "KOLLI####",
+    "A#####A##",
+    "R#P#V#H##",
+    "TERRITORY",
+    "I#A#R#B#O",
+    "K#SHAMI#U",
+    "##I#T#L#T",
+    "##D###A#H",
+    "##H###M##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "KOLLI",
+      "clue": "Directed by Bobby ___, the film also stars Anaswara Rajan and Nivetha Pethuraj.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kaaka North America Box Office (24 Days To Go): Chiranjeevi\u2019s Film Sells 3,000+ Tickets, Off To An Impressive Start!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1330754",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "KARTIK",
+      "clue": "starring ___ Aaryan and Kriti Sanon.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: Laxman Utekar Crosses The 1200 Crore Mark Worldwide In His Bollywood Career With Eetha!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1330828",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 7,
+      "direction": "down",
+      "answer": "AHOBILAM",
+      "clue": "while ___ in Andhra Pradesh was selected for its Upgrade Programme.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India improves its ranking by climbing nine places to 31st in Travel and Tourism Development Index 2026",
+        "url": "https://newsonair.gov.in/india-improves-its-ranking-by-climbing-nine-places-to-31st-in-travel-and-tourism-development-index-2026/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 3,
+      "direction": "down",
+      "answer": "PRASIDH",
+      "clue": "___ Krishna, Arshdeep Singh, Mohammed Siraj, Gurnoor Brar and Kuldeep Yadav.",
+      "topic": "sports",
+      "source": {
+        "title": "Men\u2019s squad for three-match ODI series against Zimbabwe announced;\u00a0 Shreyas Iyer\u00a0 to lead the side",
+        "url": "https://newsonair.gov.in/mens-squad-for-three-match-odi-series-against-zimbabwe-announced-shreyas-iyer-to-lead-the-side/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 5,
+      "direction": "down",
+      "answer": "VIRAT",
+      "clue": "Captain Shubman Gill and ___ Kohli have retained the top two positions in the rankings.",
+      "topic": "sports",
+      "source": {
+        "title": "Gill & Kohli retain top two spots; Rohit Sharma climbs to fourth in ICC Men\u2019s ODI batting rankings",
+        "url": "https://newsonair.gov.in/rohit-sharma-reaches-fourth-spot-in-icc-mens-odi-batting-ranking/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "TERRITORY",
+      "clue": "Parliament has passed the National Capital ___ of Delhi Laws (Special Provisions) Second (Amendment) Bill",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Parliament passes bill protecting\u00a0 Delhi slums, unauthorised structures  from punitive action",
+        "url": "https://newsonair.gov.in/key-bills-listed-for-consideration-and-passage-today-in-both-houses-of-parliament/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "answer": "YOUTH",
+      "clue": "Jammu and Kashmir bags 10 medals at 8th Khelo India ___ Games 2026",
+      "topic": "sports",
+      "source": {
+        "title": "Jammu and Kashmir bags 10 medals at 8th Khelo India Youth Games 2026",
+        "url": "https://newsonair.gov.in/jammu-and-kashmir-bags-10-medals-at-8th-khelo-india-youth-games-2026/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 3,
+      "direction": "across",
+      "answer": "SHAMI",
+      "clue": "Will decide when time comes: Md ___ on joining politics",
+      "topic": "sports",
+      "source": {
+        "title": "Will decide when time comes: Md Shami on joining politics",
+        "url": "https://www.siasat.com/will-decide-when-time-comes-md-shami-on-joining-politics-3606830/",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "VIRAT"
+        },
+        {
+          "word": "7A",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "6D",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "3D",
+          "guess": "PRASIDH"
+        },
+        {
+          "word": "1A",
+          "guess": "AMONG"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "1A",
+          "guess": "KOLLI"
+        },
+        {
+          "word": "6D",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "1D",
+          "guess": "KARTIK"
+        },
+        {
+          "word": "2D",
+          "guess": "RANKINGS"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "TERRITORY"
+        },
+        {
+          "word": "7A",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "6D",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "2D",
+          "guess": "AHOBILAM"
+        },
+        {
+          "word": "1A",
+          "guess": "UNDER"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

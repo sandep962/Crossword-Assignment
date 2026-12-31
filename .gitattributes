@@ -1,0 +1,7 @@
+* text=auto eol=lf
+check_puzzle.py -text
+sample_puzzle.json -text
+splits.json -text
+*.png binary
+*.pdf binary
+creator.py -text

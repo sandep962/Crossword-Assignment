@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-11",
+  "news_date": "2026-12-11",
+  "grid": [
+    "R##H#P###",
+    "O#CYCLONE",
+    "M##D#O#E#",
+    "A#WEST#P#",
+    "N##R###A#",
+    "I##A###L#",
+    "ARABIA###",
+    "N##A#####",
+    "#REDDY###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "ROMANIAN",
+      "clue": "A parliamentary delegation from Romania, led by President of ___ Senate",
+      "topic": "current_affairs",
+      "source": {
+        "title": "2028 to be celebrated as India-Romania Year of Innovation, says President Murmu",
+        "url": "https://newsonair.gov.in/2028-to-be-celebrated-as-india-romania-year-of-innovation-says-president-murmu/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "HYDERABAD",
+      "clue": "Khelo India Youth Games 2026 begins with grand ceremony in ___",
+      "topic": "sports",
+      "source": {
+        "title": "Khelo India Youth Games 2026 begins with\u00a0 grand ceremony in Hyderabad",
+        "url": "https://newsonair.gov.in/khelo-india-youth-games-2026-begins-with-grand-ceremony-in-hyderabad/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "PLOT",
+      "clue": "But The ___ Forgets To Take Itself Seriously!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Itllu Arjuna Movie Review: Aniesh & Anaswara Rajan\u2019s Chemistry Is Cute, But The Plot Forgets To Take Itself Seriously!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1326957",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 2,
+      "col": 3,
+      "direction": "across",
+      "answer": "CYCLONE",
+      "clue": "___ Kanni weakens; Maldives to resume suspended flights gradually",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cyclone Kanni weakens; Maldives to resume suspended flights gradually",
+        "url": "https://newsonair.gov.in/cyclone-kanni-weakens-maldives-to-resume-suspended-flights-gradually/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 2,
+      "col": 8,
+      "direction": "down",
+      "answer": "NEPAL",
+      "clue": "The hosts began their campaign with victories over the Maldives, Bangladesh and ___ before defeating Bhutan.",
+      "topic": "sports",
+      "source": {
+        "title": "India clinches seventh SABA Championship title with 121-64 win over Bhutan",
+        "url": "https://newsonair.gov.in/india-clinches-seventh-saba-championship-title-with-121-64-win-over-bhutan/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "WEST",
+      "clue": "Psalm ___, Sam Richardson, James Austin Johnson, Lily James, and Keke Palmer.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Angry Birds Movie 3 North America Box Office: How Much Does It Need To Push The Franchise Past $200 Million?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1327109",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "ARABIA",
+      "clue": "India and Saudi ___ discuss Haj management and facilitation of Indian pilgrims",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India and Saudi Arabia discuss Haj management and\u00a0 facilitation of Indian\u00a0 pilgrims",
+        "url": "https://newsonair.gov.in/india-and-saudi-arabia-discuss-haj-management-and-facilitation-of-indian-pilgrims/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "REDDY",
+      "clue": "Telangana working to help athletes win Olympic medals: CM ___",
+      "topic": "sports",
+      "source": {
+        "title": "Telangana working to help athletes win Olympic medals: CM Reddy",
+        "url": "https://www.siasat.com/telangana-working-to-help-athletes-win-olympic-medals-cm-reddy-3598689/",
+        "published_date": "2026-12-11"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "7A",
+          "guess": "ARABIA"
+        },
+        {
+          "word": "4A",
+          "guess": "CYCLONE"
+        },
+        {
+          "word": "3D",
+          "guess": "PLOT"
+        },
+        {
+          "word": "2D",
+          "guess": "HYDERABAD"
+        },
+        {
+          "word": "8A",
+          "guess": "REDDY"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ARABIA"
+        },
+        {
+          "word": "6A",
+          "guess": "WEST"
+        },
+        {
+          "word": "3D",
+          "guess": "PLOT"
+        },
+        {
+          "word": "4A",
+          "guess": "CYCLONE"
+        },
+        {
+          "word": "2D",
+          "guess": "HYDERABAD"
+        },
+        {
+          "word": "8A",
+          "guess": "REDDY"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ARABIA"
+        },
+        {
+          "word": "1D",
+          "guess": "ROMANIAN"
+        },
+        {
+          "word": "4A",
+          "guess": "CYCLONE"
+        },
+        {
+          "word": "3D",
+          "guess": "PLOT"
+        },
+        {
+          "word": "2D",
+          "guess": "HYDERABAD"
+        },
+        {
+          "word": "8A",
+          "guess": "REDDY"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

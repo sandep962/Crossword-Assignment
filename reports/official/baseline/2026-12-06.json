@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline/2026-12-06",
+  "news_date": "2026-12-06",
+  "grid": [
+    "##B##Q###",
+    "##A#WILDE",
+    "C#D##L###",
+    "HIMALAYAN",
+    "R#I#####I",
+    "I#N##WEST",
+    "S#T#####I",
+    "#CONGRESS",
+    "##N#####H"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "BADMINTON",
+      "clue": "___: Isharani Baruah clinches women\u2019s singles title at Guwahati Masters",
+      "topic": "sports",
+      "source": {
+        "title": "Badminton: Isharani Baruah clinches women\u2019s singles title at Guwahati Masters",
+        "url": "https://newsonair.gov.in/badminton-isharani-baruah-clinches-womens-singles-title-at-guwahati-masters/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "QILA",
+      "clue": "PM Modi to inaugurate India Biennale 2026 at Purana ___ in New Delhi on Dec 7",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi to inaugurate India Biennale 2026 at Purana Qila in New Delhi on Dec 7",
+        "url": "https://newsonair.gov.in/pm-modi-to-inaugurate-india-biennale-2026-at-purana-qila-in-new-delhi-on-dec-7/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 5,
+      "direction": "across",
+      "answer": "WILDE",
+      "clue": "Pedro Pascal and Olivia ___ starrer movie luckily has a modest budget.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Behemoth Box Office: Pedro Pascal\u2019s Film Has A Massive Mountain To Climb To Break Even After A Weak Opening",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1325801",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 1,
+      "direction": "down",
+      "answer": "CHRIS",
+      "clue": "Joe and Anthony Russo are directing, and ___ Evans is returning as Steve Rogers.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday: Did Marvel Just Tease The Eternals\u2019 Presence? The Latest Sienna Spiro Hint Makes Sense",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1325812",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "HIMALAYAN",
+      "clue": "giving a major boost to weather forecasting and observation capabilities in the ___ region.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India\u2019s first advanced Microwave Radiometer inaugurated in Jammu to strengthen weather forecasting",
+        "url": "https://newsonair.gov.in/indias-first-advanced-microwave-radiometer-inaugurated-in-jammu-to-strengthen-weather-forecasting/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "answer": "NITISH",
+      "clue": "All-rounder ___ Kumar Reddy will also be an important player for the side.",
+      "topic": "sports",
+      "source": {
+        "title": "Cricket: Baroda to take on Andhra Pradesh in final of Syed Mushtaq Ali Trophy 2026 today",
+        "url": "https://newsonair.gov.in/cricket-baroda-to-take-on-andhra-pradesh-in-final-of-syed-mushtaq-ali-trophy-2026-today/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 6,
+      "direction": "across",
+      "answer": "WEST",
+      "clue": "One killed, 28 injured in clashes over control of Somalia\u2019s South ___ State",
+      "topic": "current_affairs",
+      "source": {
+        "title": "One killed, 28 injured in clashes over control of Somalia\u2019s South West State",
+        "url": "https://newsonair.gov.in/one-killed-28-injured-in-clashes-over-control-of-somalias-south-west-state/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 2,
+      "direction": "across",
+      "answer": "CONGRESS",
+      "clue": "Prime Minister Modi criticised the ___ and its allies",
+      "topic": "current_affairs",
+      "source": {
+        "title": "No previous Centre government did as much to promote Tamil culture as NDA: PM Modi in Madurai",
+        "url": "https://newsonair.gov.in/no-previous-centre-government-did-as-much-to-promote-tamil-culture-as-nda-pm-modi-in-madurai/",
+        "published_date": "2026-12-06"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "QILA"
+        },
+        {
+          "word": "6D",
+          "guess": "NITISH"
+        },
+        {
+          "word": "7A",
+          "guess": "WEST"
+        },
+        {
+          "word": "1D",
+          "guess": "BADMINTON"
+        },
+        {
+          "word": "4D",
+          "guess": "UNDER"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "CHRIS"
+        },
+        {
+          "word": "3A",
+          "guess": "WILDE"
+        },
+        {
+          "word": "2D",
+          "guess": "QILA"
+        },
+        {
+          "word": "7A",
+          "guess": "WEST"
+        },
+        {
+          "word": "1D",
+          "guess": "BADMINTON"
+        },
+        {
+          "word": "8A",
+          "guess": "DOMESTIC"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "QILA"
+        },
+        {
+          "word": "5A",
+          "guess": "HIMALAYAN"
+        },
+        {
+          "word": "8A",
+          "guess": "CONGRESS"
+        },
+        {
+          "word": "1D",
+          "guess": "BADMINTON"
+        },
+        {
+          "word": "7A",
+          "guess": "WEST"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

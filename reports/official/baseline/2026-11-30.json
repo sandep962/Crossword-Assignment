@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-11-30",
+  "news_date": "2026-11-30",
+  "grid": [
+    "B#DARYL##",
+    "U#A######",
+    "M#V####S#",
+    "REINVENTS",
+    "A#S#I##O#",
+    "H###K##N#",
+    "#CONSUMER",
+    "####I####",
+    "COURT####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "BUMRAH",
+      "clue": "___ far better than any fast bowler in modern game: Richard Hadlee",
+      "topic": "sports",
+      "source": {
+        "title": "Bumrah far better than any fast bowler in modern game: Richard Hadlee",
+        "url": "https://www.siasat.com/bumrah-far-better-than-any-fast-bowler-in-modern-game-richard-hadlee-3589943/",
+        "published_date": "2026-11-30"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 3,
+      "direction": "across",
+      "answer": "DARYL",
+      "clue": "Rachin Ravindra scored 120, while ___ Mitchell remained unbeaten on 76.",
+      "topic": "sports",
+      "source": {
+        "title": "Men\u2019s Cricket, India need 303 more runs with nine wickets in hands to win second Test against Hosts New Zealand; Rain threatens play on Day five tomorrow",
+        "url": "https://newsonair.gov.in/mens-cricket-india-need-303-more-runs-with-nine-wickets-in-hands-to-win-second-test-against-hosts-new-zealand-rain-threatens-play-on-day-five-tomorrow/",
+        "published_date": "2026-11-30"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "DAVIS",
+      "clue": "Italy beat Spain to clinch fourth consecutive ___ Cup crown in Bologna",
+      "topic": "sports",
+      "source": {
+        "title": "Italy beat Spain to clinch fourth consecutive Davis Cup crown in Bologna",
+        "url": "https://newsonair.gov.in/italy-beat-spain-to-clinch-fourth-consecutive-davis-cup-crown-in-bologna/",
+        "published_date": "2026-11-30"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 8,
+      "direction": "down",
+      "answer": "STONE",
+      "clue": "Marvel: Who Was The Asgardian After The Soul ___ Before Thanos?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Marvel: Who Was The Asgardian After The Soul Stone Before Thanos? Know About The Dark MCU Theory",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1324063",
+        "published_date": "2026-11-30"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "REINVENTS",
+      "clue": "Gunmaaster G9: 5 Ways Genelia Deshmukh ___ Her On-Screen Image Now",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eetha: Shraddha Kapoor\u2019s First Pune Show Sells Out In Just 30 Minutes Amid Growing Buzz",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1324158",
+        "published_date": "2026-11-30"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 5,
+      "direction": "down",
+      "answer": "VIKSIT",
+      "clue": "while its ___ Bharat 2047 goal is increasingly backed by partnerships in trade",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India strengthening its position as rising global economic power and influential strategic player: Report",
+        "url": "https://newsonair.gov.in/india-strengthening-its-position-as-rising-global-economic-power-and-influential-strategic-player-report/",
+        "published_date": "2026-11-30"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 2,
+      "direction": "across",
+      "answer": "CONSUMER",
+      "clue": "Mr Verma has resigned as Minister of State in the Ministry of ___ Affairs",
+      "topic": "current_affairs",
+      "source": {
+        "title": "President Murmu accepts resignation of B L Verma from Union Council of Ministers with immediate effect",
+        "url": "https://newsonair.gov.in/president-murmu-accepts-resignation-of-b-l-verma-from-union-council-of-ministers-with-immediate-effect/",
+        "published_date": "2026-11-30"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "COURT",
+      "clue": "Supreme ___ asks Centre, States to consider complete ban on retail acid sales",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Supreme Court asks Centre, States to consider complete ban on retail acid sales",
+        "url": "https://newsonair.gov.in/supreme-court-asks-centre-states-to-consider-complete-ban-on-retail-acid-sales/",
+        "published_date": "2026-11-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "DARYL"
+        },
+        {
+          "word": "2D",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "3D",
+          "guess": "STONE"
+        },
+        {
+          "word": "7A",
+          "guess": "COURT"
+        },
+        {
+          "word": "1D",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "REINVENTS"
+        },
+        {
+          "word": "2D",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "3D",
+          "guess": "STONE"
+        },
+        {
+          "word": "7A",
+          "guess": "COURT"
+        },
+        {
+          "word": "1D",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "6A",
+          "guess": "TIMOTHEE"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "3D",
+          "guess": "STONE"
+        },
+        {
+          "word": "5D",
+          "guess": "VIKSIT"
+        },
+        {
+          "word": "7A",
+          "guess": "COURT"
+        },
+        {
+          "word": "6A",
+          "guess": "CONSUMER"
+        },
+        {
+          "word": "1D",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

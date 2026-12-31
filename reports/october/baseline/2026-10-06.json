@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-10-06",
+  "news_date": "2026-10-06",
+  "grid": [
+    "MEMBERS#W",
+    "##I###C#E",
+    "##K#S#H#S",
+    "#MANPREET",
+    "####E#M##",
+    "##A#A#E##",
+    "#PRAKASH#",
+    "##M#E####",
+    "##Y#R####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "MEMBERS",
+      "clue": "it received information from the Delhi Police that a delegation of ___ of Parliament",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Election Commission says no political party sought appointment to meet Commission till 4 PM",
+        "url": "https://newsonair.gov.in/election-commission-says-no-political-party-sought-appointment-to-meet-commission-till-4-pm/",
+        "published_date": "2026-10-06"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "MIKA",
+      "clue": "___ Singh: Why hate Pakistani Muslims but love Dubai Muslims?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mika Singh: Why hate Pakistani Muslims but love Dubai Muslims?",
+        "url": "https://www.siasat.com/mika-singh-why-hate-pakistani-muslims-but-love-dubai-muslims-3553458/",
+        "published_date": "2026-10-06"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "SCHEMES",
+      "clue": "Finance Ministry reviews progress of Financial Inclusion ___ with banks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Finance Ministry reviews progress of Financial Inclusion Schemes with banks",
+        "url": "https://newsonair.gov.in/finance-ministry-reviews-progress-of-financial-inclusion-schemes-with-banks/",
+        "published_date": "2026-10-06"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "WEST",
+      "clue": "MEA Secretary (___) Sibi George receives Austrian NSA Dr.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MEA Secretary (West) Sibi George receives Austrian NSA Dr. Peter Vorhofer",
+        "url": "https://newsonair.gov.in/mea-secretary-west-sibi-george-receives-austrian-nsa-dr-peter-vorhofer/",
+        "published_date": "2026-10-06"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 5,
+      "direction": "down",
+      "answer": "SPEAKER",
+      "clue": "LS ___ Om Birla says every voice must be heard to strengthen democracy",
+      "topic": "current_affairs",
+      "source": {
+        "title": "LS Speaker Om Birla says every voice must be heard to strengthen democracy",
+        "url": "https://newsonair.gov.in/ls-speaker-om-birla-says-every-voice-must-be-heard-to-strengthen-democracy/",
+        "published_date": "2026-10-06"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "MANPREET",
+      "clue": "Others who landed include Jugraj Singh, Hardik and ___ Singh.",
+      "topic": "sports",
+      "source": {
+        "title": "Asian Games gold medal-winning Indian hockey team receives warm welcome in Amritsar",
+        "url": "https://newsonair.gov.in/indian-mens-hockey-team-receives-a-rousing-welcome-at-amritsar-on-arrival-from-olympics/",
+        "published_date": "2026-10-06"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 6,
+      "col": 3,
+      "direction": "down",
+      "answer": "ARMY",
+      "clue": "___ Sports Institute Pune athletes win 12 medals at Asian Games",
+      "topic": "sports",
+      "source": {
+        "title": "Army Sports Institute Pune athletes win 12 medals at Asian Games",
+        "url": "https://newsonair.gov.in/army-sports-institute-pune-athletes-win-12-medals-at-asian-games/",
+        "published_date": "2026-10-06"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 7,
+      "col": 2,
+      "direction": "across",
+      "answer": "PRAKASH",
+      "clue": "while ___ Raj and Jaideep Ahlawat join the cast.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Drishyam 3 OTT release: When and where to watch it in India",
+        "url": "https://www.siasat.com/drishyam-3-ott-release-when-and-where-to-watch-it-in-india-3553365/",
+        "published_date": "2026-10-06"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SCHEMES"
+        },
+        {
+          "word": "4D",
+          "guess": "WEST"
+        },
+        {
+          "word": "6A",
+          "guess": "MANPREET"
+        },
+        {
+          "word": "5D",
+          "guess": "SPEAKER"
+        },
+        {
+          "word": "2D",
+          "guess": "MIKA"
+        },
+        {
+          "word": "7D",
+          "guess": "ARMY"
+        },
+        {
+          "word": "1A",
+          "guess": "MEMBERS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SCHEMES"
+        },
+        {
+          "word": "4D",
+          "guess": "WEST"
+        },
+        {
+          "word": "8A",
+          "guess": "PRAKASH"
+        },
+        {
+          "word": "5D",
+          "guess": "SPEAKER"
+        },
+        {
+          "word": "7D",
+          "guess": "ARMY"
+        },
+        {
+          "word": "2D",
+          "guess": "MIKA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SCHEMES"
+        },
+        {
+          "word": "4D",
+          "guess": "WEST"
+        },
+        {
+          "word": "1A",
+          "guess": "MEMBERS"
+        },
+        {
+          "word": "5D",
+          "guess": "SPEAKER"
+        },
+        {
+          "word": "2D",
+          "guess": "MIKA"
+        },
+        {
+          "word": "7D",
+          "guess": "ARMY"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

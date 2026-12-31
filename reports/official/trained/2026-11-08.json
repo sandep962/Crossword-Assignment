@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-08",
+  "news_date": "2026-11-08",
+  "grid": [
+    "#A#RIYADH",
+    "#S#O####E",
+    "#I#C####L",
+    "PARKER##P",
+    "R##Y####E",
+    "A#######D",
+    "SANTOSH##",
+    "A########",
+    "DIWALI###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "answer": "ASIA",
+      "clue": "U19 ___ Cup: Rajput\u2019s 107 in vain as Pakistan beat India",
+      "topic": "sports",
+      "source": {
+        "title": "U19 Asia Cup: Rajput\u2019s 107 in vain as Pakistan beat India",
+        "url": "https://www.siasat.com/u19-asia-cup-rajputs-107-in-vain-as-pakistan-beat-india-3571901/",
+        "published_date": "2026-11-08"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 4,
+      "direction": "across",
+      "answer": "RIYADH",
+      "clue": "Saudi Arabia: Aramco administrative building in ___ targeted in attempted attack",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Saudi Arabia: Aramco administrative building in Riyadh targeted in attempted attack",
+        "url": "https://newsonair.gov.in/saudi-arabia-aramco-administrative-building-in-riyadh-targeted-in-attempted-attack/",
+        "published_date": "2026-11-08"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "ROCKY",
+      "clue": "The Heartbreaking Reason Sylvester Stallone Had To Sell His Dog Instead Of His ___ Script",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Heartbreaking Reason Sylvester Stallone Had To Sell His Dog Instead Of His Rocky Script",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1317772",
+        "published_date": "2026-11-08"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "HELPED",
+      "clue": "How Brendan Fraser ___ Dwayne Johnson Land His First Hollywood Break in The Mummy Franchise?",
+      "topic": "entertainment",
+      "source": {
+        "title": "How Brendan Fraser Helped Dwayne Johnson Land His First Hollywood Break in The Mummy Franchise?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1317765",
+        "published_date": "2026-11-08"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "PARKER",
+      "clue": "His daughter, Fiona Mixon, played by Nona ___ Johnson",
+      "topic": "entertainment",
+      "source": {
+        "title": "Who Is Captain Mixon? Meet the Dexter: Resurrection Actor Everyone Is Mistaking for Dave Chappelle",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1317779",
+        "published_date": "2026-11-08"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 4,
+      "col": 1,
+      "direction": "down",
+      "answer": "PRASAD",
+      "clue": "The top-seeded men\u2019s doubles pair of Krishna ___ Garaga and Pruthvi Krishnamurthy Roy also claimed victory",
+      "topic": "sports",
+      "source": {
+        "title": "Indian shuttlers clinch men\u2019s and women\u2019s singles titles in Telangana",
+        "url": "https://newsonair.gov.in/indian-shuttlers-clinch-mens-and-womens-singles-titles-in-telangana/",
+        "published_date": "2026-11-08"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "SANTOSH",
+      "clue": "attended by India\u2019s High Commissioner ___ Jha, featuring cultural festivities and musical performances.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Diwali celebrated across world with greetings from global leaders",
+        "url": "https://newsonair.gov.in/diwali-celebrated-across-world-with-greetings-from-global-leaders/",
+        "published_date": "2026-11-08"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "DIWALI",
+      "clue": "VP Radhakrishnan prays for peace, happiness and prosperity on ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "VP Radhakrishnan prays for peace, happiness and prosperity on Diwali",
+        "url": "https://newsonair.gov.in/vp-radhakrishnan-prays-for-peace-happiness-and-prosperity-on-diwali/",
+        "published_date": "2026-11-08"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "PRASAD"
+        },
+        {
+          "word": "2A",
+          "guess": "RIYADH"
+        },
+        {
+          "word": "3D",
+          "guess": "HELPED"
+        },
+        {
+          "word": "2D",
+          "guess": "ROCKY"
+        },
+        {
+          "word": "6A",
+          "guess": "DIWALI"
+        },
+        {
+          "word": "1D",
+          "guess": "ASIA"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "RIYADH"
+        },
+        {
+          "word": "3D",
+          "guess": "HELPED"
+        },
+        {
+          "word": "2D",
+          "guess": "ROCKY"
+        },
+        {
+          "word": "4A",
+          "guess": "PARKER"
+        },
+        {
+          "word": "1D",
+          "guess": "ASIA"
+        },
+        {
+          "word": "6A",
+          "guess": "DIWALI"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SANTOSH"
+        },
+        {
+          "word": "2A",
+          "guess": "RIYADH"
+        },
+        {
+          "word": "3D",
+          "guess": "HELPED"
+        },
+        {
+          "word": "2D",
+          "guess": "ROCKY"
+        },
+        {
+          "word": "6A",
+          "guess": "DIWALI"
+        },
+        {
+          "word": "1D",
+          "guess": "ASIA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

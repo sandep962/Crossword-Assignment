@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "rounds/2026-10-01",
+  "news_date": "2026-10-01",
+  "grid": [
+    "###SHARMA",
+    "#N#M####R",
+    "#I#I####A",
+    "STATES##B",
+    "#E###P##I",
+    "#SURYA##A",
+    "#H###R##N",
+    "#####K###",
+    "#ABHISHEK"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 4,
+      "direction": "across",
+      "answer": "SHARMA",
+      "clue": "while Rohit ___ scored 101 off 75 balls to register his 35th ODI century.",
+      "topic": "sports",
+      "source": {
+        "title": "India beat West Indies by 8 wickets in second ODI to take unassailable 2-nil lead",
+        "url": "https://newsonair.gov.in/india-beat-west-indies-by-8-wickets-in-second-odi-to-take-unassailable-2-nil-lead/",
+        "published_date": "2026-10-01"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "SMIT",
+      "clue": "Captain ___ Machchhar in UAE; recovering well, says Indian Ambassador in Abu Dhabi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Captain Smit Machchhar in UAE; recovering well, says Indian Ambassador in Abu Dhabi",
+        "url": "https://newsonair.gov.in/captain-smit-machchhar-in-uae-recovering-well-says-indian-ambassador-in-abu-dhabi/",
+        "published_date": "2026-10-01"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "ARABIAN",
+      "clue": "The UAE appreciated Saudi ___ authorities for their cooperation and handling of the incident.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UAE Orders Probe into Flydubai Incident, Including Possible Terror Link",
+        "url": "https://newsonair.gov.in/uae-orders-probe-into-flydubai-incident-including-possible-terror-link/",
+        "published_date": "2026-10-01"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 2,
+      "direction": "down",
+      "answer": "NITESH",
+      "clue": "___ Siwach bags silver medal in men\u2019s 97kg Greco Roman at Asian games",
+      "topic": "sports",
+      "source": {
+        "title": "Nitesh Siwach bags silver medal in men\u2019s 97kg Greco Roman at Asian games",
+        "url": "https://newsonair.gov.in/nitesh-siwach-bags-silver-medal-in-mens-97kg-greco-roman-at-asian-games/",
+        "published_date": "2026-10-01"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "STATES",
+      "clue": "Mr Goyal joined G20 Trade Ministers and Ambassador Jamieson Greer, United ___ Trade Representative",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Food Must Never Be Used as Instrument of Pressure Against Any Country: Piyush Goyal",
+        "url": "https://newsonair.gov.in/food-must-never-be-used-as-instrument-of-pressure-against-any-country-piyush-goyal/",
+        "published_date": "2026-10-01"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 6,
+      "direction": "down",
+      "answer": "SPARKS",
+      "clue": "Their Face-Off In Daayra ___ Speculation Among Netizens Presented by Star Studio18",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ajay Devgn On Drishyam: The Conclusion\u2013\u201cPart 3 Is A Completely New Script\u201d",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1309793",
+        "published_date": "2026-10-01"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 2,
+      "direction": "across",
+      "answer": "SURYA",
+      "clue": "Technology Must Make Justice More Accessible, Transparent and Responsive: CJI ___ Kant",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Technology Must Make Justice More Accessible, Transparent and Responsive: CJI Surya Kant",
+        "url": "https://newsonair.gov.in/technology-must-make-justice-more-accessible-transparent-and-responsive-cji-surya-kant/",
+        "published_date": "2026-10-01"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "ABHISHEK",
+      "clue": "___ Pathak Drishyam: The Conclusion Movie Review: A Family That Finally Wins!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Drishyam 3 Movie Review: Ajay Devgn\u2019s Calm & Jaideep Ahlawat\u2019s Fire Conclude The Franchise At Its Highest & Vijay Salgaonkar Is A GOAT Storyteller \u2013 What A Finale!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1309726",
+        "published_date": "2026-10-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SURYA"
+        },
+        {
+          "word": "1A",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "1D",
+          "guess": "SMIT"
+        },
+        {
+          "word": "3D",
+          "guess": "NITESH"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "SPARKS"
+        },
+        {
+          "word": "6A",
+          "guess": "SURYA"
+        },
+        {
+          "word": "1D",
+          "guess": "SMIT"
+        },
+        {
+          "word": "7A",
+          "guess": "ABHISHEK"
+        },
+        {
+          "word": "3D",
+          "guess": "NITESH"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ARABIAN"
+        },
+        {
+          "word": "4A",
+          "guess": "STATES"
+        },
+        {
+          "word": "6A",
+          "guess": "SURYA"
+        },
+        {
+          "word": "1D",
+          "guess": "SMIT"
+        },
+        {
+          "word": "3D",
+          "guess": "NITESH"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-29",
+  "news_date": "2026-11-29",
+  "grid": [
+    "###P#####",
+    "SHARMA###",
+    "###E##A##",
+    "#MODI#D##",
+    "###I##E##",
+    "###CHINA#",
+    "TEST###R#",
+    "#######M#",
+    "##HOCKEY#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "PREDICT",
+      "clue": "The Most Scandalous Divorce Could ___ Bertha & George\u2019s Future A Couple Of Lies Ending Explained",
+      "topic": "entertainment",
+      "source": {
+        "title": "Narnia: Why Was It Always Winter But Never Christmas? The White Witch\u2019s Curse, Explained",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1323770",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "SHARMA",
+      "clue": "LS Speaker Om Birla administers oath to newly elected Nagaon MP Devasish ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "LS Speaker Om Birla administers oath to newly elected Nagaon MP Devasish Sharma",
+        "url": "https://newsonair.gov.in/ls-speaker-om-birla-administers-oath-to-newly-elected-nagaon-mp-devasish-sharma/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 7,
+      "direction": "down",
+      "answer": "ADEN",
+      "clue": "It also reiterated that Yemen\u2019s southern city of ___ remained a red line.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Saudi-led coalition launches operations in response to Houthi attacks",
+        "url": "https://newsonair.gov.in/saudi-led-coalition-launches-operations-in-response-to-houthi-attacks/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "MODI",
+      "clue": "PM ___ says, Govt ensuring every family in Northeast progresses with cooperation, harmony & positive energy",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi says, Govt ensuring every family in Northeast progresses with cooperation, harmony & positive energy",
+        "url": "https://newsonair.gov.in/pm-modi-says-govt-ensuring-every-family-in-northeast-progresses-with-cooperation-harmony-positive-energy/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 6,
+      "col": 4,
+      "direction": "across",
+      "answer": "CHINA",
+      "clue": "India defeat ___ 3-1 to win Women\u2019s Asian Champions Trophy for fourth time",
+      "topic": "sports",
+      "source": {
+        "title": "India defeat China 3-1 to win Women\u2019s Asian Champions Trophy for fourth time",
+        "url": "https://newsonair.gov.in/india-defeat-china-3-1-to-win-womens-asian-champions-trophy-for-fourth-time/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 6,
+      "col": 8,
+      "direction": "down",
+      "answer": "ARMY",
+      "clue": "\u2026 his memory even after taking voluntary retirement from the ___ in 2008.",
+      "topic": "sports",
+      "source": {
+        "title": "The Kargil letter: When Nem Chand Jurel prepared wife for the worst",
+        "url": "https://www.siasat.com/the-kargil-letter-when-nem-chand-jurel-prepared-wife-for-the-worst-3589555/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "TEST",
+      "clue": "Men\u2019s Cricket: New Zealand take 243-run lead against India on third day of second ___",
+      "topic": "sports",
+      "source": {
+        "title": "Men\u2019s Cricket: New Zealand take 243-run lead against India on third day of second Test",
+        "url": "https://newsonair.gov.in/mens-cricket-new-zealand-take-243-run-lead-against-india-on-third-day-of-second-test/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "answer": "HOCKEY",
+      "clue": "Punjab Police clinch 43rd Indian Oil Servo Surjit ___ Tournament title",
+      "topic": "sports",
+      "source": {
+        "title": "Punjab Police clinch 43rd Indian Oil Servo Surjit Hockey Tournament title",
+        "url": "https://newsonair.gov.in/punjab-police-clinch-43rd-indian-oil-servo-surjit-hockey-tournament-title/",
+        "published_date": "2026-11-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "6D",
+          "guess": "ARMY"
+        },
+        {
+          "word": "5A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "4A",
+          "guess": "MODI"
+        },
+        {
+          "word": "2A",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "7A",
+          "guess": "TEST"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PREDICT"
+        },
+        {
+          "word": "8A",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "5A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "4A",
+          "guess": "MODI"
+        },
+        {
+          "word": "2A",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "7A",
+          "guess": "TEST"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ADEN"
+        },
+        {
+          "word": "8A",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "5A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "4A",
+          "guess": "MODI"
+        },
+        {
+          "word": "2A",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "7A",
+          "guess": "TEST"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

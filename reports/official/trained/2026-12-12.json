@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-12",
+  "news_date": "2026-12-12",
+  "grid": [
+    "##K##D###",
+    "##E##U###",
+    "##T##N###",
+    "#MARVEL##",
+    "K#N#I####",
+    "H###MURMU",
+    "E###A##O#",
+    "LANKA##D#",
+    "O###N##I#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "KETAN",
+      "clue": "For India, Ali Shahrukh scored four goals, while Kushwaha ___ netted two goals.",
+      "topic": "sports",
+      "source": {
+        "title": "Both Indian men\u2019s and women\u2019s teams win Youth Hockey World Cup titles",
+        "url": "https://newsonair.gov.in/both-indian-mens-and-womens-teams-win-youth-hockey-world-cup-titles/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "DUNE",
+      "clue": "Its unprecedented buzz and bookings are prompting exhibitors to pull away screens for ___ 3.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday Box Office: Global Pre-Sales Cross A Massive $400M Milestone With Still 5 Days To Go!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1327325",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "MARVEL",
+      "clue": "\u2026 Forces With Doctor Doom \u2013 Their ___ Comic Friendship Is The Proof!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday Superhero Might Betray Avengers & Join Forces With Doctor Doom \u2013 Their Marvel Comic Friendship Is The Proof!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1327367",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 4,
+      "col": 5,
+      "direction": "down",
+      "answer": "VIMAAN",
+      "clue": "Pushpak ___ Teaser Review: Retro Kishore Kumar Beats With Jaideep Ahlawat",
+      "topic": "entertainment",
+      "source": {
+        "title": "Pushpak Vimaan Teaser Review: Retro Kishore Kumar Beats With Jaideep Ahlawat, Abhishek Banerjee & Barun Sobti Can\u2019t Fix A Promo That Tells You Nothing!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1326987",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 5,
+      "col": 1,
+      "direction": "down",
+      "answer": "KHELO",
+      "clue": "___ India has a surprise visitor: Hyderabad CP Bhagwat",
+      "topic": "sports",
+      "source": {
+        "title": "Khelo India has a surprise visitor: Hyderabad CP Bhagwat",
+        "url": "https://www.siasat.com/khelo-india-has-a-surprise-visitor-hyderabad-cp-bhagwat-3599051/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 5,
+      "direction": "across",
+      "answer": "MURMU",
+      "clue": "President ___ gives assent to three bills linked to Delimitation and Women\u2019s Reservation",
+      "topic": "current_affairs",
+      "source": {
+        "title": "President  Murmu gives assent to three bills linked to Delimitation and Women\u2019s Reservation",
+        "url": "https://newsonair.gov.in/president-murmu-gives-assent-to-delimitation-bills-linked-to-womens-reservation/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 6,
+      "col": 8,
+      "direction": "down",
+      "answer": "MODI",
+      "clue": "PM ___ departs for Ottawa to hold bilateral talks with his Canadian counterpart Mark Carney",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi departs for Ottawa to hold bilateral talks with his Canadian counterpart Mark Carney",
+        "url": "https://newsonair.gov.in/pm-modi-to-arrive-in-canada-today-on-a-two-day-official-visit/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 1,
+      "direction": "across",
+      "answer": "LANKA",
+      "clue": "Southeast Arabian Sea and along & off Sri ___ coast",
+      "topic": "current_affairs",
+      "source": {
+        "title": "IMD forecasts dense fog over North India for tomorrow",
+        "url": "https://newsonair.gov.in/imd-forecasts-dense-fog-over-north-india-for-tomorrow/",
+        "published_date": "2026-12-12"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "1D",
+          "guess": "KETAN"
+        },
+        {
+          "word": "4D",
+          "guess": "VIMAAN"
+        },
+        {
+          "word": "6A",
+          "guess": "MURMU"
+        },
+        {
+          "word": "7D",
+          "guess": "MODI"
+        },
+        {
+          "word": "5D",
+          "guess": "KHELO"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "4D",
+          "guess": "VIMAAN"
+        },
+        {
+          "word": "6A",
+          "guess": "MURMU"
+        },
+        {
+          "word": "7D",
+          "guess": "MODI"
+        },
+        {
+          "word": "2D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "5D",
+          "guess": "KHELO"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "4D",
+          "guess": "VIMAAN"
+        },
+        {
+          "word": "6A",
+          "guess": "MURMU"
+        },
+        {
+          "word": "7D",
+          "guess": "MODI"
+        },
+        {
+          "word": "8A",
+          "guess": "LANKA"
+        },
+        {
+          "word": "5D",
+          "guess": "KHELO"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

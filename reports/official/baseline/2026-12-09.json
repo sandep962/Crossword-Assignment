@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-12-09",
+  "news_date": "2026-12-09",
+  "grid": [
+    "###STAG#A",
+    "######U#M",
+    "##L#N#A#E",
+    "#VISION#N",
+    "##E#P#G#D",
+    "#ISLAND#M",
+    "####H#O#E",
+    "######N#N",
+    "##BROUGHT"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 4,
+      "direction": "across",
+      "answer": "STAG",
+      "clue": "Showboat, ___ and other concerned wings.",
+      "topic": "sports",
+      "source": {
+        "title": "Sportspersons upbeat as sailing joins Khelo India this year",
+        "url": "https://www.siasat.com/sportspersons-upbeat-as-sailing-joins-khelo-india-this-year-3597266/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "GUANGDONG",
+      "clue": "The BWF World Tour Finals 2026 will begin today in ___, China.",
+      "topic": "sports",
+      "source": {
+        "title": "Lakshya Sen and PV Sindhu to begin India\u2019s campaign at BWF World Tour Finals in China today",
+        "url": "https://newsonair.gov.in/lakshya-sen-and-pv-sindhu-to-begin-indias-campaign-at-bwf-world-tour-finals-in-china-today/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "AMENDMENT",
+      "clue": "Mizoram, Meghalaya & Arunachal Pradesh ratify Constitution (132nd ___) Bill, 2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Mizoram, Meghalaya & Arunachal Pradesh ratify Constitution (132nd Amendment) Bill, 2026",
+        "url": "https://newsonair.gov.in/mizoram-meghalaya-arunachal-pradesh-ratify-constitution-132nd-amendment-bill-2026/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 3,
+      "direction": "down",
+      "answer": "LIES",
+      "clue": "The Most Scandalous Divorce Could Predict Bertha & George\u2019s Future A Couple Of ___ Ending Explained",
+      "topic": "entertainment",
+      "source": {
+        "title": "Pride and Prejudice 2026 Secretly Continues a 31-Year-Old Mr. Darcy Tradition, But You Probably Missed It In The Netflix Series",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1326614",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 5,
+      "direction": "down",
+      "answer": "NIPAH",
+      "clue": "Khelo India: Judo event moved from Karimnagar amid ___ threat",
+      "topic": "sports",
+      "source": {
+        "title": "Khelo India: Judo event moved from Karimnagar amid Nipah threat",
+        "url": "https://www.siasat.com/khelo-india-judo-event-moved-from-karimnagar-amid-nipah-threat-3597341/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "VISION",
+      "clue": "The film will be available in Marvel Presented In Infinity ___ and other premium formats across.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday: Russo Brothers Make A Special Appeal To Fans Not To Spoil The Film Ahead Of Release!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1326619",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 2,
+      "direction": "across",
+      "answer": "ISLAND",
+      "clue": "This includes Port-led Development, ___ Development",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Union Cabinet approves Sagarmala 2.0 with outlay of Rs 8,872 crore to boost Port-led development",
+        "url": "https://newsonair.gov.in/union-cabinet-approves-sagarmala-2-0-with-outlay-of-rs-8872-crore-for-10-years/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "answer": "BROUGHT",
+      "clue": "How Frank Miller ___ Spider-Man and Doctor Doom Together 46 Years Before Avengers: Doomsday",
+      "topic": "entertainment",
+      "source": {
+        "title": "How Frank Miller Brought Spider-Man and Doctor Doom Together 46 Years Before Avengers: Doomsday",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1326540",
+        "published_date": "2026-12-09"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "AMENDMENT"
+        },
+        {
+          "word": "8A",
+          "guess": "BROUGHT"
+        },
+        {
+          "word": "5D",
+          "guess": "NIPAH"
+        },
+        {
+          "word": "2D",
+          "guess": "GUANGDONG"
+        },
+        {
+          "word": "1A",
+          "guess": "STAG"
+        },
+        {
+          "word": "4D",
+          "guess": "FOUR"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "VISION"
+        },
+        {
+          "word": "3D",
+          "guess": "AMENDMENT"
+        },
+        {
+          "word": "8A",
+          "guess": "BROUGHT"
+        },
+        {
+          "word": "4D",
+          "guess": "LIES"
+        },
+        {
+          "word": "5D",
+          "guess": "NIPAH"
+        },
+        {
+          "word": "1A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "AMENDMENT"
+        },
+        {
+          "word": "8A",
+          "guess": "BROUGHT"
+        },
+        {
+          "word": "5D",
+          "guess": "NIPAH"
+        },
+        {
+          "word": "7A",
+          "guess": "ISLAND"
+        },
+        {
+          "word": "6A",
+          "guess": "REGION"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

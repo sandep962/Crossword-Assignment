@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "rounds/2026-10-03",
+  "news_date": "2026-10-03",
+  "grid": [
+    "#G#######",
+    "BOLLYWOOD",
+    "#L######E",
+    "AFRICA##L",
+    "####H###H",
+    "PRANAVI#I",
+    "##M#P####",
+    "##I#AMAN#",
+    "##T######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "answer": "GOLF",
+      "clue": "\u2026 winning India\u2019s first-ever Gold in Women\u2019s Individual ___ at the Asian Games.",
+      "topic": "sports",
+      "source": {
+        "title": "PM Modi congratulates Indian athletes on their Asian Games medal-winning performances",
+        "url": "https://newsonair.gov.in/pm-modi-congratulates-mens-cricket-team-on-retaining-asian-games-title/",
+        "published_date": "2026-10-03"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "BOLLYWOOD",
+      "clue": "Udta Teer: Emiway Bantai Makes His ___ Soundtrack Debut With Choozay",
+      "topic": "entertainment",
+      "source": {
+        "title": "Udta Teer: Emiway Bantai Makes His Bollywood Soundtrack Debut With Choozay",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1310140",
+        "published_date": "2026-10-03"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "DELHI",
+      "clue": "EAM Jaishankar chairs Consultative Committee meeting on India-Russia relations in New ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "EAM Jaishankar chairs Consultative Committee meeting on India-Russia relations in New Delhi",
+        "url": "https://newsonair.gov.in/eam-jaishankar-chairs-consultative-committee-meeting-on-india-russia-relations-in-new-delhi/",
+        "published_date": "2026-10-03"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "AFRICA",
+      "clue": "Additional nations spanning ___, the Caribbean, Central Asia and the Pacific are similarly featured.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US Visa Bond: India Exempt as 50 Countries Face Up to $20,000 Deposit",
+        "url": "https://newsonair.gov.in/us-visa-bond-india-exempt-as-50-countries-face-up-to-20000-deposit/",
+        "published_date": "2026-10-03"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 5,
+      "direction": "down",
+      "answer": "CHAPA",
+      "clue": "Damian ___, Kylie Minogue, Ming-Na Wen, and Wes Studi.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Street Fighter Worldwide Box Office: Jason Momoa Starrer Needs Only $100M To Claim The Franchise\u2019s Top Spot!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1310120",
+        "published_date": "2026-10-03"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 1,
+      "direction": "across",
+      "answer": "PRANAVI",
+      "clue": "___ Urs becomes first Indian woman golfer to win Gold medal at Asian Games",
+      "topic": "sports",
+      "source": {
+        "title": "Pranavi Urs becomes first Indian woman golfer to win Gold medal at Asian Games",
+        "url": "https://newsonair.gov.in/pranavi-urs-becomes-first-indian-woman-golfer-to-win-gold-medal-at-asian-games/",
+        "published_date": "2026-10-03"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 6,
+      "col": 3,
+      "direction": "down",
+      "answer": "AMIT",
+      "clue": "Full implementation of Bharatiya Nyaya Sanhita will transform India\u2019s criminal justice system: ___ Shah",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Full implementation of Bharatiya Nyaya Sanhita will transform India\u2019s criminal justice system: Amit Shah",
+        "url": "https://newsonair.gov.in/union-minister-amit-shah-madhya-pradesh-cm-mohan-yadav-to-attend-gau-palak-sammelan-in-bhopal/",
+        "published_date": "2026-10-03"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 5,
+      "direction": "across",
+      "answer": "AMAN",
+      "clue": "___ Sehrawat clinches Asian Games men\u2019s freestyle 57kg wrestling Gold",
+      "topic": "sports",
+      "source": {
+        "title": "Aman Sehrawat clinches Asian Games men\u2019s freestyle 57kg wrestling Gold",
+        "url": "https://newsonair.gov.in/aman-sehrawat-clinches-asian-games-mens-freestyle-57kg-wrestling-gold/",
+        "published_date": "2026-10-03"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "BOLLYWOOD"
+        },
+        {
+          "word": "1D",
+          "guess": "GOLF"
+        },
+        {
+          "word": "7D",
+          "guess": "AMIT"
+        },
+        {
+          "word": "3D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "8A",
+          "guess": "AMAN"
+        },
+        {
+          "word": "6A",
+          "guess": "PRANAVI"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "BOLLYWOOD"
+        },
+        {
+          "word": "7D",
+          "guess": "AMIT"
+        },
+        {
+          "word": "5D",
+          "guess": "CHAPA"
+        },
+        {
+          "word": "6A",
+          "guess": "PRANAVI"
+        },
+        {
+          "word": "8A",
+          "guess": "AMAN"
+        },
+        {
+          "word": "3D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "1D",
+          "guess": "LOOK"
+        },
+        {
+          "word": "4A",
+          "guess": "OFFICE"
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "BOLLYWOOD"
+        },
+        {
+          "word": "4A",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "6A",
+          "guess": "PRANAVI"
+        },
+        {
+          "word": "7D",
+          "guess": "AMIT"
+        },
+        {
+          "word": "3D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "8A",
+          "guess": "AMAN"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

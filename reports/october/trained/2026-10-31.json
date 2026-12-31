@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-31",
+  "news_date": "2026-10-31",
+  "grid": [
+    "##A##E###",
+    "##FOCKERS",
+    "##R##T##I",
+    "##I#JAPAN",
+    "##C#O###D",
+    "#SARDAR#H",
+    "##N#I###U",
+    "###KENYA#",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "AFRICAN",
+      "clue": "as it seeks to strengthen ties with ___ and Caribbean nations.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK Considers Formal Apology for Role in Transatlantic Slave Trade",
+        "url": "https://newsonair.gov.in/uk-considers-formal-apology-for-role-in-transatlantic-slave-trade/",
+        "published_date": "2026-10-31"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "EKTA",
+      "clue": "PM Modi Visits Rain Forest and Vaman Vriksha Vatika in Gujarat\u2019s ___ Nagar",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi Visits Rain Forest and Vaman Vriksha Vatika in Gujarat\u2019s Ekta Nagar",
+        "url": "https://newsonair.gov.in/pm-modi-visits-rain-forest-and-vaman-vriksha-vatika-in-gujarats-ekta-nagar/",
+        "published_date": "2026-10-31"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 3,
+      "direction": "across",
+      "answer": "FOCKERS",
+      "clue": "The upcoming film is the fourth installment in the ___ franchise",
+      "topic": "entertainment",
+      "source": {
+        "title": "Focker In Law North America Box Office Projection: Can It Land The Biggest Debut Weekend In The Franchise?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1315518",
+        "published_date": "2026-10-31"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "SINDHU",
+      "clue": "PV ___ Enters Women\u2019s Singles Final at Hylo Open in Germany",
+      "topic": "sports",
+      "source": {
+        "title": "PV Sindhu Enters Women\u2019s Singles Final at Hylo Open in Germany",
+        "url": "https://newsonair.gov.in/pv-sindhu-enters-womens-singles-final-at-hylo-open-in-germany/",
+        "published_date": "2026-10-31"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 5,
+      "direction": "across",
+      "answer": "JAPAN",
+      "clue": "India defeat ___ 4-1 to register third consecutive win in Asian Champions Trophy",
+      "topic": "sports",
+      "source": {
+        "title": "India defeat Japan 4-1 to register third consecutive win in Asian Champions Trophy",
+        "url": "https://newsonair.gov.in/india-defeat-japan-4-1-to-register-third-consecutive-win-in-asian-champions-trophy/",
+        "published_date": "2026-10-31"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 5,
+      "direction": "down",
+      "answer": "JODIE",
+      "clue": "It features voices of Hailee Steinfeld, Rashida Jones, ___ Foster",
+      "topic": "entertainment",
+      "source": {
+        "title": "Hexed North America Box Office Projection: Disney\u2019s Original Animation Eyes A Bigger Opening Than Encanto, Strange World & Wish",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1315513",
+        "published_date": "2026-10-31"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 2,
+      "direction": "across",
+      "answer": "SARDAR",
+      "clue": "PM Modi leads the nation in paying tributes to ___ Vallabhbhai Patel on his birth anniversary",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi leads the nation in paying tributes to Sardar Vallabhbhai Patel on his birth anniversary",
+        "url": "https://newsonair.gov.in/pm-modi-leads-the-nation-in-paying-tributes-to-sardar-vallabhbhai-patel-on-his-birth-anniversary/",
+        "published_date": "2026-10-31"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 4,
+      "direction": "across",
+      "answer": "KENYA",
+      "clue": "Uganda edged past ___ 23-21 in the other semi-final.",
+      "topic": "sports",
+      "source": {
+        "title": "India men\u2019s and women\u2019s teams enter finals of Commonwealth Kabaddi Championship",
+        "url": "https://newsonair.gov.in/india-mens-and-womens-teams-enter-finals-of-commonwealth-kabaddi-championship/",
+        "published_date": "2026-10-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SARDAR"
+        },
+        {
+          "word": "7A",
+          "guess": "KENYA"
+        },
+        {
+          "word": "5A",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "4D",
+          "guess": "SINDHU"
+        },
+        {
+          "word": "2D",
+          "guess": "EKTA"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SARDAR"
+        },
+        {
+          "word": "5A",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "5D",
+          "guess": "JODIE"
+        },
+        {
+          "word": "2D",
+          "guess": "EKTA"
+        },
+        {
+          "word": "3A",
+          "guess": "FOCKERS"
+        },
+        {
+          "word": "4D",
+          "guess": "SINDHU"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SARDAR"
+        },
+        {
+          "word": "1D",
+          "guess": "AFRICAN"
+        },
+        {
+          "word": "5A",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "2D",
+          "guess": "EKTA"
+        },
+        {
+          "word": "4D",
+          "guess": "SINDHU"
+        },
+        {
+          "word": "7A",
+          "guess": "THESE"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

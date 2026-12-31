@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-10-28",
+  "news_date": "2026-10-28",
+  "grid": [
+    "XOCHITL#S",
+    "#####E##A",
+    "#####E##T",
+    "#STARRING",
+    "##R#####H",
+    "A#O#####A",
+    "SEPTEMBER",
+    "I#H#####E",
+    "A#YOUTH##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "XOCHITL",
+      "clue": "Bill Hader headlines the cast, voicing the leading character with Matt Berry, Quinta Brunson, ___ Gomez",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Cat In The Hat First Reactions Out: Bill Hader\u2019s Animated Film Gets Rave Reviews, Hailed As The \u201cBest Seuss Film\u201d",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1314724",
+        "published_date": "2026-10-28"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "TEER",
+      "clue": "Udta ___: New Song \u2018Jai Hind\u2019 Celebrates National Pride",
+      "topic": "entertainment",
+      "source": {
+        "title": "Udta Teer: New Song \u2018Jai Hind\u2019 Celebrates National Pride, Adds A Patriotic Note To Ayushmann Khurrana\u2019s Film",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1314747",
+        "published_date": "2026-10-28"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "SATGHARE",
+      "clue": "while Kranti Gaud and Sayali ___ claimed two wickets each.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cricket: Indian women defeat Zimbabwe in third ODI\u00a0 by 8 wkts to sweep series 3-0",
+        "url": "https://newsonair.gov.in/cricket-indian-women-defeat-zimbabwe-in-third-odi-by-8-wkts-to-sweep-series-3-0/",
+        "published_date": "2026-10-28"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "STARRING",
+      "clue": "Crew & Release Date ___ Johnny Depp in the lead role",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ebenezer Release Date Update: When To Watch Johnny Depp\u2019s Reimagining Of Charles Dickens A Christmas Carol In Theaters",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1314759",
+        "published_date": "2026-10-28"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 3,
+      "direction": "down",
+      "answer": "TROPHY",
+      "clue": "India wins over Bangladesh with 13-0 in Asian Champions ___ 2026",
+      "topic": "sports",
+      "source": {
+        "title": "India wins over Bangladesh with 13-0 in Asian Champions Trophy 2026",
+        "url": "https://newsonair.gov.in/india-wins-over-bangladesh-with-13-0-in-asian-champions-trophy-2026/",
+        "published_date": "2026-10-28"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 6,
+      "col": 1,
+      "direction": "down",
+      "answer": "ASIA",
+      "clue": "22 Indian nationals, including 14 seafarers killed in West ___ conflict so far: MEA",
+      "topic": "current_affairs",
+      "source": {
+        "title": "22 Indian nationals, including 14 seafarers killed in West Asia conflict so far: MEA",
+        "url": "https://newsonair.gov.in/eam-s-jaishankar-to-attend-g20-fms-meeting-this-week-mea/",
+        "published_date": "2026-10-28"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "SEPTEMBER",
+      "clue": "India\u2019s industrial output grows by 6.7% in ___ 2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India\u2019s industrial output grows by 6.7% in September 2026",
+        "url": "https://newsonair.gov.in/indias-industrial-output-grows-by-6-7-in-september-2026/",
+        "published_date": "2026-10-28"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "answer": "YOUTH",
+      "clue": "The Ministry of ___ Affairs and Sports",
+      "topic": "sports",
+      "source": {
+        "title": "Sports, Education Ministries and UNESCO sign MoU to take clean sport values to every classroom",
+        "url": "https://newsonair.gov.in/sports-education-ministries-and-unesco-sign-mou-to-take-clean-sport-values-to-every-classroom/",
+        "published_date": "2026-10-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "ASIA"
+        },
+        {
+          "word": "2D",
+          "guess": "TEER"
+        },
+        {
+          "word": "5D",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "7A",
+          "guess": "SEPTEMBER"
+        },
+        {
+          "word": "8A",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "ASIA"
+        },
+        {
+          "word": "4A",
+          "guess": "STARRING"
+        },
+        {
+          "word": "2D",
+          "guess": "TEER"
+        },
+        {
+          "word": "1A",
+          "guess": "XOCHITL"
+        },
+        {
+          "word": "5D",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "7A",
+          "guess": "SEPTEMBER"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "ASIA"
+        },
+        {
+          "word": "3D",
+          "guess": "SATGHARE"
+        },
+        {
+          "word": "7A",
+          "guess": "SEPTEMBER"
+        },
+        {
+          "word": "5D",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "2D",
+          "guess": "TEER"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

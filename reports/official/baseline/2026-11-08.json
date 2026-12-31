@@ -1,0 +1,236 @@
+{
+  "puzzle_id": "baseline/2026-11-08",
+  "news_date": "2026-11-08",
+  "grid": [
+    "P###U#K#T",
+    "R###L#A#A",
+    "E###V#R#M",
+    "DEEPAVALI",
+    "I#####M#L",
+    "C#ZAHOOR#",
+    "T###O#K##",
+    "##SUPPORT",
+    "####E####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "PREDICT",
+      "clue": "The Most Scandalous Divorce Could ___ Bertha & George\u2019s Future A Couple Of Lies Ending Explained",
+      "topic": "entertainment",
+      "source": {
+        "title": "Who Is Captain Mixon? Meet the Dexter: Resurrection Actor Everyone Is Mistaking for Dave Chappelle",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1317779",
+        "published_date": "2026-11-08"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "ULVA",
+      "clue": "For India, Manal Chauhan took three wickets, while Mohit ___ scalped two.",
+      "topic": "sports",
+      "source": {
+        "title": "India suffer three-wicket defeat to Pakistan in Under-19 Asia Cup",
+        "url": "https://newsonair.gov.in/india-suffer-three-wicket-defeat-to-pakistan-in-under-19-asia-cup/",
+        "published_date": "2026-11-08"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "KARAMOKO",
+      "clue": "The Indian pair lost 2-6, 0-6 to Switzerland\u2019s Simona Waltert and Naima ___ in the final.",
+      "topic": "sports",
+      "source": {
+        "title": "Indian pair Vaishnavi Adkar, Rutuja Bhosale lose women\u2019s doubles final at Chennai Open",
+        "url": "https://newsonair.gov.in/indian-pair-vaishnavi-adkar-rutuja-bhosale-lose-womens-doubles-final-at-chennai-open/",
+        "published_date": "2026-11-08"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "TAMIL",
+      "clue": "The India Meteorological Department (IMD) has forecast heavy rainfall over ___ Nadu",
+      "topic": "current_affairs",
+      "source": {
+        "title": "IMD predicts thunderstorms, lightning and gusty winds over several southern regions tomorrow",
+        "url": "https://newsonair.gov.in/imd-predicts-thunderstorms-lightning-and-gusty-winds-over-several-southern-regions-tomorrow/",
+        "published_date": "2026-11-08"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "DEEPAVALI",
+      "clue": "He also extended ___ greetings and highlighting Malaysia\u2019s cultural diversity.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Diwali celebrated across world with greetings from global leaders",
+        "url": "https://newsonair.gov.in/diwali-celebrated-across-world-with-greetings-from-global-leaders/",
+        "published_date": "2026-11-08"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 3,
+      "direction": "across",
+      "answer": "ZAHOOR",
+      "clue": "Al Amerat : Hamza ___ struck a classy unbeaten century",
+      "topic": "sports",
+      "source": {
+        "title": "U19 Asia Cup: Rajput\u2019s 107 in vain as Pakistan beat India",
+        "url": "https://www.siasat.com/u19-asia-cup-rajputs-107-in-vain-as-pakistan-beat-india-3571901/",
+        "published_date": "2026-11-08"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 6,
+      "col": 5,
+      "direction": "down",
+      "answer": "HOPE",
+      "clue": "Hank Pym and ___ van Dyne were also out of the picture back then.",
+      "topic": "entertainment",
+      "source": {
+        "title": "How Did Ant-Man Still Have Pym Particles In Endgame?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1317757",
+        "published_date": "2026-11-08"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 3,
+      "direction": "across",
+      "answer": "SUPPORT",
+      "clue": "How Johnson & Fraser Continued To ___ Each Other?",
+      "topic": "entertainment",
+      "source": {
+        "title": "How Brendan Fraser Helped Dwayne Johnson Land His First Hollywood Break in The Mummy Franchise?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1317765",
+        "published_date": "2026-11-08"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ULVA"
+        },
+        {
+          "word": "6A",
+          "guess": "ZAHOOR"
+        },
+        {
+          "word": "3D",
+          "guess": "KARAMOKO"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 3,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PREDICT"
+        },
+        {
+          "word": "7D",
+          "guess": "HOPE"
+        },
+        {
+          "word": "8A",
+          "guess": "SUPPORT"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 3,
+      "gave_up": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "DEEPAVALI"
+        },
+        {
+          "word": "4D",
+          "guess": "TAMIL"
+        },
+        {
+          "word": "3D",
+          "guess": "OCCASION"
+        },
+        {
+          "word": "7D",
+          "guess": "EAST"
+        },
+        {
+          "word": "8A",
+          "guess": "MIGRANT"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 2,
+      "gave_up": true
+    }
+  ]
+}

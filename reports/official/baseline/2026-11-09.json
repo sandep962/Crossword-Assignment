@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "baseline/2026-11-09",
+  "news_date": "2026-11-09",
+  "grid": [
+    "POLAND###",
+    "R#####R##",
+    "E#D#D#E#R",
+    "VAISHNAVI",
+    "I#V#A#C#G",
+    "O#O#B#H#H",
+    "U#R#I###T",
+    "S#C#####S",
+    "#REDDY###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "POLAND",
+      "clue": "___: Killer gunman dies in hospital",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Poland: Killer gunman dies in hospital",
+        "url": "https://newsonair.gov.in/poland-killer-gunman-dies-in-hospital/",
+        "published_date": "2026-11-09"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "PREVIOUS",
+      "clue": "Thailand Rampage: 5.5X Times The Lifetime Gross Of ___ Record-Holders!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana Box Office: #1 Opening Weekend In the UK, Earns 5.5 Times More Than the Highest-Grossing Indian Film In Thailand \u2013 Detailed Global Report!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1317650",
+        "published_date": "2026-11-09"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 7,
+      "direction": "down",
+      "answer": "REACH",
+      "clue": "How Sylvester Stallone\u2019s Film Struggled To ___ The Big Screen But Made 200x Its Budget 2.",
+      "topic": "entertainment",
+      "source": {
+        "title": "5 Best Jennifer Garner Movies Ranked: From 13 Going On 30 To Elektra",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1317961",
+        "published_date": "2026-11-09"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 3,
+      "direction": "down",
+      "answer": "DIVORCE",
+      "clue": "The Most Scandalous ___ Could Predict Bertha & George\u2019s Future A Couple Of Lies Ending Explained",
+      "topic": "entertainment",
+      "source": {
+        "title": "VisionQuest Episode 8: How MCU Ruined Its Finale Before Its Release?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1318005",
+        "published_date": "2026-11-09"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 5,
+      "direction": "down",
+      "answer": "DHABI",
+      "clue": "Russian, Ukrainian and US negotiators are set to hold two-day talks in Abu ___ from tomorrow",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Hostilities continue between Russia and Ukraine before scheduled US-brokered talks",
+        "url": "https://newsonair.gov.in/hostilities-continue-between-russia-and-ukraine-before-scheduled-us-brokered-talks/",
+        "published_date": "2026-11-09"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "answer": "RIGHTS",
+      "clue": "They also looked forward to the next edition of the India-EU Human ___ Dialogue.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India and EU review full spectrum of Strategic Partnership and progress on FTA",
+        "url": "https://newsonair.gov.in/india-and-eu-review-full-spectrum-of-joint-comprehensive-strategic-agenda/",
+        "published_date": "2026-11-09"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "VAISHNAVI",
+      "clue": "with ___ Sharma included in place of Sneh Rana from the Test squad.",
+      "topic": "sports",
+      "source": {
+        "title": "BCCI announces Smriti Mandhana led squads for upcoming all-format tour of South Africa",
+        "url": "https://newsonair.gov.in/indian-women-squad-for-south-africa-tour-announced-smriti-mandhana-named-captain-for-all-three-formats/",
+        "published_date": "2026-11-09"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "REDDY",
+      "clue": "Renuka Singh Thakur, Arundhati ___, and Sayali Satghare.",
+      "topic": "sports",
+      "source": {
+        "title": "India announce squads for SA tour, fit-again Jemimah back",
+        "url": "https://www.siasat.com/india-announce-squads-for-sa-tour-fit-again-jemimah-back-3572711/",
+        "published_date": "2026-11-09"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "REDDY"
+        },
+        {
+          "word": "6A",
+          "guess": "VAISHNAVI"
+        },
+        {
+          "word": "1A",
+          "guess": "POLAND"
+        },
+        {
+          "word": "2D",
+          "guess": "START"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 3,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "REACH"
+        },
+        {
+          "word": "3D",
+          "guess": "DIVORCE"
+        },
+        {
+          "word": "1D",
+          "guess": "PREVIOUS"
+        },
+        {
+          "word": "1A",
+          "guess": "POLAND"
+        },
+        {
+          "word": "7A",
+          "guess": "YEARS"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "DHABI"
+        },
+        {
+          "word": "5D",
+          "guess": "RIGHTS"
+        },
+        {
+          "word": "1A",
+          "guess": "POLAND"
+        },
+        {
+          "word": "7A",
+          "guess": "YOUNG"
+        },
+        {
+          "word": "2D",
+          "guess": "CRORE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 3,
+      "gave_up": false
+    }
+  ]
+}

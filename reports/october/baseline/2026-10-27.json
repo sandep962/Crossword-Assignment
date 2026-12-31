@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-10-27",
+  "news_date": "2026-10-27",
+  "grid": [
+    "#SCIENCE#",
+    "D#Y######",
+    "O#C##C###",
+    "WELFARE##",
+    "N#O##A#J#",
+    "E#N##I#A#",
+    "Y#E#EGYPT",
+    "#######A#",
+    "TAXATION#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 2,
+      "direction": "across",
+      "answer": "SCIENCE",
+      "clue": "Speaking at the Emerging ___, Technology and Innovation Conclave in New Delhi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India must embrace, innovate and lead the world in creating future technologies, says PM Modi",
+        "url": "https://newsonair.gov.in/pm-modi-inaugurates-extensive-technology-and-innovation-exhibition/",
+        "published_date": "2026-10-27"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "CYCLONE",
+      "clue": "Home Ministry directs respective state govts to take precautionary measures in view of ___ Arnab",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Home Ministry directs respective state govts to take precautionary measures in view of Cyclone Arnab",
+        "url": "https://newsonair.gov.in/home-ministry-directs-respective-state-govts-to-take-precautionary-measures-in-view-of-cyclone-arnab/",
+        "published_date": "2026-10-27"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "DOWNEY",
+      "clue": "as well as Robert ___ Jr.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday North America Box Office: Marvel\u2019s December Blockbuster Could Rewrite History With The Biggest Domestic Debut Ever",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1314476",
+        "published_date": "2026-10-27"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 6,
+      "direction": "down",
+      "answer": "CRAIG",
+      "clue": "Release Date Date & All We Know About Bravo\u2019s First Scripted Microdrama Starring ___ Conover",
+      "topic": "entertainment",
+      "source": {
+        "title": "Charmed By A Southern Monster: Release Date Date & All We Know About Bravo\u2019s First Scripted Microdrama Starring Craig Conover",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1314498",
+        "published_date": "2026-10-27"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "WELFARE",
+      "clue": "Sports and ___ (FAC) and Organising Secretary of the All India Police T20 Cricket Tournament",
+      "topic": "sports",
+      "source": {
+        "title": "Hyderabad to host All India Police T-20 League",
+        "url": "https://www.siasat.com/hyderabad-to-host-all-india-police-t-20-league-3565255/",
+        "published_date": "2026-10-27"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 5,
+      "col": 8,
+      "direction": "down",
+      "answer": "JAPAN",
+      "clue": "whereas ___ defeated Korea by 3-2.",
+      "topic": "sports",
+      "source": {
+        "title": "Hockey: Indian men thrash Bangladesh 13-0 in Asian Champions Trophy 2026",
+        "url": "https://newsonair.gov.in/hockey-mens-asian-champions-trophy-2026-begins-in-jalandhar/",
+        "published_date": "2026-10-27"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 5,
+      "direction": "across",
+      "answer": "EGYPT",
+      "clue": "China, ___, Ethiopia, India, Indonesia, Iran",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BRICS members express concern over West Asia crisis; urge to protect civilians & infrastructure",
+        "url": "https://newsonair.gov.in/12th-brics-parliamentary-forum-concludes-with-unanimous-joint-declaration-2/",
+        "published_date": "2026-10-27"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "TAXATION",
+      "clue": "India and Liechtenstein discuss proposal for Double ___ Avoidance Agreement: MEA",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India and Liechtenstein\u00a0 discuss proposal for Double Taxation Avoidance Agreement: MEA",
+        "url": "https://newsonair.gov.in/india-and-liechtenstein-discuss-proposal-for-double-taxation-avoidance-agreement-mea/",
+        "published_date": "2026-10-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "TAXATION"
+        },
+        {
+          "word": "4D",
+          "guess": "CRAIG"
+        },
+        {
+          "word": "5A",
+          "guess": "WELFARE"
+        },
+        {
+          "word": "2D",
+          "guess": "CYCLONE"
+        },
+        {
+          "word": "6D",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "TAXATION"
+        },
+        {
+          "word": "4D",
+          "guess": "CRAIG"
+        },
+        {
+          "word": "2D",
+          "guess": "CYCLONE"
+        },
+        {
+          "word": "3D",
+          "guess": "DOWNEY"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "TAXATION"
+        },
+        {
+          "word": "1A",
+          "guess": "SCIENCE"
+        },
+        {
+          "word": "4D",
+          "guess": "CRAIG"
+        },
+        {
+          "word": "2D",
+          "guess": "CYCLONE"
+        },
+        {
+          "word": "7A",
+          "guess": "EGYPT"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

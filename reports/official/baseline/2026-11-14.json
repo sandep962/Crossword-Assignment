@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-11-14",
+  "news_date": "2026-11-14",
+  "grid": [
+    "A#NEPAL##",
+    "S####M###",
+    "I#V##N###",
+    "AVENGERS#",
+    "##N##S#U#",
+    "KOKI#T#M#",
+    "##A##Y#M#",
+    "##T####I#",
+    "REALLY#T#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "ASIA",
+      "clue": "Men\u2019s U-19 ___ Cup: India defeat Pakistan to clinch title for ninth time",
+      "topic": "sports",
+      "source": {
+        "title": "Men\u2019s U-19 Asia Cup: India defeat Pakistan to clinch title for ninth time",
+        "url": "https://newsonair.gov.in/second-semi-final-of-mens-u19-asia-cup-cricket-between-india-afghanistan-underway-in-oman/",
+        "published_date": "2026-11-14"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 3,
+      "direction": "across",
+      "answer": "NEPAL",
+      "clue": "Railways approve weekly train service between ___ and India for convenience of pilgrims & tourists",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Railways approve weekly train service between Nepal and India for convenience of pilgrims & tourists",
+        "url": "https://newsonair.gov.in/railways-approve-weekly-train-service-between-nepal-and-india-for-convenience-of-pilgrims-tourists/",
+        "published_date": "2026-11-14"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "AMNESTY",
+      "clue": "In a letter to the authorities, ___ International urged them to conduct a prompt",
+      "topic": "current_affairs",
+      "source": {
+        "title": "International Human Rights organisation raises serious concern over brutal crackdown on protesters by Pak Forces in PoJK",
+        "url": "https://newsonair.gov.in/international-human-rights-organisation-raises-serious-concern-over-brutal-crackdown-on-protesters-by-pak-forces-in-pojk/",
+        "published_date": "2026-11-14"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 3,
+      "direction": "down",
+      "answer": "VENKATA",
+      "clue": "But Mohit found another stouthearted ally in 11th man C ___ (11 not out",
+      "topic": "sports",
+      "source": {
+        "title": "India clinch U-19 Asia Cup after one-wicket win over Pakistan",
+        "url": "https://www.siasat.com/india-clinch-u-19-asia-cup-after-one-wicket-win-over-pakistan-3577596/",
+        "published_date": "2026-11-14"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "AVENGERS",
+      "clue": "___: Endgame Exposed the TVA\u2019s Biggest Double Standard & Loki Ended Up Paying The Price!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Endgame Exposed the TVA\u2019s Biggest Double Standard & Loki Ended Up Paying The Price!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1319681",
+        "published_date": "2026-11-14"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 8,
+      "direction": "down",
+      "answer": "SUMMIT",
+      "clue": "49th ASEAN ___ to begin in the Philippines tomorrow",
+      "topic": "current_affairs",
+      "source": {
+        "title": "49th ASEAN Summit to begin in the Philippines tomorrow",
+        "url": "https://newsonair.gov.in/49th-asean-summit-to-begin-in-the-philippines-tomorrow/",
+        "published_date": "2026-11-14"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 1,
+      "direction": "across",
+      "answer": "KOKI",
+      "clue": "The 25-year-old Indian shuttler will now face Japan\u2019s ___ Watanabe in the title clash tomorrow.",
+      "topic": "sports",
+      "source": {
+        "title": "Badminton: Indian shuttler Lakshya Sen storms into singles final",
+        "url": "https://newsonair.gov.in/badminton-indian-shuttlers-k-srikanth-and-lakshya-sen-advance-to-mens-singles-qrtfinals/",
+        "published_date": "2026-11-14"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "REALLY",
+      "clue": "Was Jason Voorhees Ever ___ Dead In Friday The 13th?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Friday the 13th: Why Jason Voorhees Refuses To Stay Dead No Matter How Many Times He\u2019s Killed",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1319690",
+        "published_date": "2026-11-14"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "7A",
+          "guess": "KOKI"
+        },
+        {
+          "word": "1D",
+          "guess": "ASIA"
+        },
+        {
+          "word": "4D",
+          "guess": "VENKATA"
+        },
+        {
+          "word": "6D",
+          "guess": "SUMMIT"
+        },
+        {
+          "word": "5A",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "1D",
+          "guess": "ASIA"
+        },
+        {
+          "word": "8A",
+          "guess": "REALLY"
+        },
+        {
+          "word": "6D",
+          "guess": "SUMMIT"
+        },
+        {
+          "word": "5A",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "7A",
+          "guess": "WHAT"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "3D",
+          "guess": "AMNESTY"
+        },
+        {
+          "word": "1D",
+          "guess": "ASIA"
+        },
+        {
+          "word": "6D",
+          "guess": "SUMMIT"
+        },
+        {
+          "word": "5A",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "7A",
+          "guess": "SOLO"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-12",
+  "news_date": "2026-11-12",
+  "grid": [
+    "#######M#",
+    "#######O#",
+    "#######D#",
+    "##OLYMPIC",
+    "#H#A#I##A",
+    "#U#N#K##V",
+    "BANK#E##I",
+    "#N#A####L",
+    "#G##NEPAL"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 8,
+      "direction": "down",
+      "answer": "MODI",
+      "clue": "Agricultural development, smarter farming and empowerment key to building Viksit Bharat, says PM ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Agricultural development, smarter farming and empowerment key to building Viksit Bharat, says PM Modi",
+        "url": "https://newsonair.gov.in/agricultural-development-smarter-farming-and-empowerment-key-to-building-viksit-bharat-says-pm-modi/",
+        "published_date": "2026-11-12"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "OLYMPIC",
+      "clue": "\u2026 3-positions bronze medallist Niraj Kumar to secure an LA ___ quota place.",
+      "topic": "sports",
+      "source": {
+        "title": "Vivaan Kapoor wins silver in\u00a0 men\u2019s trap event at ISSF: Secures LA Olympics quota",
+        "url": "https://newsonair.gov.in/vivaan-kapoor-wins-silver-in-mens-trap-event-at-issf/",
+        "published_date": "2026-11-12"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 4,
+      "col": 4,
+      "direction": "down",
+      "answer": "LANKA",
+      "clue": "India-Sri ___ Innovation Forum provides platform for entrepreneurs and investors",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India-Sri Lanka Innovation Forum provides platform for entrepreneurs and investors",
+        "url": "https://newsonair.gov.in/india-sri-lanka-innovation-forum-provides-platform-for-entrepreneurs-and-investors/",
+        "published_date": "2026-11-12"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 4,
+      "col": 6,
+      "direction": "down",
+      "answer": "MIKE",
+      "clue": "Even his Yes, Dear co-star ___ O\u2019Malley revealed that Clark had invested \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anthony Clark Net Worth 2026: How The Yes, Dear Sitcom Star Built A Million-Dollar Fortune",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1319060",
+        "published_date": "2026-11-12"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "answer": "CAVILL",
+      "clue": "Henry ___ Was Fired In A Terrible Way By James Gunn From DC Universe",
+      "topic": "entertainment",
+      "source": {
+        "title": "Henry Cavill Was Fired In A Terrible Way By James Gunn From DC Universe; Will The OG Superman Ever Return?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1319038",
+        "published_date": "2026-11-12"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 5,
+      "col": 2,
+      "direction": "down",
+      "answer": "HUANG",
+      "clue": "Nvidia CEO Jensen ___ resigns amid growing controversies; Kress becomes interim CEO",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nvidia CEO Jensen Huang resigns amid growing controversies; Kress becomes interim CEO",
+        "url": "https://newsonair.gov.in/nvidia-ceo-jensen-huang-resigns-amid-growing-controversies-kress-becomes-interim-ceo/",
+        "published_date": "2026-11-12"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "BANK",
+      "clue": "The Reserve ___ of India (RBI) has issued consolidated directions on domestic money transfers",
+      "topic": "current_affairs",
+      "source": {
+        "title": "RBI issues new domestic transfer guidelines",
+        "url": "https://newsonair.gov.in/rbi-issues-new-domestic-transfer-guidelines/",
+        "published_date": "2026-11-12"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 5,
+      "direction": "across",
+      "answer": "NEPAL",
+      "clue": "___: 14 killed, 6 injured in road accident",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nepal: 14 killed, 6 injured in road accident",
+        "url": "https://newsonair.gov.in/nepal-14-killed-6-injured-in-road-accident/",
+        "published_date": "2026-11-12"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "3D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "2A",
+          "guess": "OLYMPIC"
+        },
+        {
+          "word": "5D",
+          "guess": "CAVILL"
+        },
+        {
+          "word": "1D",
+          "guess": "MODI"
+        },
+        {
+          "word": "8A",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "MIKE"
+        },
+        {
+          "word": "6D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "3D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "5D",
+          "guess": "CAVILL"
+        },
+        {
+          "word": "1D",
+          "guess": "MODI"
+        },
+        {
+          "word": "8A",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "7A",
+          "guess": "BANK"
+        },
+        {
+          "word": "3D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "5D",
+          "guess": "CAVILL"
+        },
+        {
+          "word": "1D",
+          "guess": "MODI"
+        },
+        {
+          "word": "8A",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

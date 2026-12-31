@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-11-23",
+  "news_date": "2026-11-23",
+  "grid": [
+    "##S##NAVY",
+    "M#T#####A",
+    "A#R#####G",
+    "D#A#SINGH",
+    "D#I#U###O",
+    "OTTERS##U",
+    "X###J###B",
+    "##ADITYA#",
+    "####T####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "STRAIT",
+      "clue": "Iran says security in ___ of Hormuz can be restored if US fulfils its commitments",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Iran says security in Strait of Hormuz can be restored if US fulfils its commitments",
+        "url": "https://newsonair.gov.in/iran-says-security-in-strait-of-hormuz-can-be-restored-if-us-fulfils-its-commitments/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 6,
+      "direction": "across",
+      "answer": "NAVY",
+      "clue": "Tomorrow, Nov 24th, CAG Delhi will take on Indian ___ Mumbai at 2:15 PM.",
+      "topic": "sports",
+      "source": {
+        "title": "Punjab Police beat CAG Delhi 3-1 in Pool-C match at 43rd Indian Oil Servo Surjit Hockey Tournament",
+        "url": "https://newsonair.gov.in/punjab-police-beat-cag-delhi-3-1-in-pool-c-match-at-43rd-indian-oil-servo-surjit-hockey-tournament/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "YAGHOUB",
+      "clue": "When his fellow worker and friend ___ mysteriously disappears, Havar begins searching for answers.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Iranian film \u2018Poultry Farm\u2019 explores challenges faced by undocumented children at 57th IFFI",
+        "url": "https://newsonair.gov.in/iranian-film-poultry-farm-explores-challenges-faced-by-undocumented-children-at-57th-iffi/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "MADDOX",
+      "clue": "but United Artists executive Sandy ___ pushes for a known star in the lead.",
+      "topic": "entertainment",
+      "source": {
+        "title": "I Play Rocky Ending Explained: How Sylvester Stallone Fought To Play Rocky & What The Final Scene Means?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1322327",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 5,
+      "direction": "across",
+      "answer": "SINGH",
+      "clue": "Union Minister Shivraj ___ Chouhan inaugurates Saras Shakti Food Festival 2026 in New Delhi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Union Minister Shivraj Singh Chouhan inaugurates Saras Shakti Food Festival 2026 in New Delhi",
+        "url": "https://newsonair.gov.in/union-minister-shivraj-singh-chouhan-inaugurates-saras-shakti-food-festival-2026-in-new-delhi/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 5,
+      "direction": "down",
+      "answer": "SURJIT",
+      "clue": "43rd IndianOil SERVO ___ Hockey Tournament",
+      "topic": "sports",
+      "source": {
+        "title": "43rd IndianOil SERVO Surjit Hockey Tournament: Indian Oil Mumbai & BSF Jalandhar match ends in 1- 1 draw",
+        "url": "https://newsonair.gov.in/43rd-indianoil-servo-surjit-hockey-tournament-indian-oil-mumbai-bsf-jalandhar-match-ends-in-1-1-draw/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 1,
+      "direction": "across",
+      "answer": "OTTERS",
+      "clue": "which concluded at the ___ Club in Mumbai yesterday.",
+      "topic": "sports",
+      "source": {
+        "title": "Abhay Singh & Akanksha Salunkhe clinch singles titles at National Squash Championships 2026",
+        "url": "https://newsonair.gov.in/abhay-singh-akanksha-salunkhe-clinch-singles-titles-at-national-squash-championships-2026/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 3,
+      "direction": "across",
+      "answer": "ADITYA",
+      "clue": "___ Datt Celebrates 30 Years Of Friendship With Emraan Hashmi Ahead Of Gunmaaster G9 Release",
+      "topic": "entertainment",
+      "source": {
+        "title": "Aditya Datt Celebrates 30 Years Of Friendship With Emraan Hashmi Ahead Of Gunmaaster G9 Release",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1322347",
+        "published_date": "2026-11-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SINGH"
+        },
+        {
+          "word": "2A",
+          "guess": "NAVY"
+        },
+        {
+          "word": "1D",
+          "guess": "STRAIT"
+        },
+        {
+          "word": "6A",
+          "guess": "OTTERS"
+        },
+        {
+          "word": "5D",
+          "guess": "SURJIT"
+        },
+        {
+          "word": "7A",
+          "guess": "ADITYA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "MADDOX"
+        },
+        {
+          "word": "5A",
+          "guess": "SINGH"
+        },
+        {
+          "word": "1D",
+          "guess": "STRAIT"
+        },
+        {
+          "word": "7A",
+          "guess": "ADITYA"
+        },
+        {
+          "word": "5D",
+          "guess": "SURJIT"
+        },
+        {
+          "word": "2A",
+          "guess": "FILM"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "YAGHOUB"
+        },
+        {
+          "word": "5A",
+          "guess": "SINGH"
+        },
+        {
+          "word": "1D",
+          "guess": "STRAIT"
+        },
+        {
+          "word": "7A",
+          "guess": "ADITYA"
+        },
+        {
+          "word": "5D",
+          "guess": "SURJIT"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

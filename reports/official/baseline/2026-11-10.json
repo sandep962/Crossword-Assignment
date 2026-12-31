@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-11-10",
+  "news_date": "2026-11-10",
+  "grid": [
+    "#####GILL",
+    "SINGH#N##",
+    "###A##B##",
+    "#COMEBACK",
+    "###E##R#H",
+    "####O#A#Y",
+    "####N#J#O",
+    "####C###D",
+    "#NARENDRA"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 6,
+      "direction": "across",
+      "answer": "GILL",
+      "clue": "Shubman ___ and KL Rahul will join India\u2019s Test squad in Wellington.",
+      "topic": "sports",
+      "source": {
+        "title": "Men\u2019s Cricket: 3rd ODI between India and New Zealand at Hamilton abandoned due to rain",
+        "url": "https://newsonair.gov.in/mens-cricket-3rd-odi-between-india-new-zealand-delayed-due-to-rain/",
+        "published_date": "2026-11-10"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "INBARAJ",
+      "clue": "Scene Ending Explained: Will ___ Return To Hunt Victor?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Scene Ending Explained: Will Inbaraj Return To Hunt Victor? Is A Suriya Vs Tovino Thomas Showdown On The Cards?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1318380",
+        "published_date": "2026-11-10"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "SINGH",
+      "clue": "Minister of State for Earth Sciences Dr Jitendra ___ calls for accessible science communication",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Minister of State for Earth Sciences Dr Jitendra Singh calls for accessible science communication",
+        "url": "https://newsonair.gov.in/minister-of-state-for-earth-sciences-dr-jitendra-singh-calls-for-accessible-science-communication/",
+        "published_date": "2026-11-10"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 4,
+      "direction": "down",
+      "answer": "GAME",
+      "clue": "The Blind ___ OTT Release Date Update",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Blind Game OTT Release Date Update: When & Where To Watch Arjun Rampal & Priyamani\u2019s Thriller Film",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1318405",
+        "published_date": "2026-11-10"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "COMEBACK",
+      "clue": "Ebenezer First Reactions Out: Critics Praise Johnny Depp\u2019s ___ As Scrooge",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ebenezer First Reactions Out: Critics Praise Johnny Depp\u2019s Comeback As Scrooge, Calling The Film Haunting & Deeply Moving!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1318419",
+        "published_date": "2026-11-10"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "answer": "KHYODA",
+      "clue": "___ Talik wins gold at Commonwealth Karate Championship in Glasgow",
+      "topic": "sports",
+      "source": {
+        "title": "Khyoda Talik wins gold at Commonwealth Karate Championship in Glasgow",
+        "url": "https://newsonair.gov.in/khyoda-talik-wins-gold-at-commonwealth-karate-championship-in-glasgow/",
+        "published_date": "2026-11-10"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 6,
+      "col": 5,
+      "direction": "down",
+      "answer": "ONCE",
+      "clue": "Johnny Depp ___ Caught Christina Applegate\u2019s Eye: The Surprising Story Behind Her Celebrity Crush",
+      "topic": "entertainment",
+      "source": {
+        "title": "Johnny Depp Once Caught Christina Applegate\u2019s Eye: The Surprising Story Behind Her Celebrity Crush",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1318443",
+        "published_date": "2026-11-10"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "NARENDRA",
+      "clue": "Prime Minister ___ Modi has emphasized that endless war must give way to end of war.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India reiterates stand on Russia-Ukraine conflict",
+        "url": "https://newsonair.gov.in/india-reiterates-stand-on-russia-ukraine-conflict/",
+        "published_date": "2026-11-10"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SINGH"
+        },
+        {
+          "word": "2D",
+          "guess": "INBARAJ"
+        },
+        {
+          "word": "7D",
+          "guess": "ONCE"
+        },
+        {
+          "word": "5A",
+          "guess": "COMEBACK"
+        },
+        {
+          "word": "1A",
+          "guess": "GILL"
+        },
+        {
+          "word": "6D",
+          "guess": "KHYODA"
+        },
+        {
+          "word": "4D",
+          "guess": "GAME"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SINGH"
+        },
+        {
+          "word": "2D",
+          "guess": "INBARAJ"
+        },
+        {
+          "word": "5A",
+          "guess": "COMEBACK"
+        },
+        {
+          "word": "7D",
+          "guess": "ONCE"
+        },
+        {
+          "word": "6D",
+          "guess": "KHYODA"
+        },
+        {
+          "word": "4D",
+          "guess": "GAME"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SINGH"
+        },
+        {
+          "word": "7D",
+          "guess": "ONCE"
+        },
+        {
+          "word": "8A",
+          "guess": "NARENDRA"
+        },
+        {
+          "word": "2D",
+          "guess": "INBARAJ"
+        },
+        {
+          "word": "5A",
+          "guess": "COMEBACK"
+        },
+        {
+          "word": "6D",
+          "guess": "KHYODA"
+        },
+        {
+          "word": "4D",
+          "guess": "GAME"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    }
+  ]
+}

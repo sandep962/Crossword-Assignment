@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-10-18",
+  "news_date": "2026-10-18",
+  "grid": [
+    "D####S##T",
+    "U##SQUASH",
+    "R##H#H##A",
+    "GUJARAT#L",
+    "A##I#N##A",
+    "###L#A##I",
+    "NUNEZ###V",
+    "###S####A",
+    "##BHARAT#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "DURGA",
+      "clue": "___ Puja celebrations on across the country with colourful illuminations, beautifully decorated pandals",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Durga Puja celebrations on across the country with colourful illuminations, beautifully decorated pandals",
+        "url": "https://newsonair.gov.in/durga-puja-celebrations-across-the-country-with-colourful-illuminations-beautifully-decorated-pandals/",
+        "published_date": "2026-10-18"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "SUHANA",
+      "clue": "His King, which also marks the big-screen debut of ___ Khan",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: With King, Shah Rukh Khan Is All Set To Push Akshay Kumar Out Of The Top 3 In Koimoi Star Ranking!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1312882",
+        "published_date": "2026-10-18"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "THALAIVA",
+      "clue": "In the post-COVID era, ___ has had five theatrical releases so far",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: Rajinikanth Becomes 2nd Kollywood Star To Enter 1000 Crore Net Club In The Post-COVID Era!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1312867",
+        "published_date": "2026-10-18"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 2,
+      "col": 4,
+      "direction": "across",
+      "answer": "SQUASH",
+      "clue": "___: Second-seeded Lokesh Subramani wins boys\u2019 U-17 title",
+      "topic": "sports",
+      "source": {
+        "title": "Squash: Second-seeded Lokesh Subramani wins boys\u2019 U-17 title",
+        "url": "https://newsonair.gov.in/squash-second-seeded-lokesh-subramani-wins-boys-u-17-title/",
+        "published_date": "2026-10-18"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 4,
+      "direction": "down",
+      "answer": "SHAILESH",
+      "clue": "In the Indian elite men\u2019s race, ___ Kushwaha won in one hour",
+      "topic": "sports",
+      "source": {
+        "title": "Kenya\u2019s Charles Matata breaks course record to win men\u2019s elite race at Vedanta Delhi Half Marathon",
+        "url": "https://newsonair.gov.in/kenyas-charles-matata-breaks-course-record-to-win-mens-elite-race-at-vedanta-delhi-half-marathon/",
+        "published_date": "2026-10-18"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "GUJARAT",
+      "clue": "The mini auction will allow all ten franchises Chennai Super Kings, Delhi Capitals, ___ Titans",
+      "topic": "sports",
+      "source": {
+        "title": "IPL 2027 mini auction likely to be held on December 16",
+        "url": "https://www.siasat.com/ipl-2027-mini-auction-likely-to-be-held-on-december-16-in-goa-3560295/",
+        "published_date": "2026-10-18"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "NUNEZ",
+      "clue": "Interior Minister Laurent ___ said More than 500 police officers, gendarmes and firefighters were injured.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "France: Police arrest 1,800 people after violent clashes during demonstration against rising living cost",
+        "url": "https://newsonair.gov.in/france-police-arrest-1800-people-after-violent-clashes-during-demonstration-against-rising-living-cost/",
+        "published_date": "2026-10-18"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "answer": "BHARAT",
+      "clue": "Namo ___ rapid rail ushering in new era of regional connectivity in India",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Namo Bharat rapid rail ushering in\u00a0 new era of regional connectivity in India, says Urban Affairs Minister",
+        "url": "https://newsonair.gov.in/namo-bharat-rapid-rail-ushering-in-new-era-of-regional-connectivity-in-india-says-urban-affairs-minister/",
+        "published_date": "2026-10-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "SHAILESH"
+        },
+        {
+          "word": "5A",
+          "guess": "GUJARAT"
+        },
+        {
+          "word": "7A",
+          "guess": "BHARAT"
+        },
+        {
+          "word": "1D",
+          "guess": "DURGA"
+        },
+        {
+          "word": "4A",
+          "guess": "SQUASH"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "THALAIVA"
+        },
+        {
+          "word": "4A",
+          "guess": "SQUASH"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "7A",
+          "guess": "BHARAT"
+        },
+        {
+          "word": "1D",
+          "guess": "DURGA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "NUNEZ"
+        },
+        {
+          "word": "7A",
+          "guess": "BHARAT"
+        },
+        {
+          "word": "4A",
+          "guess": "SQUASH"
+        },
+        {
+          "word": "1D",
+          "guess": "DURGA"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

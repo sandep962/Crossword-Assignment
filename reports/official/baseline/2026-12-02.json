@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "baseline/2026-12-02",
+  "news_date": "2026-12-02",
+  "grid": [
+    "RESEARCH#",
+    "##H######",
+    "M#O#U#G##",
+    "E#W#SHAH#",
+    "G#E#E#M##",
+    "HYDERABAD",
+    "W#####H##",
+    "A#BRITISH",
+    "L#####R##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "RESEARCH",
+      "clue": "head of the ministry\u2019s Directorate of Defence ___ and Development.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Israel successfully tests next-generation Arrow 4 missile interceptor",
+        "url": "https://newsonair.gov.in/israel-successfully-tests-next-generation-arrow-4-missile-interceptor/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "SHOWED",
+      "clue": "Home Alone Already ___ Us What Kevin\u2019s Mother\u2019s Profession Was As it turns out",
+      "topic": "entertainment",
+      "source": {
+        "title": "Home Alone: How Did The McCallisters Afford Their Massive House? The Answer Reveals Just How Wealthy Kevin\u2019s Family Really Was!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1324276",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 1,
+      "direction": "down",
+      "answer": "MEGHWAL",
+      "clue": "Law and Justice Minister Arjun Ram ___ moved the Constitution Amendment Bill and the Delimitation Bill",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi says 33% reservation for women is single biggest decision to empower women after independence",
+        "url": "https://newsonair.gov.in/pm-modi-says-33-reservation-for-women-is-single-biggest-decision-to-empower-women-after-independence/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 5,
+      "direction": "down",
+      "answer": "USER",
+      "clue": "Language: English Available On: Prime Video Runtime: 113 Minutes ___ Rating: It\u2019s the season!",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Man With The Bag Movie Review: All Nice & No Naughty! Arnold Schwarzenegger\u2019s Christmas Film Plays It Too Safe",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1324499",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 7,
+      "direction": "down",
+      "answer": "GAMBHIR",
+      "clue": "Explained: Why Gautam ___ is facing backlash after NZ Test series",
+      "topic": "sports",
+      "source": {
+        "title": "Explained: Why Gautam Gambhir is facing backlash after NZ Test series",
+        "url": "https://www.siasat.com/explained-why-gautam-gambhir-is-facing-backlash-after-nz-test-series-3591667/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 5,
+      "direction": "across",
+      "answer": "SHAH",
+      "clue": "Nepal\u2019s 10th National Games have been formally inaugurated by Prime Minister Balendra ___ in Birendranagar",
+      "topic": "sports",
+      "source": {
+        "title": "Nepal\u2019s 10th National Games begin in Karnali Province",
+        "url": "https://newsonair.gov.in/nepals-10th-national-games-begin-in-karnali-province/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 1,
+      "direction": "across",
+      "answer": "HYDERABAD",
+      "clue": "___: What\u2019s happening at Hussain Sagar from Dec 11 to 22?",
+      "topic": "sports",
+      "source": {
+        "title": "Hyderabad: What\u2019s happening at Hussain Sagar from Dec 11 to 22?",
+        "url": "https://www.siasat.com/hyderabad-whats-happening-at-hussain-sagar-from-dec-11-to-22-3591178/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 3,
+      "direction": "across",
+      "answer": "BRITISH",
+      "clue": "Pictures/Wikipedia) The world of cinema mourns the loss of legendary ___ actor Michael Caine",
+      "topic": "entertainment",
+      "source": {
+        "title": "Michael Caine & Christopher Nolan\u2019s Box Office Collaborations Ranked: The Dark Knight Rises Takes The Crown Worldwide",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1324622",
+        "published_date": "2026-12-02"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "5D",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "7A",
+          "guess": "HYDERABAD"
+        },
+        {
+          "word": "1A",
+          "guess": "PHYSICAL"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 3,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "USER"
+        },
+        {
+          "word": "5D",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "8A",
+          "guess": "BRITISH"
+        },
+        {
+          "word": "2D",
+          "guess": "SHOWED"
+        },
+        {
+          "word": "7A",
+          "guess": "HYDERABAD"
+        },
+        {
+          "word": "1A",
+          "guess": "BUSINESS"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "MEGHWAL"
+        },
+        {
+          "word": "5D",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "1A",
+          "guess": "RESEARCH"
+        },
+        {
+          "word": "7A",
+          "guess": "HYDERABAD"
+        },
+        {
+          "word": "6A",
+          "guess": "THAT"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

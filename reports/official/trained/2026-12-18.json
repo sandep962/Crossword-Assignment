@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-18",
+  "news_date": "2026-12-18",
+  "grid": [
+    "S#HETMYER",
+    "H#####O##",
+    "I###B#U##",
+    "PREDICT#S",
+    "#O##R#H#U",
+    "#Y##L###H",
+    "#A#SASKIA",
+    "#L######N",
+    "#S######A"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "SHIP",
+      "clue": "Indian Naval ___ Ikshak and a P-8I LRMR aircraft",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian Navy intercepts synthetic drugs worth over \u20b9500 crore in anti-narcotics operation",
+        "url": "https://newsonair.gov.in/indian-navy-intercepts-synthetic-drugs-worth-over-%e2%82%b9500-crore-in-anti-narcotics-operation/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 3,
+      "direction": "across",
+      "answer": "HETMYER",
+      "clue": "SRH expected ___ to fetch higher auction price: Varun Aaron",
+      "topic": "sports",
+      "source": {
+        "title": "SRH expected Hetmyer to fetch higher auction price: Varun Aaron",
+        "url": "https://www.siasat.com/srh-expected-hetmyer-to-fetch-higher-auction-price-varun-aaron-3603945/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "YOUTH",
+      "clue": "Khelo India ___ Games: Ranaware, Krishna Chandra set records",
+      "topic": "sports",
+      "source": {
+        "title": "Khelo India Youth Games: Ranaware, Krishna Chandra set records",
+        "url": "https://www.siasat.com/khelo-india-youth-games-ranaware-krishna-chandra-set-records-3603944/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 5,
+      "direction": "down",
+      "answer": "BIRLA",
+      "clue": "India must become global pharma powerhouse by 2047: LS Speaker Om ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India must become global pharma powerhouse by 2047: LS Speaker Om Birla",
+        "url": "https://newsonair.gov.in/india-must-become-global-pharma-powerhouse-by-2047-ls-speaker-om-birla/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "PREDICT",
+      "clue": "The Most Scandalous Divorce Could ___ Bertha & George\u2019s Future A Couple Of Lies Ending Explained",
+      "topic": "entertainment",
+      "source": {
+        "title": "Beverly Hills, 90210: The Personal Connection That Made Michael Durrell\u2019s Role Unforgettable To Tori Spelling",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1329345",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 2,
+      "direction": "down",
+      "answer": "ROYALS",
+      "clue": "Hyderabad batter bought by Rajasthan ___ at IPL auction",
+      "topic": "sports",
+      "source": {
+        "title": "Hyderabad batter bought by Rajasthan Royals at IPL auction",
+        "url": "https://www.siasat.com/hyderabad-batter-bought-by-rajasthan-royals-at-ipl-auction-3603456/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "answer": "SUHANA",
+      "clue": "King: Shah Rukh Khan Unveils ___ Khan\u2019s Fierce",
+      "topic": "entertainment",
+      "source": {
+        "title": "King: Shah Rukh Khan Unveils Suhana Khan\u2019s Fierce, Relentless & Ruthless First Look, Announces Advance Booking Open!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1328481",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 7,
+      "col": 4,
+      "direction": "across",
+      "answer": "SASKIA",
+      "clue": "while veteran Joshna Chinappa got the better of ___ Beinhard to complete India\u2019s win.",
+      "topic": "sports",
+      "source": {
+        "title": "India men storm into semifinals of World Squash Team Championships in Cheongju, South Korea",
+        "url": "https://newsonair.gov.in/india-men-storm-into-semifinals-of-world-squash-team-championships-in-cheongju-south-korea/",
+        "published_date": "2026-12-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SASKIA"
+        },
+        {
+          "word": "7D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "3D",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "2A",
+          "guess": "HETMYER"
+        },
+        {
+          "word": "6D",
+          "guess": "ROYALS"
+        },
+        {
+          "word": "4D",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "PREDICT"
+        },
+        {
+          "word": "3D",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "6D",
+          "guess": "ROYALS"
+        },
+        {
+          "word": "2A",
+          "guess": "HETMYER"
+        },
+        {
+          "word": "7D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "4D",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "2A",
+          "guess": "HETMYER"
+        },
+        {
+          "word": "6D",
+          "guess": "ROYALS"
+        },
+        {
+          "word": "7D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "1D",
+          "guess": "SHIP"
+        },
+        {
+          "word": "4D",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

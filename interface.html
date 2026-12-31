@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pressgrid · News crosswords</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f8f7ef;color:#163530;font:16px/1.45 system-ui,sans-serif}
+body,button,select{color:#163530}
+header,main{max-width:1110px;margin:auto;padding:0 24px}
+header,.line,nav,.actions,.tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.line{justify-content:space-between}
+header{padding-block:18px;border-bottom:3px double #163530}
+.brand{font:bold 36px Georgia;letter-spacing:-2px;display:flex;align-items:center;gap:10px}
+.logo{display:grid;grid-template-columns:repeat(3,10px);gap:2px}
+.logo i{height:10px;background:#16574c}
+.logo i:nth-child(3n){background:#eab545}
+.logo i:nth-child(2),.logo i:nth-child(7){visibility:hidden}
+button,select,.file{background:transparent;border:1px solid #b6c5bb;padding:10px 15px;border-radius:7px;cursor:pointer;font:600 14px system-ui}
+button:hover,.file:hover{background:#e0eee6}
+button:focus-visible,select:focus-visible{outline:3px solid #db851c}
+.primary,nav .on,.primary:hover{background:#135849;color:white;border-color:#135849}
+nav button{border:0}
+h1,h2,h3{font-family:Georgia,serif;margin:0;line-height:1.15}
+h1{font-size:clamp(30px,4vw,47px);letter-spacing:-1.5px}
+h2{font-size:27px}
+h3{font-size:21px}
+small,.muted{color:#50665e;font-size:14px}
+.intro{margin:25px 0 20px}
+.columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,55px);align-items:start}
+#board{display:grid;grid-template-columns:repeat(9,1fr);background:#192e2d;gap:1px;padding:3px;aspect-ratio:1;border-radius:5px;overflow:hidden}
+.cell{position:relative;background:white;border-radius:0;padding:0;border:0;min-width:0;font:600 clamp(17px,2.3vw,29px) Georgia}
+.cell b{position:absolute;left:5%;top:2%;font:600 clamp(9px,1vw,12px) system-ui}
+.cell.lit,.clue.lit{background:#c2e6d9}
+.cell.current{background:#ffda74}
+.cell.wrong{color:#b32627;box-shadow:inset 0 -4px #c13c3e}
+.cell.right{color:#087952}
+#prompt{border-left:5px solid #e9ad36;background:#fff1ca;padding:12px 15px;min-height:76px;display:flex;gap:14px;align-items:center;font:19px/1.3 Georgia}
+#prompt strong{font:700 15px system-ui}
+.tools{justify-content:space-between;margin-bottom:12px;font-variant-numeric:tabular-nums}
+.actions{margin:14px 0}
+.clue{display:flex;gap:10px;align-items:baseline;text-align:left;width:100%;padding:9px 10px;border:0;border-radius:4px;font-size:15px;font-weight:400;line-height:1.38}
+.clue strong{min-width:22px;font-size:14px}
+.clue span{flex:1}
+.clue small{white-space:nowrap}
+section h3{border-bottom:1px solid #a5b3a7;padding-bottom:7px;margin:18px 0 5px}
+a{color:#155949}
+#status{font-weight:600;min-height:24px}
+details{border-top:1px solid #b6c5bb;margin:20px 0;padding:14px 0}
+summary{cursor:pointer;font-weight:600}
+#keys{display:none}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:15px 0}
+td,th{text-align:left;padding:10px 4px;border-bottom:1px solid #cbd5cc}
+.bar{background:#dce6de;border-radius:3px;margin:6px 0 18px}
+.bar div{background:#14715d;height:15px;border-radius:3px}
+#analysis{max-width:860px;margin:30px auto}
+#log{padding-left:24px;line-height:1.9}
+#log li:last-child{font-weight:bold}
+footer{padding:16px 0 35px;font-size:13px;color:#50665e}
+[hidden]{display:none!important}
+@media(max-width:790px){
+header,main{padding-inline:14px}
+header{padding-block:12px;gap:7px}
+nav{gap:1px}
+button,select,.file{padding:9px;font-size:13px}
+.columns{grid-template-columns:1fr;gap:6px}
+.intro{margin:15px 0}
+#keys{display:block;margin-top:9px;text-align:center}
+#keys button{width:9.6%;padding:9px 0;background:white;margin:1px 0}
+#prompt{font-size:16px;min-height:57px}
+#mobilePrompt{margin-bottom:8px}
+#board{max-width:490px;margin:auto}
+table{font-size:13px}
+.actions{gap:7px}
+}
+.brief{margin:0 0 18px;padding:12px 16px;border-left:4px solid #135849;background:#e3efe7;font-size:15px}#robot{margin-bottom:14px}#log{margin:6px 0;columns:2;font-size:14px}#result{font-size:14px}.intro{margin:15px 0 0}#board{max-width:465px;margin:auto}.tools{max-width:465px;margin:0 auto 10px}.clue{padding:7px;font-size:14px}#prompt{font-size:17px}details{margin:8px 0}#robot .actions{margin-top:0}#picker{margin:16px 0}
+#picker input{font:inherit;padding:8px;border:1px solid #a5b3a7;border-radius:6px;background:white;color:inherit;max-width:100%}
+#picker .actions{margin:8px 0}
+#notice{font-size:15px}
+#totals{font-weight:600;margin:8px 0}
+button:disabled{opacity:.55;cursor:wait}
+@media(max-width:790px){nav{gap:0}nav button{font-size:12px;padding:8px 6px}}
+</style>
+<header><div class="brand"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>Pressgrid</div>
+<nav><button id="watch">December retest</button><button id="explore">Explore by date</button><button id="learn">Learning & results</button></nav></header>
+<main>
+<section id="picker" hidden>
+<h1>Explore by date</h1>
+<form class="actions" id="request">
+<label>News date (IST) <input required type="date" id="customDate" value="2026-11-15"></label>
+<button id="generate" class="primary">Generate crossword</button>
+</form>
+<div id="notice" role="status">Choose any past date or today. Uncached dates need internet access and enough articles in all three subjects.</div>
+</section>
+<div id="game">
+<div class="line intro"><h1 id="heading">December retest</h1><div class="actions"><select id="day" aria-label="Puzzle date"></select><button id="download">↓ Save selected JSON</button><button class="primary" id="bundle">↓ Save all 3 JSONs (ZIP)</button></div></div>
+<div class="brief"><strong>Creator</strong> · One day of news, eight connected answers. December 31–January 2 are reserved for January 3. <strong>Player</strong> · Choose a reader and press Replay to watch the recorded guesses. Only correct guesses fill the grid.</div>
+<div id="totals" role="status"></div><div class="columns">
+<div>
+<div id="robot"><div class="actions"><select id="persona" aria-label="Reader"></select><button id="start" class="primary">▶ Replay</button><button id="step">Step →</button><button id="all">Watch all 3</button></div><div id="result" role="status"></div></div>
+<div class="tools"><strong id="progress"></strong><span id="clock"></span><button id="reset">Reset</button></div>
+<div id="mobilePrompt"></div><div id="board" aria-label="Crossword board"></div><ol id="log"></ol>
+
+</div>
+<section><div id="desktopPrompt"></div><div id="prompt"></div><div id="clues"></div>
+<details><summary>Article sources · may reveal answers</summary><div id="sources"></div></details>
+</section></div>
+<footer id="caption"></footer>
+</div>
+<div id="analysis" hidden></div>
+</main>
+<script>
+const data=__PRESSGRID_DATA__;
+const $=id=>document.getElementById(id);
+const names=['Sports','Entertainment','Current affairs'];
+const readers=['sports_fan','entertainment_fan','current_affairs_fan'];
+const limits=[3,4,6];
+const mobile=matchMedia('(max-width:790px)');
+function placePrompt(){ $(mobile.matches?'mobilePrompt':'desktopPrompt').append($('prompt')); }
+mobile.onchange=placePrompt;
+placePrompt();
+function node(tag,text,parent,cls=''){
+ const el=document.createElement(tag);
+ el.textContent=text;
+ el.className=cls;
+ parent.append(el);
+ return el;
+}
+function download(name,value){
+ saveBlob(name,new Blob([JSON.stringify(value,null,2)+'\n'],{type:'application/json'}));
+}
+function saveBlob(name,blob){
+ const url=URL.createObjectURL(blob);
+ const link=document.createElement('a');
+ link.href=url;
+ link.download=name;
+ link.click();
+ setTimeout(()=>URL.revokeObjectURL(url),5000);
+}
+data.puzzles.forEach(p=>$('day').add(new Option(new Date(p.news_date+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}),p.puzzle_id)));
+names.forEach((name,i)=>$('persona').add(new Option(name+' fan',i)));
+let puzzle,words,active,at,state,mode,interval,trace,turn,misses,hits;
+let extra=null, sequence=false, pending=false;
+const offline=location.protocol==='file:';
+$('customDate').max=new Date(Date.now()+19800000).toISOString().slice(0,10);
+if(data.calendar){
+ $('customDate').min='2026-10-01';
+ $('customDate').max='2026-12-30';
+ $('generate').textContent='Open puzzle';
+ $('notice').textContent='Browse 91 recorded games from 1 October to 30 December 2026. Run python web.py locally to generate new puzzles.';
+}else if(offline){
+ $('request').hidden=true;
+ $('notice').textContent='Generation requires the Python engine. In the Pressgrid folder run python web.py, then select Explore by date in the browser window it opens.';
+}
+const empty=()=>({letters:{}});
+function select(w,c=w.cells[0]){
+ active=w;
+ at=c;
+ paint();
+}
+function paint(){
+ $('prompt').replaceChildren();
+ node('strong',active.id,$('prompt'));
+ node('span',active.label+' ('+active.answer.length+')',$('prompt'));
+ for(const w of words){
+  $(w.id).classList.toggle('lit',active===w);
+  for(const c of w.cells){
+   const cell=$('sq'+c);
+   cell.lastChild.textContent=state.letters[c]||'';
+   cell.classList.toggle('lit',active.cells.includes(c));
+   cell.classList.toggle('current',at===c);
+   cell.setAttribute('aria-label','Row '+(1+Math.floor(c/9))+' column '+(1+c%9)+' '+(state.letters[c]||'blank'));
+  }
+ }
+ $('progress').textContent='Correct: '+hits+' of 8 · Goal: 5–6';
+ $('clock').textContent='Guesses made: '+turn;
+}
+function stop(){
+ clearInterval(interval);
+ interval=null;
+ $('start').textContent='▶ Replay';
+}
+function init(nextMode,keepSequence=false){
+ if(!keepSequence){
+  sequence=false;
+  $('totals').textContent='';
+ }
+ const exploring=nextMode==='explore';
+ $('picker').hidden=!exploring;
+ $('day').hidden=exploring;
+ $('bundle').hidden=exploring;
+ stop();
+ mode=nextMode;
+ for(const id of ['watch','explore','learn']) $(id).classList.toggle('on',id===mode);
+ $('game').hidden=mode==='learn'||(exploring&&!extra);
+ $('analysis').hidden=mode!=='learn';
+ if($('game').hidden) return;
+ $('log').replaceChildren();
+ $('sources').replaceChildren();
+ $('sources').parentElement.open=false;
+ puzzle=exploring?extra:data.puzzles[$('day').selectedIndex];
+ $('heading').textContent=exploring?puzzle.news_date:'December retest';
+ $('download').textContent=exploring?(data.calendar?'↓ Save puzzle JSON':'↓ Save generated JSON'):'↓ Save selected JSON';
+ state=empty();
+ turn=misses=hits=0;
+ trace=puzzle.plays.find(p=>p.persona===readers[$('persona').selectedIndex]);
+ $('result').textContent='Stops after '+limits[$('persona').selectedIndex]+' consecutive misses.';
+ $('caption').textContent=exploring?'This puzzle includes all three reader histories.':'Extract the ZIP to get final-1.json, final-2.json and final-3.json. Each puzzle includes all three readers’ attempts.';
+ words=puzzle.words.map(w=>({...w,label:w.clue,cells:Array.from(w.answer,(_,i)=>(w.row-1)*9+w.col-1+i*(w.direction==='across'?1:9))}));
+ $('board').replaceChildren();
+ $('clues').replaceChildren();
+ for(let c=0;c<81;c++){
+  const matches=words.filter(w=>w.cells.includes(c));
+  if(!matches.length){node('div','',$('board'));continue;}
+  const cell=node('button','',$('board'),'cell');
+  cell.id='sq'+c;
+  const start=matches.find(w=>w.cells[0]===c);
+  node('b',start?start.id.slice(0,-1):'',cell);
+  node('span','',cell);
+  cell.onclick=()=>{
+   const current=matches.indexOf(active);
+   select(current<0?matches[0]:matches[(current+Number(at===c))%matches.length],c);
+  };
+ }
+ for(const dir of ['across','down']){
+  node('h3',dir==='across'?'Across':'Down',$('clues'));
+  for(const w of words.filter(w=>w.direction===dir)){
+   const btn=node('button','',$('clues'),'clue');
+   btn.id=w.id;
+   node('strong',w.id,btn);
+   node('span',w.label,btn);
+   node('small','('+w.answer.length+')',btn);
+   btn.onclick=()=>select(w,w.cells.find(c=>!state.letters[c]));
+   const a=node('a',w.id+' · '+w.source.title,node('p','',$('sources')));
+   a.href=w.source.url;
+   a.target='_blank';
+   a.rel='noopener noreferrer';
+  }
+ }
+ select(words.find(w=>w.direction==='across')||words[0]);
+}
+$('bundle').onclick=()=>{
+ const bytes=Uint8Array.from(atob(data.archive), c=>c.charCodeAt(0));
+ saveBlob('Pressgrid-3-puzzles.zip',new Blob([bytes],{type:'application/zip'}));
+};
+$('download').onclick=()=>download(puzzle.puzzle_id+'.json',puzzle);
+$('reset').onclick=()=>init(mode);
+function advance(){
+ if(turn>=trace.attempts.length)return;
+ const move=trace.attempts[turn++];
+ const w=words.find(w=>w.id===move.word);
+ const correct=move.guess===w.answer;
+ if(correct){
+  hits++;misses=0;
+  w.cells.forEach((c,i)=>state.letters[c]=move.guess[i]);
+ }else misses++;
+ select(w);
+ node('li',w.id+' · '+(move.guess||'No guess')+(correct?' ✓':' ×'),$('log'));
+ $('result').textContent='Streak of misses: '+misses+' / '+limits[$('persona').selectedIndex];
+ if(turn===trace.attempts.length){
+  stop();
+  if(sequence){
+   const index=$('persona').selectedIndex;
+   $('totals').textContent+= (index?' · ':'')+names[index]+' '+hits+'/8';
+   if(index<2){
+    interval=setTimeout(()=>{
+     $('persona').selectedIndex=index+1;
+     init(mode,true);
+     begin();
+    },1500);
+    $('start').textContent='Stop';
+   }else sequence=false;
+  }
+  $('result').textContent=(trace.gave_up?'Miss limit reached':'Finished')+' · '+hits+' of 8 solved · '+(hits===5||hits===6?'In range':hits<5?'Below target':'Above target');
+ }
+}
+$('step').onclick=()=>{sequence=false;stop();advance();};
+$('all').onclick=()=>{
+ $('persona').selectedIndex=0;
+ init(mode);
+ sequence=true;
+ begin();
+};
+function begin(){
+ $('start').textContent='Pause';
+ interval=setInterval(advance,sequence?800:1400);
+ advance();
+}
+$('start').onclick=()=>{
+ if(interval){sequence=false;stop();return;}
+ if(turn===trace.attempts.length)init(mode);
+ begin();
+};
+$('day').onchange=()=>init(mode);
+$('persona').onchange=()=>init(mode);
+for(const id of ['watch','explore','learn'])$(id).onclick=()=>init(id);
+$('customDate').onchange=()=>{
+ extra=null;
+ $('notice').textContent=data.calendar?'Select Open puzzle to load the recorded game.':'Select Generate crossword to run the agents.';
+ init('explore');
+};
+$('request').onsubmit=async e=>{
+ e.preventDefault();
+ if(pending)return;
+ const day=$('customDate').value;
+ if(data.calendar){
+  extra=data.calendar[day];
+  $('notice').textContent=extra?'Archived puzzle · All three readers available.':'Choose a date in the archive.';
+  init('explore');
+  return;
+ }
+ if(offline)return;
+ pending=true;
+ extra=null;
+ init('explore');
+ $('customDate').disabled=$('generate').disabled=true;
+ $('notice').textContent='Checking news, building layouts and running three readers…';
+ try{
+  const response=await fetch('/generate',{method:'POST',headers:{'X-Pressgrid':'generate'},body:$('customDate').value});
+  if(!response.headers.get('content-type')?.includes('application/json')) throw Error('Start the local server with python web.py to generate a puzzle.');
+  const result=await response.json();
+  if(!response.ok)throw Error(result.error);
+  extra=result.puzzle;
+  $('notice').textContent=result.articles+' '+(result.cached?'cached':'newly fetched')+' articles · '+result.layouts+' layouts · All three readers finished. Replay below.';
+  if(mode==='explore')init(mode);
+ }catch(error){
+  $('notice').textContent=error.message;
+ }finally{
+  pending=false;
+  $('customDate').disabled=$('generate').disabled=false;
+ }
+};
+const panel=$('analysis');
+node('h1','Learning & results',panel);
+node('p','Five training rounds · target of 5 or 6 words per reader. Scores below follow the recorded AI attempts.',panel);
+function table(head,rows){
+ const t=node('table','',panel);
+ const h=node('tr','',t);
+ head.forEach(v=>node('th',v,h));
+ for(const row of rows){
+  const tr=node('tr','',t);
+  row.forEach(v=>node('td',v,tr));
+ }
+}
+table(['December',...names],data.improvement_log.map(r=>[r.day.slice(-2),...r.scores]));
+node('p','The player reads full articles in its own subject and only headlines elsewhere. Consecutive miss limits are 3, 4 and 6. The creator uses these attempts to rank layouts before the next game.',panel);
+node('h2','Estimated chance of a correct guess',panel);
+node('p','The creator updates three estimates using (correct + 1) / (attempted + 2). Unattempted clues are excluded.',panel);
+const percent=n=>(100*n).toFixed(1)+'%';
+table(['Round','Headline','Own topic detail','Other detail'],data.improvement_log.map((r,i)=>[i+1,...['headline','own','outside'].map(k=>{
+ const [hits,total]=r.after[k]||[0,0];return percent((hits+1)/(total+2));
+})]));
+node('button','↓ Save training log',panel).onclick=()=>download('improvement_log.json',data.improvement_log);
+node('h2','Historical comparison',panel).style.marginTop='30px';
+const ev=data.evaluation;
+for(const arm of ['baseline','trained']){
+ const v=ev.overall[arm];
+ node('p',(arm==='trained'?'Trained':'Baseline')+' · '+v.hits.reduce((a,b)=>a+b,0)+' of '+ev.days.length*3+' plays in range · '+percent(v.target),panel);
+ node('div','',node('div','',panel,'bar')).style.width=percent(v.target);
+}
+node('p','Same daily layouts available to both policies. These dates were previously evaluated. The December puzzles below are a retest.',panel);
+table(['Date',...names],data.puzzles.map(p=>[p.news_date,...readers.map(id=>p.plays.find(t=>t.persona===id).words_solved)]));
+const scores=data.puzzles.flatMap(p=>p.plays.map(t=>t.words_solved));
+node('p',scores.filter(n=>n===5||n===6).length+' of '+scores.length+' plays reached the 5–6 target.',panel);
+node('button','↓ Save evaluation JSON',panel).onclick=()=>download('evaluation.json',ev);
+init('watch');
+</script></html>
+

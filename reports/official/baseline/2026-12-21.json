@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline/2026-12-21",
+  "news_date": "2026-12-21",
+  "grid": [
+    "I##INJURY",
+    "H###I####",
+    "E###GROUP",
+    "AGREE####",
+    "N###R#K##",
+    "A###I#U##",
+    "C#KHAIMAH",
+    "H#####A##",
+    "O##STARK#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "IHEANACHO",
+      "clue": "\u2026 such as Victor Osimhen and Kelechi ___ to launch their international careers.",
+      "topic": "sports",
+      "source": {
+        "title": "11-Year U-17 World Cup Absence: Joshua Daniel Demands Early Preparation, Merit-Based Selection For Golden Eaglets",
+        "url": "https://www.sports247.ng/11-year-u-17-world-cup-absence-joshua-daniel-demands-early-preparation-merit-based-selection-for-golden-eaglets/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 4,
+      "direction": "across",
+      "answer": "INJURY",
+      "clue": "Read Also: Fisayo Dele-Bashiru Allays ___ Fears After Goal",
+      "topic": "sports",
+      "source": {
+        "title": "Keith Andrews Reveals Why Benjamin Fredrick Is Yet To Make Brentford Debut, Identifies Areas For Improvement",
+        "url": "https://www.sports247.ng/keith-andrews-reveals-why-benjamin-fredrick-is-yet-to-make-brentford-debut-identifies-areas-for-improvement/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "NIGERIA",
+      "clue": "Basketball Africa League, Qatar Foundation And Queens Of The Continent Unveil BAL4HER Community Court In ___",
+      "topic": "sports",
+      "source": {
+        "title": "Basketball Africa League, Qatar Foundation And Queens Of The Continent Unveil BAL4HER Community Court In Nigeria",
+        "url": "https://www.sports247.ng/basketball-africa-league-qatar-foundation-and-queens-of-the-continent-unveil-bal4her-community-court-in-nigeria/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 3,
+      "col": 5,
+      "direction": "across",
+      "answer": "GROUP",
+      "clue": "leaving the Super Eagles three points behind ___ L leaders Guinea-Bissau with two matches remaining.",
+      "topic": "sports",
+      "source": {
+        "title": "2027 AFCON: \u2018Our Destiny Is No Longer In Our Hands\u2019 \u2013 Sylvanus Okpala Warns Super Eagles, Demands Tactical Changes",
+        "url": "https://www.sports247.ng/2027-afcon-our-destiny-is-no-longer-in-our-hands-sylvanus-okpala-warns-super-eagles-demands-tactical-changes/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "AGREE",
+      "clue": "Avengers: Doomsday Star Trolls Marvel Over Deleted Fight Scenes & Fans May ___ With Her!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday Star Trolls Marvel Over Deleted Fight Scenes & Fans May Agree With Her!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1330242",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 5,
+      "col": 7,
+      "direction": "down",
+      "answer": "KUMAR",
+      "clue": "Punjab and Haryana High Court Chief Justice Ashwani ___ Mishra and senior advocate K M Nataraj",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Supreme Court will tomorrow reach its full sanctioned strength of 38 judges",
+        "url": "https://newsonair.gov.in/supreme-court-will-tomorrow-reach-its-full-sanctioned-strength-of-38-judges/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 3,
+      "direction": "across",
+      "answer": "KHAIMAH",
+      "clue": "while a bus-truck collision in Ras Al ___ later that month had claimed 13 lives.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "13 killed in separate road accidents in Sharjah and Abu Dhabi",
+        "url": "https://newsonair.gov.in/13-killed-in-separate-road-accidents-in-sharjah-and-abu-dhabi/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 4,
+      "direction": "across",
+      "answer": "STARK",
+      "clue": "the iconic snap of Tony ___, which ended it all.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Russo Brothers Once Called This Avenger Installment Their Best Film \u2013 Here\u2019s Why I Totally Agree & No, It Is Not Avengers: Doomsday [Opinion]",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1330181",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "GROUP"
+        },
+        {
+          "word": "1D",
+          "guess": "IHEANACHO"
+        },
+        {
+          "word": "2A",
+          "guess": "INJURY"
+        },
+        {
+          "word": "5A",
+          "guess": "AGREE"
+        },
+        {
+          "word": "3D",
+          "guess": "NIGERIA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "STARK"
+        },
+        {
+          "word": "5A",
+          "guess": "AGREE"
+        },
+        {
+          "word": "3D",
+          "guess": "NIGERIA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 3,
+      "gave_up": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "7A",
+          "guess": "KHAIMAH"
+        },
+        {
+          "word": "5A",
+          "guess": "AGREE"
+        },
+        {
+          "word": "3D",
+          "guess": "NIGERIA"
+        },
+        {
+          "word": "8A",
+          "guess": "COURT"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

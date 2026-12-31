@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "baseline/2026-12-04",
+  "news_date": "2026-12-04",
+  "grid": [
+    "Z########",
+    "O####OPEN",
+    "O#G###E##",
+    "TARIGONDA",
+    "O#E###E#P",
+    "P#AKHIL#R",
+    "I#T###O#I",
+    "A#####P#L",
+    "####IYER#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "ZOOTOPIA",
+      "clue": "It could land the biggest opening in the region after ___ 2.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday Box Office: Surpasses Avengers: Endgame\u2019s Full North American Pre-Sales, 15 Days Before Release",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1325182",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 6,
+      "direction": "across",
+      "answer": "OPEN",
+      "clue": "___ World will be released on Christmas Day.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Angry Birds Movie 3 North America Box Office: Tracking For A Modest Opening Against Stiff Christmas Competition",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1325213",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 7,
+      "direction": "down",
+      "answer": "PENELOPE",
+      "clue": "Before the crew can secure the bag, Emma\u2019s mother, ___, walks in on their planning session.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Man With The Bag Ending Explained: How Does Arnold Schwarzenegger\u2019s Santa Save Christmas With Vance?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1325220",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 3,
+      "direction": "down",
+      "answer": "GREAT",
+      "clue": "Alias Rukmini X Review: ___ Acting, Preachy & Predictable- Netizens Share Thoughts On Nithiin\u2019s Latest Film",
+      "topic": "entertainment",
+      "source": {
+        "title": "Alias Rukmini X Review: Great Acting, Preachy & Predictable- Netizens Share Thoughts On Nithiin\u2019s Latest Film",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1325237",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "TARIGONDA",
+      "clue": "___ Vengamamba and freedom fighter and social reformer Durgabai Deshmukh.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "33% reservation in LS and assemblies will strengthen women\u2019s role in nation-building, says PM Modi",
+        "url": "https://newsonair.gov.in/pm-modi-reaches-andhra-pradesh-to-participate-in-nari-shakti-harathi-and-police-conference/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "answer": "APRIL",
+      "clue": "Jammu and Kashmir on 22nd ___ last year",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India and Australia reiterate their strong condemnation of heinous terrorist attacks, including Pahalgam",
+        "url": "https://newsonair.gov.in/india-and-australia-reiterate-their-strong-condemnation-of-heinous-terrorist-attacks-including-pahalgam/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 3,
+      "direction": "across",
+      "answer": "AKHIL",
+      "clue": "___ Sheoran wins gold in men\u2019s 50-metre rifle prone event at National Shooting Championship",
+      "topic": "sports",
+      "source": {
+        "title": "Akhil Sheoran wins gold in men\u2019s 50-metre rifle prone event at National Shooting Championship",
+        "url": "https://newsonair.gov.in/akhil-sheoran-wins-gold-in-mens-50-metre-rifle-prone-event-at-national-shooting-championship/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 5,
+      "direction": "across",
+      "answer": "IYER",
+      "clue": "Shubman Gill will captain the ODI side, while KL Rahul has replaced Shreyas ___ as vice-captain.",
+      "topic": "sports",
+      "source": {
+        "title": "BCCI announces India\u2019s squads for upcoming white-ball home series against Sri Lanka",
+        "url": "https://newsonair.gov.in/bcci-announces-indias-squads-for-upcoming-white-ball-home-series-against-sri-lanka/",
+        "published_date": "2026-12-04"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "GREAT"
+        },
+        {
+          "word": "8A",
+          "guess": "IYER"
+        },
+        {
+          "word": "7A",
+          "guess": "AKHIL"
+        },
+        {
+          "word": "2A",
+          "guess": "ISSF"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 3,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "PENELOPE"
+        },
+        {
+          "word": "4D",
+          "guess": "GREAT"
+        },
+        {
+          "word": "2A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "1D",
+          "guess": "ZOOTOPIA"
+        },
+        {
+          "word": "7A",
+          "guess": "AKHIL"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "GREAT"
+        },
+        {
+          "word": "5A",
+          "guess": "TARIGONDA"
+        },
+        {
+          "word": "6D",
+          "guess": "APRIL"
+        },
+        {
+          "word": "7A",
+          "guess": "AKHIL"
+        },
+        {
+          "word": "2A",
+          "guess": "ISSF"
+        },
+        {
+          "word": "8A",
+          "guess": "YEAR"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

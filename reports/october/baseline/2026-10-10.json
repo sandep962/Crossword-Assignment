@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-10-10",
+  "news_date": "2026-10-10",
+  "grid": [
+    "PORTUGAL#",
+    "######F#S",
+    "##J###R#H",
+    "STORYLINE",
+    "M#I#U#C#R",
+    "I#N#V#A#F",
+    "T#T#A###A",
+    "########N",
+    "#LAWRENCE"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "PORTUGAL",
+      "clue": "Cristiano Ronaldo suspended by ___ FA over team walkout",
+      "topic": "sports",
+      "source": {
+        "title": "Cristiano Ronaldo suspended by Portugal FA over team walkout",
+        "url": "https://www.siasat.com/cristiano-ronaldo-suspended-by-portugal-fa-over-team-walkout-3555434/",
+        "published_date": "2026-10-10"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "AFRICA",
+      "clue": "India, ___ Cannot Remain Underrepresented in UN Security Council: EAM S Jaishankar",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India, Africa Cannot Remain Underrepresented in UN Security Council: EAM S Jaishankar",
+        "url": "https://newsonair.gov.in/india-africa-cannot-remain-underrepresented-in-un-security-council-eam-s-jaishankar/",
+        "published_date": "2026-10-10"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "SHERFANE",
+      "clue": "while ___ Rutherford\u2019s 84 off 37 set the chase alight.",
+      "topic": "sports",
+      "source": {
+        "title": "Men\u2019s Cricket: West Indies beat India by 6 wickets in second T20I to level five-match series to 1-1",
+        "url": "https://newsonair.gov.in/mens-cricket-west-indies-beat-india-by-6-wickets-in-second-t20i-to-level-five-match-series-to-1-1/",
+        "published_date": "2026-10-10"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 3,
+      "direction": "down",
+      "answer": "JOINT",
+      "clue": "The UK minister\u2019s visit will include the India-UK ___ Economic and Trade Committee meeting",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India to Reassess US Interim Trade Deal Amid Changing Tariff Landscape: Piyush Goyal",
+        "url": "https://newsonair.gov.in/ndia-to-reassess-us-interim-trade-deal-amid-changing-tariff-landscape-piyush-goyal/",
+        "published_date": "2026-10-10"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "STORYLINE",
+      "clue": "Selvi Plot & ___ The film follows Selvi",
+      "topic": "entertainment",
+      "source": {
+        "title": "Selvi: Anjali Patil\u2019s Tamil Film Makes World Premiere At Busan International Film Festival, Draws Sold-Out Screenings",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1311438",
+        "published_date": "2026-10-10"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 1,
+      "direction": "down",
+      "answer": "SMIT",
+      "clue": "NIA registers case to probe attack on flydubai Captain ___ Machchhar",
+      "topic": "current_affairs",
+      "source": {
+        "title": "NIA registers case to probe attack on flydubai Captain Smit Machchhar",
+        "url": "https://newsonair.gov.in/nia-registers-case-to-probe-attack-on-flydubai-captain-smit-machchhar/",
+        "published_date": "2026-10-10"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 5,
+      "direction": "down",
+      "answer": "YUVA",
+      "clue": "the ___ Samwad Mela emphasised interactive dialogue",
+      "topic": "sports",
+      "source": {
+        "title": "Over 1.06 Lakh Participants Engaged in Anti-Drug Awareness Under Sankalp Abhiyan",
+        "url": "https://newsonair.gov.in/over-1-06-lakh-participants-engaged-in-anti-drug-awareness-under-sankalp-abhiyan/",
+        "published_date": "2026-10-10"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "LAWRENCE",
+      "clue": "Kourtney Kardashian Threatens To Slap Jennifer ___?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kourtney Kardashian Threatens To Slap Jennifer Lawrence? The Kardashians Drama Explained",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1311516",
+        "published_date": "2026-10-10"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PORTUGAL"
+        },
+        {
+          "word": "2D",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "7A",
+          "guess": "LAWRENCE"
+        },
+        {
+          "word": "3D",
+          "guess": "SHERFANE"
+        },
+        {
+          "word": "5D",
+          "guess": "SMIT"
+        },
+        {
+          "word": "6D",
+          "guess": "YUVA"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PORTUGAL"
+        },
+        {
+          "word": "2D",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "5D",
+          "guess": "SMIT"
+        },
+        {
+          "word": "7A",
+          "guess": "LAWRENCE"
+        },
+        {
+          "word": "5A",
+          "guess": "STORYLINE"
+        },
+        {
+          "word": "6D",
+          "guess": "YEAR"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "JOINT"
+        },
+        {
+          "word": "1A",
+          "guess": "PORTUGAL"
+        },
+        {
+          "word": "2D",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "5D",
+          "guess": "SMIT"
+        },
+        {
+          "word": "7A",
+          "guess": "LAWRENCE"
+        },
+        {
+          "word": "6D",
+          "guess": "GULF"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

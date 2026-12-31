@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-20",
+  "news_date": "2026-12-20",
+  "grid": [
+    "###N#S###",
+    "##AARON##",
+    "###R#U##B",
+    "PAKISTANI",
+    "##A##H##G",
+    "#ASIA###G",
+    "##H######",
+    "##VEDANG#",
+    "##I######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "NARI",
+      "clue": "Prime Minister hails collective efforts of NDA partners in advancing ___ Shakti Vandan Adhiniyam",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Prime Minister hails collective efforts of NDA partners in advancing Nari Shakti Vandan Adhiniyam",
+        "url": "https://newsonair.gov.in/pm-modi-says-womens-empowerment-remains-a-priority-in-every-major-decision-of-govt-over-past-12-years/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "SOUTH",
+      "clue": "India defeat ___ Africa in 2nd ODI to take unassailable 2-0 lead in 3-match series",
+      "topic": "sports",
+      "source": {
+        "title": "India defeat South Africa in 2nd ODI to take unassailable 2-0 lead in 3-match series",
+        "url": "https://newsonair.gov.in/india-defeat-south-africa-in-2nd-odi-to-take-unassailable-2-0-lead-in-3-match-series/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 3,
+      "direction": "across",
+      "answer": "AARON",
+      "clue": "The 500-Calorie Diet & One Major Habit Change ___ Taylor-Johnson Did For Robert Eggers\u2019 Dark Movie",
+      "topic": "entertainment",
+      "source": {
+        "title": "Werwulf: The 500-Calorie Diet & One Major Habit Change Aaron Taylor-Johnson Did For Robert Eggers\u2019 Dark Movie",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1329860",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "answer": "BIGG",
+      "clue": "___ Boss 20 Grand Finale: Yung DSA Lifts The Trophy",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20 Grand Finale: Yung DSA Lifts The Trophy, Beating Qazi Touqeer \u2013 Finishes A Massive Season With 12.25 Billion Votes!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1329745",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "PAKISTANI",
+      "clue": "It was further pointed out that the deceased ___ intruder was armed with weapons",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India summons Pakistan diplomat over cross-border infiltration attempts",
+        "url": "https://newsonair.gov.in/mea-summons-senior-pakistani-diplomat-over-repeated-cross-border-infiltration-attempts-along-international-border/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 3,
+      "direction": "down",
+      "answer": "KASHVI",
+      "clue": "For India, Uma ___ and Maitri Maniar took two wickets each",
+      "topic": "sports",
+      "source": {
+        "title": "Women\u2019s Cricket: India lift U-19 T20 Asia Cup, defeating Sri Lanka by 65 runs in final",
+        "url": "https://newsonair.gov.in/india-clinch-maiden-acc-under-19-womens-t20-asia-cup-title-defeat-sri-lanka-by-65-runs-in-final/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 2,
+      "direction": "across",
+      "answer": "ASIA",
+      "clue": "India U-19 women win ___ Cup, refuse trophy from ACC chief Naqvi",
+      "topic": "sports",
+      "source": {
+        "title": "India U-19 women win Asia Cup, refuse trophy from ACC chief Naqvi",
+        "url": "https://www.siasat.com/india-u-19-women-win-asia-cup-refuse-trophy-from-acc-chief-naqvi-3605055/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 3,
+      "direction": "across",
+      "answer": "VEDANG",
+      "clue": "Zoya Akhtar\u2019s The Archies marked the debuts of not just Suhana Khan but also ___ Raina",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box Office: Can Suhana Khan Score The Biggest Theatrical Opening Among The Archies Co-Stars? A Look At Their Big Screen Debuts",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1329884",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "AARON"
+        },
+        {
+          "word": "7A",
+          "guess": "ASIA"
+        },
+        {
+          "word": "1D",
+          "guess": "NARI"
+        },
+        {
+          "word": "6D",
+          "guess": "KASHVI"
+        },
+        {
+          "word": "2D",
+          "guess": "SOUTH"
+        },
+        {
+          "word": "4D",
+          "guess": "BIGG"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "AARON"
+        },
+        {
+          "word": "1D",
+          "guess": "NARI"
+        },
+        {
+          "word": "7A",
+          "guess": "ASIA"
+        },
+        {
+          "word": "2D",
+          "guess": "SOUTH"
+        },
+        {
+          "word": "8A",
+          "guess": "VEDANG"
+        },
+        {
+          "word": "4D",
+          "guess": "BIGG"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "AARON"
+        },
+        {
+          "word": "5A",
+          "guess": "PAKISTANI"
+        },
+        {
+          "word": "7A",
+          "guess": "ASIA"
+        },
+        {
+          "word": "1D",
+          "guess": "NARI"
+        },
+        {
+          "word": "2D",
+          "guess": "SOUTH"
+        },
+        {
+          "word": "4D",
+          "guess": "BIGG"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-05",
+  "news_date": "2026-11-05",
+  "grid": [
+    "#H###P##Z",
+    "#I##VANDE",
+    "#N###K##R",
+    "#DELHI##O",
+    "#I###S#M#",
+    "###BATMAN",
+    "#####A#A#",
+    "##AGENCY#",
+    "#######A#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "answer": "HINDI",
+      "clue": "the film has officially emerged as the Biggest Diwali Opener of All Time in ___ Cinema",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana Box Office Day 1 (Early Trends): Ranbir Kapoor & Yash Deliver The Biggest Diwali Opener Of Bollywood!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1316825",
+        "published_date": "2026-11-05"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "PAKISTAN",
+      "clue": "India defeat ___ 3-2 in SAFF Championship",
+      "topic": "sports",
+      "source": {
+        "title": "India defeat Pakistan 3-2 in SAFF Championship",
+        "url": "https://newsonair.gov.in/india-to-open-saff-championship-title-defence-against-pakistan-in-dhaka/",
+        "published_date": "2026-11-05"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "ZERO",
+      "clue": "Godzilla Minus ___: King Ghidorah\u2019s Origin, Powers, & History In The Godzilla Franchise, Explained",
+      "topic": "entertainment",
+      "source": {
+        "title": "Godzilla Minus Zero: King Ghidorah\u2019s Origin, Powers, & History In The Godzilla Franchise, Explained",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1316850",
+        "published_date": "2026-11-05"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 2,
+      "col": 5,
+      "direction": "across",
+      "answer": "VANDE",
+      "clue": "Railways marks fourth phase of 150 years of ___ Mataram celebrations",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Railways marks fourth phase of 150 years of Vande Mataram celebrations",
+        "url": "https://newsonair.gov.in/railways-marks-fourth-phase-of-150-years-of-vande-mataram-celebrations/",
+        "published_date": "2026-11-05"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "DELHI",
+      "clue": "New ___: Chennai Super Kings and Sunrisers Hyderabad on Thursday",
+      "topic": "sports",
+      "source": {
+        "title": "CSK, SRH complete four-player trade ahead of IPL 2027",
+        "url": "https://www.siasat.com/csk-srh-complete-four-player-trade-ahead-of-ipl-2027-3570170/",
+        "published_date": "2026-11-05"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 5,
+      "col": 8,
+      "direction": "down",
+      "answer": "MAAYA",
+      "clue": "___ Rajeshwaran becomes first Indian woman since Sania Mirza to reach WTA quarter-final",
+      "topic": "sports",
+      "source": {
+        "title": "Maaya Rajeshwaran becomes first Indian woman since Sania Mirza to reach WTA quarter-final",
+        "url": "https://newsonair.gov.in/maaya-rajeshwaran-becomes-first-indian-woman-since-sania-mirza-to-reach-wta-quarter-final/",
+        "published_date": "2026-11-05"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 4,
+      "direction": "across",
+      "answer": "BATMAN",
+      "clue": "\u2026 Of Zack Snyder Had A Darker Fate Planned For Superman & ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Unmade Justice League Sequels Of Zack Snyder Had A Darker Fate Planned For Superman & Batman",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1316856",
+        "published_date": "2026-11-05"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 3,
+      "direction": "across",
+      "answer": "AGENCY",
+      "clue": "The European Union Aviation Safety ___ (EASA) said",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bomb threats target more than a dozen flights across Europe",
+        "url": "https://newsonair.gov.in/bomb-threats-target-more-than-a-dozen-flights-across-europe/",
+        "published_date": "2026-11-05"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ZERO"
+        },
+        {
+          "word": "4A",
+          "guess": "VANDE"
+        },
+        {
+          "word": "5A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "2D",
+          "guess": "PAKISTAN"
+        },
+        {
+          "word": "6D",
+          "guess": "MAAYA"
+        },
+        {
+          "word": "7A",
+          "guess": "BATMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "SAUDI"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "VANDE"
+        },
+        {
+          "word": "3D",
+          "guess": "ZERO"
+        },
+        {
+          "word": "2D",
+          "guess": "PAKISTAN"
+        },
+        {
+          "word": "6D",
+          "guess": "MAAYA"
+        },
+        {
+          "word": "7A",
+          "guess": "BATMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "HINDI"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ZERO"
+        },
+        {
+          "word": "4A",
+          "guess": "VANDE"
+        },
+        {
+          "word": "8A",
+          "guess": "AGENCY"
+        },
+        {
+          "word": "2D",
+          "guess": "PAKISTAN"
+        },
+        {
+          "word": "6D",
+          "guess": "MAAYA"
+        },
+        {
+          "word": "7A",
+          "guess": "BATMAN"
+        },
+        {
+          "word": "5A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-12",
+  "news_date": "2026-10-12",
+  "grid": [
+    "###W#####",
+    "D##E#####",
+    "R##S##W##",
+    "O#STRAITS",
+    "U#I###N#E",
+    "PUNYA#G#T",
+    "A#G#####T",
+    "D#H#####L",
+    "I##CENTRE"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "WEST",
+      "clue": "India beat ___ Indies by 14 runs in third T20I, take 2-1 lead in five-match series",
+      "topic": "sports",
+      "source": {
+        "title": "India beat West Indies by 14 runs in third T20I, take 2-1 lead in five-match series",
+        "url": "https://newsonair.gov.in/india-beat-west-indies-by-14-runs-in-third-t20i-take-2-1-lead-in-five-match-series/",
+        "published_date": "2026-10-12"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "DROUPADI",
+      "clue": "President ___ Murmu has appointed Governors in six States.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "President Murmu appoints Governors in six states",
+        "url": "https://newsonair.gov.in/president-murmu-appoints-governors-in-six-states/",
+        "published_date": "2026-10-12"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 7,
+      "direction": "down",
+      "answer": "WING",
+      "clue": "Mission Olympic ___ to produce multiple Olympic medallists: COAS",
+      "topic": "sports",
+      "source": {
+        "title": "Mission Olympic Wing to produce multiple Olympic medallists: COAS",
+        "url": "https://www.siasat.com/mission-olympic-wing-to-produce-multiple-olympic-medallists-coas-3556529/",
+        "published_date": "2026-10-12"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "STRAITS",
+      "clue": "Citing court documents, The ___ Times said Daver Arish Adil",
+      "topic": "sports",
+      "source": {
+        "title": "Indian man charged twice for trespass at Singapore F1 race",
+        "url": "https://www.siasat.com/indian-man-charged-twice-for-trespass-at-singapore-f1-race-3556513/",
+        "published_date": "2026-10-12"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 4,
+      "col": 3,
+      "direction": "down",
+      "answer": "SINGH",
+      "clue": "District-led planning key to agricultural growth, says Shivraj ___ Chouhan",
+      "topic": "current_affairs",
+      "source": {
+        "title": "District-led planning key to agricultural growth, says Shivraj Singh Chouhan",
+        "url": "https://newsonair.gov.in/district-led-planning-key-to-agricultural-growth-says-shivraj-singh-chouhan/",
+        "published_date": "2026-10-12"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "answer": "SETTLE",
+      "clue": "Comedy Films ___ Out Of The Top 5 Comedy and ensemble biggies \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: Highest Grossing Bollywood Films Of 2026 In North America \u2013 Drishyam 3, Mirzapur The Movie & Hanuman Ansh Enter Top 5 Spots!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1311820",
+        "published_date": "2026-10-12"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 1,
+      "direction": "across",
+      "answer": "PUNYA",
+      "clue": "Union Health Secretary ___ Salila Srivastava has written a letter to the \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Centre urges States and UTs to ensure prominent display of rates at clinical establishments",
+        "url": "https://newsonair.gov.in/centre-urges-states-and-uts-to-ensure-prominent-display-of-rates-at-clinical-establishments/",
+        "published_date": "2026-10-12"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 4,
+      "direction": "across",
+      "answer": "CENTRE",
+      "clue": "___ decides to cap Cancer drug margins at 30%",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Centre decides to cap Cancer drug margins at 30%",
+        "url": "https://newsonair.gov.in/centre-decides-to-cap-cancer-drug-margins-at-30/",
+        "published_date": "2026-10-12"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "STRAITS"
+        },
+        {
+          "word": "3D",
+          "guess": "WING"
+        },
+        {
+          "word": "4D",
+          "guess": "SINGH"
+        },
+        {
+          "word": "1D",
+          "guess": "WEST"
+        },
+        {
+          "word": "7A",
+          "guess": "CENTRE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "WING"
+        },
+        {
+          "word": "4D",
+          "guess": "SINGH"
+        },
+        {
+          "word": "1D",
+          "guess": "WEST"
+        },
+        {
+          "word": "5D",
+          "guess": "SETTLE"
+        },
+        {
+          "word": "7A",
+          "guess": "CENTRE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "PUNYA"
+        },
+        {
+          "word": "3D",
+          "guess": "WING"
+        },
+        {
+          "word": "4D",
+          "guess": "SINGH"
+        },
+        {
+          "word": "2D",
+          "guess": "DROUPADI"
+        },
+        {
+          "word": "1D",
+          "guess": "WEST"
+        },
+        {
+          "word": "7A",
+          "guess": "CENTRE"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-11-26",
+  "news_date": "2026-11-26",
+  "grid": [
+    "########G",
+    "####MURMU",
+    "L#######K",
+    "INSURANCE",
+    "T#O#O###S",
+    "T#N#G#B#H",
+    "O#G#E#A##",
+    "N###R#N##",
+    "##MUSLIMS"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "GUKESH",
+      "clue": "D ___ settles for draw in second game at FIDE World Chess Championship in Geneva",
+      "topic": "sports",
+      "source": {
+        "title": "D Gukesh settles for draw in second game at FIDE World Chess Championship in Geneva",
+        "url": "https://newsonair.gov.in/d-gukesh-settles-for-draw-in-second-game-at-fide-world-chess-championship-in-geneva/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 5,
+      "direction": "across",
+      "answer": "MURMU",
+      "clue": "Judiciary consistently upholds and strengthens fundamental ideals of justice, says President ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Judiciary consistently upholds and strengthens fundamental ideals of justice, says President Murmu",
+        "url": "https://newsonair.gov.in/judiciary-consistently-upholds-and-strengthens-fundamental-ideals-of-justice-says-president-murmu/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 1,
+      "direction": "down",
+      "answer": "LITTON",
+      "clue": "Bangladesh\u2019s Towhid Hridoy advanced 28 places to 33rd and ___ Das moved up to 24th.",
+      "topic": "sports",
+      "source": {
+        "title": "ICC Test rankings: Pant, Gill, Jaiswal break into top 10",
+        "url": "https://newsonair.gov.in/icc-test-rankings-pant-gill-jaiswal-break-into-top-10/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "INSURANCE",
+      "clue": "Financial Services and ___, Information Technology",
+      "topic": "current_affairs",
+      "source": {
+        "title": "FM Sitharaman hold final Pre-Budget consultation meeting with youth",
+        "url": "https://newsonair.gov.in/fm-sitharaman-hold-final-pre-budget-consultation-meeting-with-youth/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 3,
+      "direction": "down",
+      "answer": "SONG",
+      "clue": "A ___ About Finding God In Everyday Goodness Cyber First Look Out",
+      "topic": "entertainment",
+      "source": {
+        "title": "Here\u2019s Why Sooraj Barjatya\u2019s Leading Ladies Are Central To His Storytelling \u2013 Right From Maine Pyar Kiya To Yeh Prem Mol Liya!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1323122",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 5,
+      "direction": "down",
+      "answer": "ROGERS",
+      "clue": "Avengers Doomsday: I Officially Hate Steve ___ After Watching The Final Doomsday Trailer.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday: I Officially Hate Steve Rogers After Watching The Final Doomsday Trailer. Here\u2019s Why",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1323031",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 6,
+      "col": 7,
+      "direction": "down",
+      "answer": "BANI",
+      "clue": "Al-Mesrakh, ___ al Harith, Saada governorate.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Kuwait deals with number of hostile drones inside its airspace",
+        "url": "https://newsonair.gov.in/kuwait-deals-with-number-of-hostile-drones-inside-its-airspace/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "answer": "MUSLIMS",
+      "clue": "He said all sections of society, including ___ who came out of mosques",
+      "topic": "sports",
+      "source": {
+        "title": "Badminton coach Gopichand joins Kishan Reddy\u2019s anti-drug march",
+        "url": "https://www.siasat.com/badminton-coach-gopichand-joins-kishan-reddys-anti-drug-march-3587409/",
+        "published_date": "2026-11-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "ROGERS"
+        },
+        {
+          "word": "8A",
+          "guess": "MUSLIMS"
+        },
+        {
+          "word": "3D",
+          "guess": "LITTON"
+        },
+        {
+          "word": "2A",
+          "guess": "MURMU"
+        },
+        {
+          "word": "1D",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "5D",
+          "guess": "MORE"
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "ROGERS"
+        },
+        {
+          "word": "2A",
+          "guess": "MURMU"
+        },
+        {
+          "word": "1D",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "5D",
+          "guess": "SONG"
+        },
+        {
+          "word": "8A",
+          "guess": "VISHWAK"
+        },
+        {
+          "word": "3D",
+          "guess": "MAKING"
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "ROGERS"
+        },
+        {
+          "word": "1D",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "2A",
+          "guess": "MURMU"
+        },
+        {
+          "word": "4A",
+          "guess": "INSURANCE"
+        },
+        {
+          "word": "7D",
+          "guess": "BANI"
+        },
+        {
+          "word": "5D",
+          "guess": "STAR"
+        },
+        {
+          "word": "3D",
+          "guess": "VIDEOS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

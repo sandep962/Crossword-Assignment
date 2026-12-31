@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-23",
+  "news_date": "2026-11-23",
+  "grid": [
+    "###PLAY#B",
+    "VEER####A",
+    "###EMRAAN",
+    "FARM####K",
+    "O##I#####",
+    "U#SURJIT#",
+    "R##M#####",
+    "#########",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 4,
+      "direction": "across",
+      "answer": "PLAY",
+      "clue": "How Sylvester Stallone Fought To ___ Rocky & What The Final Scene Means?",
+      "topic": "entertainment",
+      "source": {
+        "title": "I Play Rocky Ending Explained: How Sylvester Stallone Fought To Play Rocky & What The Final Scene Means?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1322327",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "PREMIUM",
+      "clue": "SEBI cautions investors against relying on unofficial Grey Market ___ figures for IPOs",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SEBI cautions investors against relying on unofficial Grey Market Premium figures for IPOs",
+        "url": "https://newsonair.gov.in/sebi-cautions-investors-against-relying-on-unofficial-grey-market-premium-figures-for-ipos/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "BANK",
+      "clue": "the Reserve ___ of India (RBI) has set up an interactive financial awareness stall in Goa",
+      "topic": "current_affairs",
+      "source": {
+        "title": "RBI sets up interactive financial awareness stall at 57th IFFI to promote financial safety",
+        "url": "https://newsonair.gov.in/rbi-sets-up-interactive-financial-awareness-stall-at-57th-iffi-to-promote-financial-safety/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "VEER",
+      "clue": "got the better of second seed ___ Chotrani 3-0 in the men\u2019s final.",
+      "topic": "sports",
+      "source": {
+        "title": "Abhay Singh & Akanksha Salunkhe clinch singles titles at National Squash Championships 2026",
+        "url": "https://newsonair.gov.in/abhay-singh-akanksha-salunkhe-clinch-singles-titles-at-national-squash-championships-2026/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 3,
+      "col": 4,
+      "direction": "across",
+      "answer": "EMRAAN",
+      "clue": "Aditya Datt Celebrates 30 Years Of Friendship With ___ Hashmi Ahead Of Gunmaaster G9 Release",
+      "topic": "entertainment",
+      "source": {
+        "title": "Aditya Datt Celebrates 30 Years Of Friendship With Emraan Hashmi Ahead Of Gunmaaster G9 Release",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1322347",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "FARM",
+      "clue": "Iranian film \u2018Poultry ___\u2019 explores challenges faced by undocumented children at 57th IFFI",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Iranian film \u2018Poultry Farm\u2019 explores challenges faced by undocumented children at 57th IFFI",
+        "url": "https://newsonair.gov.in/iranian-film-poultry-farm-explores-challenges-faced-by-undocumented-children-at-57th-iffi/",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 1,
+      "direction": "down",
+      "answer": "FOUR",
+      "clue": "But soon after, the Fantastic ___ heroes arrive in the Avengers Doomsday final trailer.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday Final Trailer, Explained: 6 Biggest Reveals From Steve Rogers\u2019 Secret to the Avengers & X-Men Team-Up",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1322370",
+        "published_date": "2026-11-23"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 3,
+      "direction": "across",
+      "answer": "SURJIT",
+      "clue": "43rd IndianOil SERVO ___ Hockey Tournament",
+      "topic": "sports",
+      "source": {
+        "title": "43rd IndianOil SERVO Surjit Hockey Tournament: Indian Oil Mumbai & BSF Jalandhar match ends in 1- 1 draw",
+        "url": "https://newsonair.gov.in/43rd-indianoil-servo-surjit-hockey-tournament-indian-oil-mumbai-bsf-jalandhar-match-ends-in-1-1-draw/",
+        "published_date": "2026-11-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "EMRAAN"
+        },
+        {
+          "word": "3A",
+          "guess": "VEER"
+        },
+        {
+          "word": "1A",
+          "guess": "PLAY"
+        },
+        {
+          "word": "1D",
+          "guess": "PREMIUM"
+        },
+        {
+          "word": "5A",
+          "guess": "FARM"
+        },
+        {
+          "word": "6A",
+          "guess": "SURJIT"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "EMRAAN"
+        },
+        {
+          "word": "5D",
+          "guess": "FOUR"
+        },
+        {
+          "word": "5A",
+          "guess": "FARM"
+        },
+        {
+          "word": "1A",
+          "guess": "PLAY"
+        },
+        {
+          "word": "1D",
+          "guess": "PREMIUM"
+        },
+        {
+          "word": "6A",
+          "guess": "SURJIT"
+        },
+        {
+          "word": "2D",
+          "guess": "HINT"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "EMRAAN"
+        },
+        {
+          "word": "1A",
+          "guess": "PLAY"
+        },
+        {
+          "word": "5A",
+          "guess": "FARM"
+        },
+        {
+          "word": "1D",
+          "guess": "PREMIUM"
+        },
+        {
+          "word": "2D",
+          "guess": "BANK"
+        },
+        {
+          "word": "6A",
+          "guess": "SURJIT"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

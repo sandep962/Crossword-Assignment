@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-21",
+  "news_date": "2026-12-21",
+  "grid": [
+    "#GADI##I#",
+    "###H###N#",
+    "R##A#S#V#",
+    "U##BRAZIL",
+    "S##I#B#S#",
+    "S####H#I#",
+    "OKPALA#B#",
+    "#######L#",
+    "##ESTATE#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 2,
+      "direction": "across",
+      "answer": "GADI",
+      "clue": "Israeli President meets PM ___ Eisenkot and his predecessor Benjamin Netanyahu amid \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Israeli President meets PM Gadi Eisenkot and his predecessor Benjamin Netanyahu amid wave of protests against new government",
+        "url": "https://newsonair.gov.in/israeli-president-meets-pm-gadi-eisenkot-and-his-predecessor-benjamin-netanyahu-amid-wave-of-protests-against-new-government/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "DHABI",
+      "clue": "13 killed in separate road accidents in Sharjah and Abu ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "13 killed in separate road accidents in Sharjah and Abu Dhabi",
+        "url": "https://newsonair.gov.in/13-killed-in-separate-road-accidents-in-sharjah-and-abu-dhabi/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 8,
+      "direction": "down",
+      "answer": "INVISIBLE",
+      "clue": "Namor remains behind to fight alongside the ___ Woman and the Thing",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday Star Trolls Marvel Over Deleted Fight Scenes & Fans May Agree With Her!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1330242",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 1,
+      "direction": "down",
+      "answer": "RUSSO",
+      "clue": "___ Brothers Once Called This Avenger Installment Their Best Film \u2013 Here\u2019s \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Russo Brothers Once Called This Avenger Installment Their Best Film \u2013 Here\u2019s Why I Totally Agree & No, It Is Not Avengers: Doomsday [Opinion]",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1330181",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 6,
+      "direction": "down",
+      "answer": "SABHA",
+      "clue": "Winter Session of Parliament begins on stormy note amid opposition protests in Lok ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Winter Session of Parliament begins on stormy note amid opposition protests in Lok Sabha",
+        "url": "https://newsonair.gov.in/winter-session-of-parliament-begins-on-stormy-note-amid-opposition-protests-in-lok-sabha/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 4,
+      "direction": "across",
+      "answer": "BRAZIL",
+      "clue": "\u2026 featured at the tournament since their round-of-16 exit in ___ in 2019.",
+      "topic": "sports",
+      "source": {
+        "title": "11-Year U-17 World Cup Absence: Joshua Daniel Demands Early Preparation, Merit-Based Selection For Golden Eaglets",
+        "url": "https://www.sports247.ng/11-year-u-17-world-cup-absence-joshua-daniel-demands-early-preparation-merit-based-selection-for-golden-eaglets/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "OKPALA",
+      "clue": "2027 AFCON: \u2018Our Destiny Is No Longer In Our Hands\u2019 \u2013 Sylvanus ___ Warns Super Eagles",
+      "topic": "sports",
+      "source": {
+        "title": "2027 AFCON: \u2018Our Destiny Is No Longer In Our Hands\u2019 \u2013 Sylvanus Okpala Warns Super Eagles, Demands Tactical Changes",
+        "url": "https://www.sports247.ng/2027-afcon-our-destiny-is-no-longer-in-our-hands-sylvanus-okpala-warns-super-eagles-demands-tactical-changes/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "answer": "ESTATE",
+      "clue": "\u2026 did not fall under the SEBI (Real ___ Investment Trusts) Regulations, 2014.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SEBI issues cautionary notice to public regarding unregulated technology platforms",
+        "url": "https://newsonair.gov.in/sebi-issues-cautionary-notice-to-public-regarding-unregulated-technology-platforms/",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GADI"
+        },
+        {
+          "word": "7A",
+          "guess": "OKPALA"
+        },
+        {
+          "word": "4D",
+          "guess": "RUSSO"
+        },
+        {
+          "word": "6A",
+          "guess": "BRAZIL"
+        },
+        {
+          "word": "5D",
+          "guess": "SABHA"
+        },
+        {
+          "word": "2D",
+          "guess": "DHABI"
+        },
+        {
+          "word": "8A",
+          "guess": "LEGACY"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GADI"
+        },
+        {
+          "word": "3D",
+          "guess": "INVISIBLE"
+        },
+        {
+          "word": "7A",
+          "guess": "OKPALA"
+        },
+        {
+          "word": "4D",
+          "guess": "RUSSO"
+        },
+        {
+          "word": "5D",
+          "guess": "SABHA"
+        },
+        {
+          "word": "2D",
+          "guess": "DHABI"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GADI"
+        },
+        {
+          "word": "8A",
+          "guess": "ESTATE"
+        },
+        {
+          "word": "7A",
+          "guess": "OKPALA"
+        },
+        {
+          "word": "4D",
+          "guess": "RUSSO"
+        },
+        {
+          "word": "5D",
+          "guess": "SABHA"
+        },
+        {
+          "word": "2D",
+          "guess": "DHABI"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

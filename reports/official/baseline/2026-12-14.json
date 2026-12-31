@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-12-14",
+  "news_date": "2026-12-14",
+  "grid": [
+    "R#LANKAN#",
+    "I#I######",
+    "N#O#G#C##",
+    "GANGADHAR",
+    "S#E#N#A#U",
+    "##S#S#M#K",
+    "##S#U#B#H",
+    "######E##",
+    "####KOREA"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "RINGS",
+      "clue": "Marvel: Who Made Shang-Chi\u2019s Ten ___?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Marvel: Who Made Shang-Chi\u2019s Ten Rings? The Answer Is Hidden In The Flop Movie",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1328019",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 3,
+      "direction": "across",
+      "answer": "LANKAN",
+      "clue": "But before the Sri ___ team did it effectively in 1996",
+      "topic": "sports",
+      "source": {
+        "title": "Thirty years ago, Sri Lanka power hitters reshaped ODI batting",
+        "url": "https://www.siasat.com/30-yrs-ago-sri-lanka-power-hitters-reshaped-odi-batting-3601156/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "LIONESS",
+      "clue": "Taylor Sheridan\u2019s ___ Climbs to No.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Taylor Sheridan\u2019s 3-Season Spy Thriller Is A Netflix Fav \u2013 But It\u2019s Bad News For Native Viewers!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1328020",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 5,
+      "direction": "down",
+      "answer": "GANSU",
+      "clue": "The earthquake struck ___ Province and the neighbouring Ningxia Hui Autonomous region early this morning.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Death toll in China earthquake rises to 62; 124 injured",
+        "url": "https://newsonair.gov.in/death-toll-in-china-earthquake-rises-to-62-124-injured/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 7,
+      "direction": "down",
+      "answer": "CHAMBER",
+      "clue": "Indian Ambassador Sudhakar Dalela meets Nepal ___ of Commerce delegation to discuss bilateral trade",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian Ambassador Sudhakar Dalela meets Nepal Chamber of Commerce delegation to discuss bilateral trade",
+        "url": "https://newsonair.gov.in/indian-ambassador-sudhakar-dalela-meets-nepal-chamber-of-commerce-delegation-to-discuss-bilateral-trade/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "GANGADHAR",
+      "clue": "The accused was identified as P ___, a native of Kakinada, Andhra Pradesh.",
+      "topic": "sports",
+      "source": {
+        "title": "Hyderabad man held for stealing female basketball player\u2019s kit",
+        "url": "https://www.siasat.com/hyderabad-man-held-for-stealing-female-basketball-players-kit-3601303/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "answer": "RUKH",
+      "clue": "K3G At 25: Karan Johar Unveils Special Experience At Madame Tussauds London, Featuring Shah ___ Khan",
+      "topic": "entertainment",
+      "source": {
+        "title": "K3G At 25: Karan Johar Unveils Special Experience At Madame Tussauds London, Featuring Shah Rukh Khan, Amitabh Bachchan & Others",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1328054",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 5,
+      "direction": "across",
+      "answer": "KOREA",
+      "clue": "India\u2019s men\u2019s and women\u2019s teams begin World Squash Team Championships with wins in South ___",
+      "topic": "sports",
+      "source": {
+        "title": "India\u2019s men\u2019s and women\u2019s teams begin World Squash Team Championships with wins in South Korea",
+        "url": "https://newsonair.gov.in/indias-mens-and-womens-teams-begin-world-squash-team-championships-with-wins-in-south-korea/",
+        "published_date": "2026-12-14"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "CHAMBER"
+        },
+        {
+          "word": "5A",
+          "guess": "GANGADHAR"
+        },
+        {
+          "word": "2A",
+          "guess": "LANKAN"
+        },
+        {
+          "word": "6D",
+          "guess": "RUKH"
+        },
+        {
+          "word": "7A",
+          "guess": "KOREA"
+        },
+        {
+          "word": "1D",
+          "guess": "RINGS"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "CHAMBER"
+        },
+        {
+          "word": "6D",
+          "guess": "RUKH"
+        },
+        {
+          "word": "7A",
+          "guess": "KOREA"
+        },
+        {
+          "word": "1D",
+          "guess": "RINGS"
+        },
+        {
+          "word": "2D",
+          "guess": "LIONESS"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "CHAMBER"
+        },
+        {
+          "word": "3D",
+          "guess": "GANSU"
+        },
+        {
+          "word": "6D",
+          "guess": "RUKH"
+        },
+        {
+          "word": "7A",
+          "guess": "KOREA"
+        },
+        {
+          "word": "1D",
+          "guess": "RINGS"
+        },
+        {
+          "word": "2A",
+          "guess": "SQUASH"
+        },
+        {
+          "word": "2D",
+          "guess": "SUPPORT"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

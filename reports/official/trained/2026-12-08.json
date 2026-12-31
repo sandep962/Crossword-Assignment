@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-08",
+  "news_date": "2026-12-08",
+  "grid": [
+    "##U#D#F##",
+    "##N#E#R##",
+    "##C#L#A#L",
+    "SALJHANDI",
+    "I#E#I#C#S",
+    "N#####E#T",
+    "GUEST#S##",
+    "H#####C##",
+    "##KENYA##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "UNCLE",
+      "clue": "Sure, it was weird to see Miles following in the footsteps of ___ Aaron",
+      "topic": "entertainment",
+      "source": {
+        "title": "Spider-Man: Miles Morales Was Never Supposed To Become The Prowler & The Tragic Twist That Changed His Destiny",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1326263",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "DELHI",
+      "clue": "Jammu and Kashmir win fifth Indian Deaf Cricket Association National Championship in New ___",
+      "topic": "sports",
+      "source": {
+        "title": "Jammu and Kashmir win fifth Indian Deaf Cricket Association National Championship in New Delhi",
+        "url": "https://newsonair.gov.in/jammu-and-kashmir-win-fifth-indian-deaf-cricket-association-national-championship-in-new-delhi/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "FRANCESCA",
+      "clue": "HBO\u2019s Harry Potter Series: ___ Gardiner Shares Her Vision & Talks Casting Hagrid & Vernon Dursley",
+      "topic": "entertainment",
+      "source": {
+        "title": "HBO\u2019s Harry Potter Series: Francesca Gardiner Shares Her Vision & Talks Casting Hagrid & Vernon Dursley, Says \u201cWanted To Make Hogwarts Feel Real\u201d",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1326347",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "answer": "LIST",
+      "clue": "___ A and Indian Premier League (IPL) in the last couple of seasons.",
+      "topic": "sports",
+      "source": {
+        "title": "\u2018Keep focus on cricket\u2019: Amit Shah tells Vaibhav Sooryavanshi",
+        "url": "https://www.siasat.com/keep-focus-on-cricket-amit-shah-tells-vaibhav-sooryavanshi-3595908/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "SALJHANDI",
+      "clue": "The exercise began on November 25 at the Nepal Army Battle School in ___, Rupandehi district.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India-Nepal joint Military exercise SURYAKIRAN concludes",
+        "url": "https://newsonair.gov.in/india-nepal-joint-military-exercise-suryakiran-concludes/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 1,
+      "direction": "down",
+      "answer": "SINGH",
+      "clue": "Esha ___ crowned ISSF Women\u2019s Pistol Shooter of the Year",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Esha Singh crowned ISSF Women\u2019s Pistol Shooter of the Year",
+        "url": "https://newsonair.gov.in/esha-singh-crowned-issf-womens-pistol-shooter-of-the-year/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "GUEST",
+      "clue": "Nitin Gadkari to participate in Nepal Infrastructure Summit as ___ of Honour",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nitin Gadkari to participate in Nepal Infrastructure Summit as Guest of Honour",
+        "url": "https://newsonair.gov.in/nitin-gadkari-to-participate-in-nepal-infrastructure-summit-as-guest-of-honour/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "answer": "KENYA",
+      "clue": "India and ___ sign Extradition Treaty after Joint Commission Meeting",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India and Kenya sign Extradition Treaty after Joint Commission Meeting",
+        "url": "https://newsonair.gov.in/india-and-kenya-sign-extradition-treaty-after-joint-commission-meeting/",
+        "published_date": "2026-12-08"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "FRANCESCA"
+        },
+        {
+          "word": "7A",
+          "guess": "KENYA"
+        },
+        {
+          "word": "6A",
+          "guess": "GUEST"
+        },
+        {
+          "word": "5D",
+          "guess": "SINGH"
+        },
+        {
+          "word": "2D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "4D",
+          "guess": "LIST"
+        },
+        {
+          "word": "1D",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "FRANCESCA"
+        },
+        {
+          "word": "7A",
+          "guess": "KENYA"
+        },
+        {
+          "word": "6A",
+          "guess": "GUEST"
+        },
+        {
+          "word": "5D",
+          "guess": "SINGH"
+        },
+        {
+          "word": "1D",
+          "guess": "UNCLE"
+        },
+        {
+          "word": "2D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "4D",
+          "guess": "MORA"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "FRANCESCA"
+        },
+        {
+          "word": "7A",
+          "guess": "KENYA"
+        },
+        {
+          "word": "5A",
+          "guess": "SALJHANDI"
+        },
+        {
+          "word": "6A",
+          "guess": "GUEST"
+        },
+        {
+          "word": "5D",
+          "guess": "SINGH"
+        },
+        {
+          "word": "2D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "4D",
+          "guess": "WITH"
+        },
+        {
+          "word": "1D",
+          "guess": "WORLD"
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

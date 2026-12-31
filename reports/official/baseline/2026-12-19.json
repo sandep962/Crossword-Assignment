@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline/2026-12-19",
+  "news_date": "2026-12-19",
+  "grid": [
+    "##C#####H",
+    "BILL####Y",
+    "L#A#####D",
+    "A#SABHA#E",
+    "C#S#H#L#R",
+    "K###O#P#A",
+    "####G#A#B",
+    "####L#N#A",
+    "#COPELAND"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "CLASS",
+      "clue": "Candidates aged 18 years and above with a minimum educational qualification of ___ 12",
+      "topic": "current_affairs",
+      "source": {
+        "title": "NISD Invites Applications for Free Geriatric Care Provider Course",
+        "url": "https://newsonair.gov.in/nisd-invites-applications-for-free-geriatric-care-provider-course/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "HYDERABAD",
+      "clue": "KIYG cycling: Traffic diversions on ___ ORR till Dec 22",
+      "topic": "sports",
+      "source": {
+        "title": "KIYG cycling: Traffic diversions on Hyderabad ORR till Dec 22",
+        "url": "https://www.siasat.com/kiyg-cycling-traffic-diversions-on-hyderabad-orr-till-dec-22-3604467/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "BILL",
+      "clue": "These are the Central Goods and Services Tax (Amendment) ___ 2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Government Calls All-Party Meeting Ahead of Winter Session of Parliament",
+        "url": "https://newsonair.gov.in/government-calls-all-party-meeting-ahead-of-winter-session-of-parliament/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "BLACK",
+      "clue": "Two Indian Seafarers Safe After Drone Attack on Tanker in ___ Sea: Sarbananda Sonowal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Two Indian Seafarers Safe After Drone Attack on Tanker in Black Sea: Sarbananda Sonowal",
+        "url": "https://newsonair.gov.in/1-two-indian-seafarers-safe-after-drone-attack-on-tanker-in-black-sea-sarbananda-sonowal/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "SABHA",
+      "clue": "Lok ___ Speaker Om Birla Receives National Eminence Award for Public Leadership",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Lok Sabha Speaker Om Birla Receives National Eminence Award for Public Leadership",
+        "url": "https://newsonair.gov.in/lok-sabha-speaker-om-birla-receives-national-eminence-award-for-public-leadership/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 5,
+      "direction": "down",
+      "answer": "BHOGLE",
+      "clue": "Gavaskar, Ravi Shastri and Harsha ___ were widely seen as the targets.",
+      "topic": "sports",
+      "source": {
+        "title": "You have to be answerable: Azharuddin hits out at Gautam Gambhir",
+        "url": "https://www.siasat.com/you-have-to-be-answerable-azharuddin-hits-out-at-gautam-gambhir-3604364/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 7,
+      "direction": "down",
+      "answer": "ALPANA",
+      "clue": "Druhi ___ Dangi, and Shibasish Sarkar.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Golmaal 5: Rohit Shetty\u2019s Comedy Franchise Crosses 75 Million Views In 24 Hours!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1329656",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "COPELAND",
+      "clue": "and Adam ___ join the cast as new additions.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Beekeeper 2 North America Box Office: Can Jason Statham\u2019s Sequel Buzz Past Its Predecessor\u2019s Opening Weekend?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1329558",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "BHOGLE"
+        },
+        {
+          "word": "2D",
+          "guess": "HYDERABAD"
+        },
+        {
+          "word": "3D",
+          "guess": "BLACK"
+        },
+        {
+          "word": "4A",
+          "guess": "SABHA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BLACK"
+        },
+        {
+          "word": "2D",
+          "guess": "HYDERABAD"
+        },
+        {
+          "word": "7A",
+          "guess": "COPELAND"
+        },
+        {
+          "word": "4A",
+          "guess": "SABHA"
+        },
+        {
+          "word": "6D",
+          "guess": "ALPANA"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HYDERABAD"
+        },
+        {
+          "word": "3D",
+          "guess": "BLACK"
+        },
+        {
+          "word": "3A",
+          "guess": "BILL"
+        },
+        {
+          "word": "1D",
+          "guess": "CLASS"
+        },
+        {
+          "word": "4A",
+          "guess": "SABHA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

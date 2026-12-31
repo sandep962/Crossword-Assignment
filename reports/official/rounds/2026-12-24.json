@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "rounds/2026-12-24",
+  "news_date": "2026-12-24",
+  "grid": [
+    "####A####",
+    "L#E#T###C",
+    "A#M#A#H#O",
+    "NEPAL#A#M",
+    "K#U###I#P",
+    "A#RONALDO",
+    "##A#####U",
+    "##A#ASIAN",
+    "##N#####D"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "ATAL",
+      "clue": "Good Governance Day commemorates birth anniversary of former PM ___ Bihari Vajpayee",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Good Governance Day commemorates birth anniversary of former PM Atal Bihari Vajpayee",
+        "url": "https://newsonair.gov.in/good-governance-day-commemorates-birth-anniversary-of-former-pm-atal-bihari-vajpayee/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "LANKA",
+      "clue": "New species of scorpion \u2018Isometrus nigropatellatus\u2019 discovered in Sri ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "New species of scorpion \u2018Isometrus nigropatellatus\u2019 discovered in Sri Lanka",
+        "url": "https://newsonair.gov.in/new-species-of-scorpion-isometrus-nigropatellatus-discovered-in-sri-lanka/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 3,
+      "direction": "down",
+      "answer": "EMPURAAN",
+      "clue": "standing only behind his franchise juggernauts L2: ___ and Drishyam 3.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Athimanoharam Box Office Day 1 (Early Trends): Mohanlal\u2019s 3rd Biggest Opener \u2013 Misses 3rd Double-Digit Opening Of His Career?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1331092",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "COMPOUND",
+      "clue": "The performance also marked a significant breakthrough across both Recurve and ___ disciplines",
+      "topic": "sports",
+      "source": {
+        "title": "India win 19 medals including 10 Gold to top medal\u2019s tally at Asian Youth Archery Championships in Sharjah",
+        "url": "https://newsonair.gov.in/india-win-19-medals-including-10-gold-to-top-medals-tally-at-asian-youth-archery-championships-in-sharjah/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 7,
+      "direction": "down",
+      "answer": "HAIL",
+      "clue": "___ Mary Movie Review: Kunchacko Boban\u2019s Film Has A Little Bit Of Drishyam",
+      "topic": "entertainment",
+      "source": {
+        "title": "Hail Mary Movie Review: Kunchacko Boban\u2019s Film Has A Little Bit Of Drishyam, A Whole Lot Of Mystery & An Emotional Core!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1330839",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "NEPAL",
+      "clue": "Prime Minister Modi said he had a warm conversation with the ___ Prime Minister.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi and his Nepalese counterpart\u00a0 review progress of bilateral decisions",
+        "url": "https://newsonair.gov.in/pm-modi-discusses-strengthening-bilateral-cooperation-with-his-nepalese-counterpart/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 3,
+      "direction": "across",
+      "answer": "RONALDO",
+      "clue": "___ 8 goals short of 1,000 after Al-Nassr win Saudi Super Cup",
+      "topic": "sports",
+      "source": {
+        "title": "Ronaldo 8 goals short of 1,000 after Al-Nassr win Saudi Super Cup",
+        "url": "https://www.siasat.com/ronaldo-8-goals-short-of-1000-after-al-nassr-win-saudi-super-cup-3607047/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 5,
+      "direction": "across",
+      "answer": "ASIAN",
+      "clue": "Ansh Makorwal wins gold at ___ Kickboxing Championship",
+      "topic": "sports",
+      "source": {
+        "title": "Ansh Makorwal wins gold at Asian Kickboxing Championship",
+        "url": "https://www.siasat.com/ansh-makorwal-wins-gold-at-asian-kickboxing-championship-3607060/",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ATAL"
+        },
+        {
+          "word": "4D",
+          "guess": "COMPOUND"
+        },
+        {
+          "word": "8A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "2D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "5D",
+          "guess": "HAIL"
+        },
+        {
+          "word": "7A",
+          "guess": "RONALDO"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "EMPURAAN"
+        },
+        {
+          "word": "1D",
+          "guess": "ATAL"
+        },
+        {
+          "word": "2D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "8A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "5D",
+          "guess": "HAIL"
+        },
+        {
+          "word": "7A",
+          "guess": "RONALDO"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ATAL"
+        },
+        {
+          "word": "6A",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "2D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "8A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "5D",
+          "guess": "HAIL"
+        },
+        {
+          "word": "7A",
+          "guess": "RONALDO"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

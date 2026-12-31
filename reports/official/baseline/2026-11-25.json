@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "baseline/2026-11-25",
+  "news_date": "2026-11-25",
+  "grid": [
+    "S########",
+    "C###B#C#R",
+    "H#S#U#A#E",
+    "E#TAMIL#V",
+    "D#E#R#L#A",
+    "U#P#ASIAN",
+    "L#H#H#N#T",
+    "E#A###G#H",
+    "DANNER###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "SCHEDULED",
+      "clue": "comprising 22 ___ Languages and English.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India to mark Constitution Day on November 26",
+        "url": "https://newsonair.gov.in/india-to-mark-constitution-day-on-november-26/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 5,
+      "direction": "down",
+      "answer": "BUMRAH",
+      "clue": "Jasprit ___ rises to joint second in ICC Test bowling rankings",
+      "topic": "sports",
+      "source": {
+        "title": "Jasprit Bumrah rises to joint second in ICC Test bowling rankings",
+        "url": "https://newsonair.gov.in/jasprit-bumrah-rises-to-joint-second-in-icc-test-bowling-rankings/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 7,
+      "direction": "down",
+      "answer": "CALLING",
+      "clue": "___ The Film Haunting & Deeply Moving!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday: Could Magneto End Up Destroying His Own Grandsons\u2019 Home? VisionQuest\u2019s Ending Has A Connection",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1322751",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "REVANTH",
+      "clue": "Hyderabad: Telangana Chief Minister A ___ Reddy on Wednesday said the Khelo India Youth Games",
+      "topic": "sports",
+      "source": {
+        "title": "Khelo India Youth Games to make Telangana global sports hub: CM",
+        "url": "https://www.siasat.com/khelo-india-youth-games-to-make-telangana-global-sports-hub-cm-3586740/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 3,
+      "direction": "down",
+      "answer": "STEPHAN",
+      "clue": "Byrne, Jay Duplass, Matt Dillon, ___ James, and Tracy Letts.",
+      "topic": "entertainment",
+      "source": {
+        "title": "I Play Rocky Worldwide Box Office: Inches Away From Surpassing The Social Reckoning\u2019s Global Total",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1322283",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "TAMIL",
+      "clue": "___ Nadu, Puducherry and Karaikal during the next two days.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "IMD forecasts dense fog across north India and parts of Northeast",
+        "url": "https://newsonair.gov.in/imd-forecasts-dense-fog-across-north-india-and-parts-of-northeast/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 5,
+      "direction": "across",
+      "answer": "ASIAN",
+      "clue": "Hockey: India beat China 6-2 in league-stage match of Women\u2019s ___ Champions Trophy",
+      "topic": "sports",
+      "source": {
+        "title": "Hockey: India beat China 6-2 in league-stage match of Women\u2019s Asian Champions Trophy",
+        "url": "https://newsonair.gov.in/hockey-india-beat-china-6-2-in-league-stage-match-of-womens-asian-champions-trophy/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "DANNER",
+      "clue": "and Blythe ___ reprise their roles from the previous films",
+      "topic": "entertainment",
+      "source": {
+        "title": "Focker In Law Box Office: Ben Stiller\u2019s Film Needs Less Than $250M To Break Even & Avoid Being A Loss",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1322795",
+        "published_date": "2026-11-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "REVANTH"
+        },
+        {
+          "word": "7A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "2D",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "3D",
+          "guess": "REWRITE"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 3,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "STEPHAN"
+        },
+        {
+          "word": "8A",
+          "guess": "DANNER"
+        },
+        {
+          "word": "7A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "2D",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "3D",
+          "guess": "CALLING"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "2D",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "6A",
+          "guess": "TAMIL"
+        },
+        {
+          "word": "1D",
+          "guess": "SCHEDULED"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

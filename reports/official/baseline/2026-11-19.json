@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline/2026-11-19",
+  "news_date": "2026-11-19",
+  "grid": [
+    "JOSHI#B##",
+    "E##O##A#N",
+    "N##C##N#A",
+    "N##KUMKUM",
+    "I##E#I##O",
+    "F##Y#T##R",
+    "E####T###",
+    "R###JAPAN",
+    "#####L###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "JOSHI",
+      "clue": "Union Minister Pralhad ___ holds bilateral discussion on AI and education cooperation with UAE Minister",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Union Minister Pralhad Joshi holds bilateral discussion on AI and education cooperation  with UAE Minister",
+        "url": "https://newsonair.gov.in/union-minister-pralhad-joshi-holds-bilateral-discussion-on-ai-and-education-cooperation-with-uae-minister/",
+        "published_date": "2026-11-19"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "JENNIFER",
+      "clue": "it will not be able to beat the global debut collections of any ___ Lawrence-starrer movie.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Hunger Games: Sunrise On The Reaping Worldwide Box Office: Tracking To Open Nearly 2x Higher Than Its Predecessor!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1320900",
+        "published_date": "2026-11-19"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "HOCKEY",
+      "clue": "___: Indian men register 3-2 victory over NZ",
+      "topic": "sports",
+      "source": {
+        "title": "Hockey: Indian men register 3-2 victory over NZ",
+        "url": "https://newsonair.gov.in/hockey-indian-men-register-3-2-victory-over-nz/",
+        "published_date": "2026-11-19"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "BANK",
+      "clue": "and the Asian Development ___ (ADB) are revising the growth forecasts upward.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi calls upon Indian industries to seize new opportunities arising from country\u2019s growth story",
+        "url": "https://newsonair.gov.in/pm-modi-to-inaugurate-ficcis-annual-general-meeting-and-convention-in-new-delhi/",
+        "published_date": "2026-11-19"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "NAMOR",
+      "clue": "Despite Sue being committed to Reed Richards, ___ has always pursued her.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday: From Loki-Mystique To Yelena-Gambit \u2013 3 Best & Worst Superhero Pairings From MCU [Opinion]",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1320979",
+        "published_date": "2026-11-19"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 4,
+      "direction": "across",
+      "answer": "KUMKUM",
+      "clue": "Asian Games gold-winning archer ___ Mohod",
+      "topic": "sports",
+      "source": {
+        "title": "Nine Indian sporting stars shine in\u00a0 TIME100 Next India list",
+        "url": "https://newsonair.gov.in/nine-indian-sporting-stars-shine-in-time100-next-india-list/",
+        "published_date": "2026-11-19"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 6,
+      "direction": "down",
+      "answer": "MITTAL",
+      "clue": "Deepak ___ were also present for the ceremony",
+      "topic": "current_affairs",
+      "source": {
+        "title": "First batch of IIT Delhi\u2019 Abu Dhabi campus graduates",
+        "url": "https://newsonair.gov.in/first-batch-of-iit-delhi-abu-dhabi-campus-graduates/",
+        "published_date": "2026-11-19"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 5,
+      "direction": "across",
+      "answer": "JAPAN",
+      "clue": "India and ___ discuss defence and security cooperation during delegation-level talks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India and Japan discuss defence and security cooperation during delegation-level talks",
+        "url": "https://newsonair.gov.in/india-and-japan-discuss-defence-and-security-cooperation-during-delegation-level-talks/",
+        "published_date": "2026-11-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "JOSHI"
+        },
+        {
+          "word": "7A",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "5A",
+          "guess": "KUMKUM"
+        },
+        {
+          "word": "2D",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "NAMOR"
+        },
+        {
+          "word": "1A",
+          "guess": "JOSHI"
+        },
+        {
+          "word": "1D",
+          "guess": "JENNIFER"
+        },
+        {
+          "word": "7A",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "2D",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BANK"
+        },
+        {
+          "word": "1A",
+          "guess": "JOSHI"
+        },
+        {
+          "word": "7A",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "6D",
+          "guess": "MITTAL"
+        },
+        {
+          "word": "2D",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "4D",
+          "guess": "THERE"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-11-03",
+  "news_date": "2026-11-03",
+  "grid": [
+    "###J##L#S",
+    "BORAM#E#T",
+    "###W##G#E",
+    "FINANCE#P",
+    "I##N##N#H",
+    "E###JODIE",
+    "L#####A#N",
+    "D#SEVERE#",
+    "######Y##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "JAWAN",
+      "clue": "King Cracks Biggest OTT Deal Ever For Shah Rukh Khan, 25% Higher Than ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Cracks Biggest OTT Deal Ever For Shah Rukh Khan, 25% Higher Than Jawan",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1316189",
+        "published_date": "2026-11-03"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "LEGENDARY",
+      "clue": "Christopher Nolan Turns A ___ Quest Into One Of The Greatest Cinematic Outings Supergirl Movie Review",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday Might Introduce One Marvel Character Who Can Make Doctor Doom A God",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1316161",
+        "published_date": "2026-11-03"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "STEPHEN",
+      "clue": "IT: Welcome to Derry Brings A Surprise Halloween Episode That Secretly Joins The ___ King Multiverse",
+      "topic": "entertainment",
+      "source": {
+        "title": "IT: Welcome to Derry Brings A Surprise Halloween Episode That Secretly Joins The Stephen King Multiverse",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1316176",
+        "published_date": "2026-11-03"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "BORAM",
+      "clue": "Choe ___ and So Seung Seob.",
+      "topic": "sports",
+      "source": {
+        "title": "India bag  gold and two silver medals at ISSF World Championships in Doha",
+        "url": "https://newsonair.gov.in/shooting-indian-troika-clinches-team-gold-in-mens-50m-pistol/",
+        "published_date": "2026-11-03"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "FINANCE",
+      "clue": "Secretary (Defence ___) Vishvajit Sahay and other senior civil and military officials attended the meeting.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Raksha Mantri Rajnath Singh says modern warfare now extends to space, cyber and digital domains",
+        "url": "https://newsonair.gov.in/indias-defence-exports-surge-to-over-38-cr-in-2025-26-from-686-cr-in-2013-14-says-rajnath-singh/",
+        "published_date": "2026-11-03"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 1,
+      "direction": "down",
+      "answer": "FIELD",
+      "clue": "Out of the total, 3 were converted from Penalty Corners and 5 were ___ Goals.",
+      "topic": "sports",
+      "source": {
+        "title": "Hockey: India register 5th successive win in Asian Champions Trophy in Jalandhar",
+        "url": "https://newsonair.gov.in/india-register-5th-successive-win-in-asian-champions-trophy-in-jalandhar/",
+        "published_date": "2026-11-03"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 5,
+      "direction": "across",
+      "answer": "JODIE",
+      "clue": "The film features an impressive voice cast comprising Hailee Steinfeld, Rashida Jones, ___ Foster ",
+      "topic": "entertainment",
+      "source": {
+        "title": "Hexed Box Office: How Much Does Disney\u2019s Animated Film Need To Become 2026\u2019s Biggest Animation Worldwide?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1316145",
+        "published_date": "2026-11-03"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 3,
+      "direction": "across",
+      "answer": "SEVERE",
+      "clue": "___ cyclone Murasu likely to weaken into deep depression",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Severe cyclone Murasu likely to weaken into deep depression",
+        "url": "https://newsonair.gov.in/cyclonic-storm-murasu-intensifies-over-ongole-with-high-speed-winds/",
+        "published_date": "2026-11-03"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "STEPHEN"
+        },
+        {
+          "word": "5D",
+          "guess": "FIELD"
+        },
+        {
+          "word": "7A",
+          "guess": "SEVERE"
+        },
+        {
+          "word": "1D",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "4A",
+          "guess": "BORAM"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "LEGENDARY"
+        },
+        {
+          "word": "6A",
+          "guess": "JODIE"
+        },
+        {
+          "word": "3D",
+          "guess": "STEPHEN"
+        },
+        {
+          "word": "7A",
+          "guess": "SEVERE"
+        },
+        {
+          "word": "1D",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "4A",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "STEPHEN"
+        },
+        {
+          "word": "5A",
+          "guess": "FINANCE"
+        },
+        {
+          "word": "7A",
+          "guess": "SEVERE"
+        },
+        {
+          "word": "1D",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "4A",
+          "guess": "SAHAY"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

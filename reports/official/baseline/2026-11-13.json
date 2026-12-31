@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-11-13",
+  "news_date": "2026-11-13",
+  "grid": [
+    "KATHMANDU",
+    "E#R######",
+    "R#I##C#O#",
+    "A#P##ELLE",
+    "L#A##N#Y#",
+    "A#T##T#M#",
+    "M#HMAR#P#",
+    "##I##A#I#",
+    "###BALOCH"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "KATHMANDU",
+      "clue": "Nepal: Janjatiya Gaurav Diwas celebrated in ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nepal: Janjatiya Gaurav Diwas celebrated in Kathmandu",
+        "url": "https://newsonair.gov.in/nepal-janjatiya-gaurav-diwas-celebrated-in-kathmandu/",
+        "published_date": "2026-11-13"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "KERALAM",
+      "clue": "an Indian seafarer from ___ who was stranded at Chabahar Port in Iran",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India seeks positive, forward-looking ties with Bangladesh under structured mechanisms, says MEA",
+        "url": "https://newsonair.gov.in/india-seeks-positive-forward-looking-ties-with-bangladesh-under-structured-mechanisms-says-mea/",
+        "published_date": "2026-11-13"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "TRIPATHI",
+      "clue": "Pankaj ___ Dares To Fall In Love With His Househelp In A Spineless Film Ft.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Parivarik ManuRanjan Movie Review: Pankaj Tripathi Dares To Fall In Love With His Househelp In A Spineless Film Ft. Aditi Rao Hydari!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1318308",
+        "published_date": "2026-11-13"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 6,
+      "direction": "down",
+      "answer": "CENTRAL",
+      "clue": "However, US Military\u2019s ___ Command (CENTCOM) disputed the Iranian claim",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Washington\u00a0 refutes Tehran\u2019s claim of destroying US early-warning radar system in Bahrain",
+        "url": "https://newsonair.gov.in/washington-refutes-tehrans-claim-of-destroying-us-early-warning-radar-system-in-bahrain/",
+        "published_date": "2026-11-13"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 8,
+      "direction": "down",
+      "answer": "OLYMPIC",
+      "clue": "2026 Summer Youth ___ Games: India clinches 10 Medals with 2 gold",
+      "topic": "sports",
+      "source": {
+        "title": "2026 Summer Youth Olympic Games: India clinches 10 Medals with 2 gold, 3 silver & 5 bronze",
+        "url": "https://newsonair.gov.in/2026-summer-youth-olympic-games-india-clinches-10-medals-with-2-gold-3-silver-5-bronze/",
+        "published_date": "2026-11-13"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 6,
+      "direction": "across",
+      "answer": "ELLE",
+      "clue": "___ Fanning, Mckenna Grace, Maya Hawke , Whitney Peak, and Kelvin Harrison Jr.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Hunger Games: Sunrise On The Reaping Box Office: Lionsgate\u2019s Most Expensive Film Ever \u2013 Here\u2019s Its Massive Break-Even Target!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1319328",
+        "published_date": "2026-11-13"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 3,
+      "direction": "across",
+      "answer": "HMAR",
+      "clue": "Hockey player Lalremsiami ___ becomes first sportperson from Mizoram to receive Arjuna award",
+      "topic": "sports",
+      "source": {
+        "title": "Hockey player Lalremsiami Hmar becomes first sportperson from Mizoram to receive Arjuna award",
+        "url": "https://newsonair.gov.in/hockey-player-lalremsiami-hmar-becomes-first-sportperson-from-mizoram-to-receive-arjuna-award/",
+        "published_date": "2026-11-13"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 4,
+      "direction": "across",
+      "answer": "BALOCH",
+      "clue": "BAC appeals to world leaders to obtain consent of ___ people before making agreements with Pakistan",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BAC appeals to world leaders to obtain consent of Baloch people before making agreements with Pakistan",
+        "url": "https://newsonair.gov.in/bac-appeals-to-world-leaders-to-obtain-consent-of-baloch-people-before-making-agreement-with-pakistan/",
+        "published_date": "2026-11-13"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "BALOCH"
+        },
+        {
+          "word": "4D",
+          "guess": "OLYMPIC"
+        },
+        {
+          "word": "6A",
+          "guess": "HMAR"
+        },
+        {
+          "word": "2D",
+          "guess": "TRIPATHI"
+        },
+        {
+          "word": "1A",
+          "guess": "KATHMANDU"
+        },
+        {
+          "word": "1D",
+          "guess": "KOLASIB"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "BALOCH"
+        },
+        {
+          "word": "6A",
+          "guess": "HMAR"
+        },
+        {
+          "word": "4D",
+          "guess": "OLYMPIC"
+        },
+        {
+          "word": "2D",
+          "guess": "TRIPATHI"
+        },
+        {
+          "word": "1A",
+          "guess": "KATHMANDU"
+        },
+        {
+          "word": "5A",
+          "guess": "ELLE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "BALOCH"
+        },
+        {
+          "word": "3D",
+          "guess": "CENTRAL"
+        },
+        {
+          "word": "6A",
+          "guess": "HMAR"
+        },
+        {
+          "word": "4D",
+          "guess": "OLYMPIC"
+        },
+        {
+          "word": "1D",
+          "guess": "KERALAM"
+        },
+        {
+          "word": "2D",
+          "guess": "TRIPATHI"
+        },
+        {
+          "word": "1A",
+          "guess": "KATHMANDU"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    }
+  ]
+}

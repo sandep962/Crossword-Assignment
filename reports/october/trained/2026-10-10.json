@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-10",
+  "news_date": "2026-10-10",
+  "grid": [
+    "########L",
+    "S#S##R##A",
+    "T#E##O##W",
+    "ARCHANA#R",
+    "T#U##A##E",
+    "E#R##LAWN",
+    "SMIT#D##C",
+    "##T##O##E",
+    "GOYAL####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "LAWRENCE",
+      "clue": "Kourtney Kardashian Threatens To Slap Jennifer ___?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kourtney Kardashian Threatens To Slap Jennifer Lawrence? The Kardashians Drama Explained",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1311516",
+        "published_date": "2026-10-10"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "STATES",
+      "clue": "Around 300 students from 13 ___ and Union Territories showcased their creativity",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India Mobile Congress 2026 Concludes, Emphasises Affordable and Inclusive Digital Connectivity",
+        "url": "https://newsonair.gov.in/india-mobile-congress-2026-concludes-emphasises-affordable-and-inclusive-digital-connectivity/",
+        "published_date": "2026-10-10"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 3,
+      "direction": "down",
+      "answer": "SECURITY",
+      "clue": "India, Africa Cannot Remain Underrepresented in UN ___ Council: EAM S Jaishankar",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India, Africa Cannot Remain Underrepresented in UN Security Council: EAM S Jaishankar",
+        "url": "https://newsonair.gov.in/india-africa-cannot-remain-underrepresented-in-un-security-council-eam-s-jaishankar/",
+        "published_date": "2026-10-10"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 6,
+      "direction": "down",
+      "answer": "RONALDO",
+      "clue": "Cristiano ___ suspended by Portugal FA over team walkout",
+      "topic": "sports",
+      "source": {
+        "title": "Cristiano Ronaldo suspended by Portugal FA over team walkout",
+        "url": "https://www.siasat.com/cristiano-ronaldo-suspended-by-portugal-fa-over-team-walkout-3555434/",
+        "published_date": "2026-10-10"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "ARCHANA",
+      "clue": "Swathy Krishnan, Vinoth Kishan and ___ Padmini also feature in the principal cast.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Selvi: Anjali Patil\u2019s Tamil Film Makes World Premiere At Busan International Film Festival, Draws Sold-Out Screenings",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1311438",
+        "published_date": "2026-10-10"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 6,
+      "direction": "across",
+      "answer": "LAWN",
+      "clue": "He won the Men\u2019s Singles gold medal at the 2026 Asian ___ Bowls Championship",
+      "topic": "sports",
+      "source": {
+        "title": "Putul Sonowal assures country\u2019s first ever medal at World Bowls Champion of Champions",
+        "url": "https://newsonair.gov.in/putul-sonowal-assures-countrys-first-ever-medal-at-world-bowls-champion-of-champions/",
+        "published_date": "2026-10-10"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "SMIT",
+      "clue": "NIA registers case to probe attack on flydubai Captain ___ Machchhar",
+      "topic": "current_affairs",
+      "source": {
+        "title": "NIA registers case to probe attack on flydubai Captain Smit Machchhar",
+        "url": "https://newsonair.gov.in/nia-registers-case-to-probe-attack-on-flydubai-captain-smit-machchhar/",
+        "published_date": "2026-10-10"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "GOYAL",
+      "clue": "India to Reassess US Interim Trade Deal Amid Changing Tariff Landscape: Piyush ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India to Reassess US Interim Trade Deal Amid Changing Tariff Landscape: Piyush Goyal",
+        "url": "https://newsonair.gov.in/ndia-to-reassess-us-interim-trade-deal-amid-changing-tariff-landscape-piyush-goyal/",
+        "published_date": "2026-10-10"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SECURITY"
+        },
+        {
+          "word": "6A",
+          "guess": "LAWN"
+        },
+        {
+          "word": "7A",
+          "guess": "SMIT"
+        },
+        {
+          "word": "4D",
+          "guess": "RONALDO"
+        },
+        {
+          "word": "1D",
+          "guess": "LAWRENCE"
+        },
+        {
+          "word": "8A",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "2D",
+          "guess": "STALLS"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "ARCHANA"
+        },
+        {
+          "word": "3D",
+          "guess": "SECURITY"
+        },
+        {
+          "word": "7A",
+          "guess": "SMIT"
+        },
+        {
+          "word": "4D",
+          "guess": "RONALDO"
+        },
+        {
+          "word": "8A",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "1D",
+          "guess": "LAWRENCE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "STATES"
+        },
+        {
+          "word": "3D",
+          "guess": "SECURITY"
+        },
+        {
+          "word": "7A",
+          "guess": "SMIT"
+        },
+        {
+          "word": "4D",
+          "guess": "RONALDO"
+        },
+        {
+          "word": "8A",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "1D",
+          "guess": "LAWRENCE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

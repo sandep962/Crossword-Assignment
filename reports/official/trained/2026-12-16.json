@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-16",
+  "news_date": "2026-12-16",
+  "grid": [
+    "#########",
+    "###ARABIA",
+    "########N",
+    "MODI#S##T",
+    "A#U##O##O",
+    "R#NADU##N",
+    "V#E##T##I",
+    "E###KHELO",
+    "L########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 2,
+      "col": 4,
+      "direction": "across",
+      "answer": "ARABIA",
+      "clue": "Saudi ___ intercepts cruise missile fired towards capital Riyadh by Houthi rebels",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Saudi Arabia intercepts cruise missile fired towards capital Riyadh by Houthi rebels",
+        "url": "https://newsonair.gov.in/saudi-arabia-intercepts-cruise-missile-fired-towards-capital-riyadh-by-houthi-rebels/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "ANTONIO",
+      "clue": "European Commission President Ursula Von Der Leyen and European Council President ___ Costa.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi holds delegation-level talks with his Belgian counterpart Bart De Wever; Says, this visit is going to give strong impetus to India-EU ties across sectors",
+        "url": "https://newsonair.gov.in/pm-modi-holds-delegation-level-talks-with-his-belgian-counterpart-bart-de-wever-says-this-visit-is-going-to-give-strong-impetus-to-india-eu-ties-across-sectors/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "MODI",
+      "clue": "Prime Minister Narendra ___ expresses grief over demise of industrialist A M Naik",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Prime Minister Narendra Modi expresses grief over demise of industrialist A M Naik",
+        "url": "https://newsonair.gov.in/prime-minister-narendra-modi-expresses-grief-over-demise-of-industrialist-a-m-naik/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 4,
+      "col": 1,
+      "direction": "down",
+      "answer": "MARVEL",
+      "clue": "Unlike The Odyssey, Tom is the leading man in this ___ blockbuster.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tom Holland Box Office Report Card 2026: Delivers The Year\u2019s Two Biggest Hits & Walks Away With A Perfect Score",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1328541",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 4,
+      "col": 3,
+      "direction": "down",
+      "answer": "DUNE",
+      "clue": "___ 3 Movie Review Quicker: Zendaya, Timothee Chalamet Are Older But Wiser \u2013 Are They?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dune 3 Movie Review Quicker: Zendaya, Timothee Chalamet Are Older But Wiser \u2013 Are They? First Impression After 60 Minutes",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1328447",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 6,
+      "direction": "down",
+      "answer": "SOUTH",
+      "clue": "India beat hosts ___ Africa by 80 runs in first ODI of three-match series in Paarl",
+      "topic": "sports",
+      "source": {
+        "title": "Women\u2019s Cricket: India beat hosts South Africa by 80 runs in first ODI of three-match series in Paarl",
+        "url": "https://newsonair.gov.in/womens-cricket-india-beat-hosts-south-africa-by-80-runs-in-first-odi-of-three-match-series-in-paarl/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 3,
+      "direction": "across",
+      "answer": "NADU",
+      "clue": "In Badminton, Tamil ___ clinched all four gold medals.",
+      "topic": "sports",
+      "source": {
+        "title": "Maharashtra retains top position in Khelo India Youth Games medal tally with 38 gold medals",
+        "url": "https://newsonair.gov.in/maharashtra-retains-top-position-in-khelo-india-youth-games-medal-tally-with-38-gold-medals/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 5,
+      "direction": "across",
+      "answer": "KHELO",
+      "clue": "Telangana celebrates landmark moment on Day 6 of 8th ___ India Youth Games 2026",
+      "topic": "sports",
+      "source": {
+        "title": "Telangana celebrates landmark moment on Day 6 of 8th Khelo India Youth Games 2026",
+        "url": "https://newsonair.gov.in/telangana-celebrates-landmark-moment-on-day-6-of-8th-khelo-india-youth-games-2026/",
+        "published_date": "2026-12-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MODI"
+        },
+        {
+          "word": "7A",
+          "guess": "KHELO"
+        },
+        {
+          "word": "5D",
+          "guess": "SOUTH"
+        },
+        {
+          "word": "6A",
+          "guess": "NADU"
+        },
+        {
+          "word": "1A",
+          "guess": "ARABIA"
+        },
+        {
+          "word": "4D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MODI"
+        },
+        {
+          "word": "7A",
+          "guess": "KHELO"
+        },
+        {
+          "word": "5D",
+          "guess": "SOUTH"
+        },
+        {
+          "word": "1A",
+          "guess": "ARABIA"
+        },
+        {
+          "word": "3D",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "4D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MODI"
+        },
+        {
+          "word": "7A",
+          "guess": "KHELO"
+        },
+        {
+          "word": "5D",
+          "guess": "SOUTH"
+        },
+        {
+          "word": "1A",
+          "guess": "ARABIA"
+        },
+        {
+          "word": "2D",
+          "guess": "ANTONIO"
+        },
+        {
+          "word": "4D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

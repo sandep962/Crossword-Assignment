@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-07",
+  "news_date": "2026-10-07",
+  "grid": [
+    "##CHIAN##",
+    "#####S#B#",
+    "##P##IYER",
+    "#SABHA#N#",
+    "##Y##N#J#",
+    "##T####A#",
+    "##MODI#M#",
+    "#######I#",
+    "##ASHWINI"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 3,
+      "direction": "across",
+      "answer": "CHIAN",
+      "clue": "Tanvi Sharma also progressed to the second round, beating Taiwan\u2019s Chiu Pin ___ 21-15, 21-17.",
+      "topic": "sports",
+      "source": {
+        "title": "Badminton: Indian duo Krishna Prasad and Pruthvi move to 2nd round of Arctic Open Super",
+        "url": "https://newsonair.gov.in/badminton-indian-duo-krishna-prasad-and-pruthvi-move-to-2nd-round-of-arctic-open-super/",
+        "published_date": "2026-10-07"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "ASIAN",
+      "clue": "Pramod Bhagat and Bhavina Patel to be flag bearers of Indian contingent at ___ Para Games",
+      "topic": "sports",
+      "source": {
+        "title": "Pramod Bhagat and Bhavina Patel to be flag bearers of Indian contingent at Asian Para Games",
+        "url": "https://newsonair.gov.in/pramod-bhagat-and-bhavina-patel-to-be-flag-bearers-of-indian-contingent-for-asian-para-games/",
+        "published_date": "2026-10-07"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 8,
+      "direction": "down",
+      "answer": "BENJAMIN",
+      "clue": "John Gallagher Jr., ___ Pajak, and Carla Gugino.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Exorcist: Martyrs North America Box Office: Will Scarlett Johansson\u2019s Casting Help It Beat The 1973 OG As The Franchise\u2019s Top Grosser?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1310840",
+        "published_date": "2026-10-07"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 3,
+      "direction": "down",
+      "answer": "PAYTM",
+      "clue": "RBI removes ___ Payments Bank from list of scheduled banks after licence cancellation",
+      "topic": "current_affairs",
+      "source": {
+        "title": "RBI removes Paytm Payments Bank from list of scheduled banks\u00a0 after licence cancellation",
+        "url": "https://newsonair.gov.in/rbi-removes-paytm-payments-bank-from-list-of-scheduled-banks-after-licence-cancellation/",
+        "published_date": "2026-10-07"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 3,
+      "col": 6,
+      "direction": "across",
+      "answer": "IYER",
+      "clue": "___ climbs 18 spots to 7th in T20Is; Gill stays No.",
+      "topic": "sports",
+      "source": {
+        "title": "Iyer climbs 18 spots to 7th in T20Is; Gill stays No. 1 in ODIs",
+        "url": "https://www.siasat.com/iyer-climbs-18-spots-to-7th-in-t20is-gill-stays-no-1-in-odis-3553692/",
+        "published_date": "2026-10-07"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "SABHA",
+      "clue": "On the occasion,the Prime Minister addressed the Viksit Bharat Sankalp ___ in New Delhi.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "After 2014, India transformed from policy paralysis to reform express, says PM Modi",
+        "url": "https://newsonair.gov.in/pm-modi-bjp-president-nitin-nabin-to-address-viksit-bharat-sankalp-sabha/",
+        "published_date": "2026-10-07"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 3,
+      "direction": "across",
+      "answer": "MODI",
+      "clue": "PM ___ calls for free, open and rule-based global maritime order for peace and progress",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi calls for free, open and rule-based global maritime order for peace and progress",
+        "url": "https://newsonair.gov.in/pm-modi-calls-for-free-open-and-rule-based-global-maritime-order-for-peace-and-progress/",
+        "published_date": "2026-10-07"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "answer": "ASHWINI",
+      "clue": "Europe consider India a major hub for innovation and manufacturing, says I&B Minister ___ Vaishnaw",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Europe consider\u00a0 India a major hub for innovation and manufacturing, says I&B Minister Ashwini Vaishnaw",
+        "url": "https://newsonair.gov.in/europe-consider-india-a-major-hub-for-innovation-and-manufacturing-says-ib-minister-ashwini-vaishnaw/",
+        "published_date": "2026-10-07"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CHIAN"
+        },
+        {
+          "word": "4D",
+          "guess": "PAYTM"
+        },
+        {
+          "word": "2D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "7A",
+          "guess": "MODI"
+        },
+        {
+          "word": "8A",
+          "guess": "ASHWINI"
+        },
+        {
+          "word": "5A",
+          "guess": "IYER"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "PAYTM"
+        },
+        {
+          "word": "2D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "8A",
+          "guess": "ASHWINI"
+        },
+        {
+          "word": "3D",
+          "guess": "BENJAMIN"
+        },
+        {
+          "word": "7A",
+          "guess": "MODI"
+        },
+        {
+          "word": "5A",
+          "guess": "IYER"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "PAYTM"
+        },
+        {
+          "word": "2D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "6A",
+          "guess": "SABHA"
+        },
+        {
+          "word": "7A",
+          "guess": "MODI"
+        },
+        {
+          "word": "8A",
+          "guess": "ASHWINI"
+        },
+        {
+          "word": "5A",
+          "guess": "IYER"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

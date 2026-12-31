@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-13",
+  "news_date": "2026-10-13",
+  "grid": [
+    "ZENDAYA##",
+    "##A######",
+    "VERMA#O##",
+    "##E##UDTA",
+    "##N###E#N",
+    "##D#RANJI",
+    "##R###S#T",
+    "##APPLE#A",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "ZENDAYA",
+      "clue": "Samantha Morton, ___, and Charlize Theron.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: Christopher Nolan Becomes 3rd Highest-Grossing Director With The Odyssey, Knocking Russo Brothers Out Of Top 3",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1311974",
+        "published_date": "2026-10-13"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "NARENDRA",
+      "clue": "In a letter to Prime Minister ___ Modi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Dr L. Murugan resigns as Minister of State, Rajya Sabha member",
+        "url": "https://newsonair.gov.in/dr-l-murugan-resigns-as-minister-of-state-rajya-sabha-member/",
+        "published_date": "2026-10-13"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 3,
+      "col": 1,
+      "direction": "across",
+      "answer": "VERMA",
+      "clue": "Shafali ___, Shubman Gill named ICC Women\u2019s and Men\u2019s Player of Month for September 2026",
+      "topic": "sports",
+      "source": {
+        "title": "Shafali Verma, Shubman Gill named ICC Women\u2019s and Men\u2019s Player of Month for September 2026",
+        "url": "https://newsonair.gov.in/shafali-verma-shubman-gill-named-icc-womens-and-mens-player-of-month-for-september-2026/",
+        "published_date": "2026-10-13"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 7,
+      "direction": "down",
+      "answer": "ODENSE",
+      "clue": "Denmark Open Badminton Tournament begins in ___ today",
+      "topic": "sports",
+      "source": {
+        "title": "Denmark Open Badminton Tournament begins in Odense today",
+        "url": "https://newsonair.gov.in/denmark-open-badminton-tournament-begins-in-odense-today/",
+        "published_date": "2026-10-13"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 6,
+      "direction": "across",
+      "answer": "UDTA",
+      "clue": "___ Teer Trailer 2 Review: Ayushmann Khurrana & Co.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Udta Teer Trailer 2 Review: Ayushmann Khurrana & Co. Promise A Chaotic Ride Packed With Laughs!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1311955",
+        "published_date": "2026-10-13"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "answer": "ANITA",
+      "clue": "Canadian Foreign Minister ___ Anand arrives in New Delhi on two day visit",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Canadian Foreign Minister Anita Anand arrives in New Delhi on two day visit",
+        "url": "https://newsonair.gov.in/canadian-foreign-minister-anita-anand-arrives-in-new-delhi/",
+        "published_date": "2026-10-13"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 5,
+      "direction": "across",
+      "answer": "RANJI",
+      "clue": "___ Trophy: Hyderabad drub Tripura by innings, 40 runs",
+      "topic": "sports",
+      "source": {
+        "title": "Ranji Trophy: Hyderabad drub Tripura by innings, 40 runs",
+        "url": "https://www.siasat.com/ranji-trophy-hyderabad-drub-tripura-by-innings-40-runs-3557434/",
+        "published_date": "2026-10-13"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 3,
+      "direction": "across",
+      "answer": "APPLE",
+      "clue": "The police seized four mobile phones in total, including high-end Samsung, OnePlus and ___ devices",
+      "topic": "sports",
+      "source": {
+        "title": "Hyderabad: 4 held for illegal sale of tickets of India-WI T20",
+        "url": "https://www.siasat.com/hyderabad-4-held-for-illegal-sale-of-tickets-of-india-wi-t20-3557536/",
+        "published_date": "2026-10-13"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "ANITA"
+        },
+        {
+          "word": "8A",
+          "guess": "APPLE"
+        },
+        {
+          "word": "4D",
+          "guess": "ODENSE"
+        },
+        {
+          "word": "5A",
+          "guess": "UDTA"
+        },
+        {
+          "word": "7A",
+          "guess": "RANJI"
+        },
+        {
+          "word": "3A",
+          "guess": "VERMA"
+        },
+        {
+          "word": "1A",
+          "guess": "UPDATES"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "ANITA"
+        },
+        {
+          "word": "4D",
+          "guess": "ODENSE"
+        },
+        {
+          "word": "5A",
+          "guess": "UDTA"
+        },
+        {
+          "word": "7A",
+          "guess": "RANJI"
+        },
+        {
+          "word": "3A",
+          "guess": "VERMA"
+        },
+        {
+          "word": "1A",
+          "guess": "ZENDAYA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "ANITA"
+        },
+        {
+          "word": "4D",
+          "guess": "ODENSE"
+        },
+        {
+          "word": "5A",
+          "guess": "UDTA"
+        },
+        {
+          "word": "7A",
+          "guess": "RANJI"
+        },
+        {
+          "word": "3A",
+          "guess": "VERMA"
+        },
+        {
+          "word": "2D",
+          "guess": "NARENDRA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

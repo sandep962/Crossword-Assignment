@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline/2026-11-16",
+  "news_date": "2026-11-16",
+  "grid": [
+    "##ASIA###",
+    "###I###J#",
+    "#I#N#Y#A#",
+    "PROGRAMME",
+    "#E#H#S#M#",
+    "#L###H#U#",
+    "PALLAVI##",
+    "#N###I###",
+    "#D#IMRAN#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 3,
+      "direction": "across",
+      "answer": "ASIA",
+      "clue": "PM Modi reaches Philippines to attend ASEAN-India and East ___ Summits in Manila",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi reaches Philippines to attend ASEAN-India and East Asia Summits in Manila",
+        "url": "https://newsonair.gov.in/pm-modi-to-embark-on-two-day-visit-to-philippines-tomorrow-to-attend-asean-india-summit-and-east-asia-summit/",
+        "published_date": "2026-11-16"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "SINGH",
+      "clue": "The film stars Salman Khan and Chitrangda ___ in key roles.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Maatrubhumi Director Apoorva Lakhia Recalls Salman Khan Shooting At Zero Degree In Water, \u201cWhen You See Him Shivering, That\u2019s Not Acting!\u201d",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1320236",
+        "published_date": "2026-11-16"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 8,
+      "direction": "down",
+      "answer": "JAMMU",
+      "clue": "___ and Kashmir and Haryana be clubbed together for a joint trial.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SC allows transfer of J&K, Haryana cases linked to Red Fort blast to Delhi",
+        "url": "https://newsonair.gov.in/sc-allows-transfer-of-jk-haryana-cases-linked-to-red-fort-blast-to-delhi/",
+        "published_date": "2026-11-16"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 2,
+      "direction": "down",
+      "answer": "IRELAND",
+      "clue": "Scotland and ___ jointly hosting the tournament.",
+      "topic": "sports",
+      "source": {
+        "title": "India to host 2029 Champions Trophy & co-host ODI World Cup in 2031",
+        "url": "https://newsonair.gov.in/india-to-host-2029-champions-trophy-co-host-odi-world-cup-in-2031/",
+        "published_date": "2026-11-16"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 6,
+      "direction": "down",
+      "answer": "YASHVIR",
+      "clue": "two Indian players who were prominent on TV were ___ Goud and Mohit Ulva.",
+      "topic": "sports",
+      "source": {
+        "title": "Declining standards of conduct turn cricket into brawler\u2019s paradise",
+        "url": "https://www.siasat.com/declining-standards-of-conduct-turn-cricket-into-brawlers-paradise-3579035/",
+        "published_date": "2026-11-16"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "PROGRAMME",
+      "clue": "According to the Ministry of Statistics and ___ Implementation\u2019s periodic labour force survey bulletin",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India\u2019s overall unemployment rate declines by 0.3% to 4.9% on annual basis",
+        "url": "https://newsonair.gov.in/indias-overall-unemployment-rate-declines-by-0-3-to-4-9-on-annual-basis/",
+        "published_date": "2026-11-16"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "PALLAVI",
+      "clue": "and Sai ___ unleashed an unprecedented storm across both domestic and international circuits",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: Ramayana Destroys 5 Major Records With Its Tsunami 2nd Weekend \u2013 Highest-Grossing Bollywood Film Overseas Post-COVID & More!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1320268",
+        "published_date": "2026-11-16"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 4,
+      "direction": "across",
+      "answer": "IMRAN",
+      "clue": "Former Pakistan PM ___ Khan urges proper treatment for him and his wife",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Former Pakistan PM Imran Khan urges\u00a0 proper treatment for him and his wife",
+        "url": "https://newsonair.gov.in/former-pakistan-pm-imran-khan-urges-proper-treatment-for-him-and-his-wife/",
+        "published_date": "2026-11-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "IMRAN"
+        },
+        {
+          "word": "5D",
+          "guess": "YASHVIR"
+        },
+        {
+          "word": "1A",
+          "guess": "ASIA"
+        },
+        {
+          "word": "4D",
+          "guess": "IRELAND"
+        },
+        {
+          "word": "3D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "IMRAN"
+        },
+        {
+          "word": "1A",
+          "guess": "ASIA"
+        },
+        {
+          "word": "2D",
+          "guess": "SINGH"
+        },
+        {
+          "word": "7A",
+          "guess": "PALLAVI"
+        },
+        {
+          "word": "4D",
+          "guess": "GARLAND"
+        },
+        {
+          "word": "3D",
+          "guess": "SCENE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "PROGRAMME"
+        },
+        {
+          "word": "1A",
+          "guess": "ASIA"
+        },
+        {
+          "word": "8A",
+          "guess": "IMRAN"
+        },
+        {
+          "word": "3D",
+          "guess": "JAMMU"
+        },
+        {
+          "word": "4D",
+          "guess": "ARTISTS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

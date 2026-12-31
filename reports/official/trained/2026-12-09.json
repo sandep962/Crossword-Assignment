@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-09",
+  "news_date": "2026-12-09",
+  "grid": [
+    "####KUMAR",
+    "##N####M#",
+    "Y#I#L##E#",
+    "U#P#ALAN#",
+    "FRANK##D#",
+    "E#H#S##M#",
+    "I###H##E#",
+    "####Y##N#",
+    "SAIRAJ#T#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 5,
+      "direction": "across",
+      "answer": "KUMAR",
+      "clue": "was inked in the presence of Defence Secretary Rajesh ___ Singh in New Delhi today.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Defence Ministry signs contract with HAL to procure advanced Electro Optical Infra-Red system for 32 Indian Coast Guard Dornier aircraft",
+        "url": "https://newsonair.gov.in/defence-ministry-signs-contract-with-hal-for-procurement-installation-integration-of-upgraded-eo-ir-system-on-32-indian-coast-guard-dornier-aircraft/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 8,
+      "direction": "down",
+      "answer": "AMENDMENT",
+      "clue": "Mizoram, Meghalaya & Arunachal Pradesh ratify Constitution (132nd ___) Bill, 2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Mizoram, Meghalaya & Arunachal Pradesh ratify Constitution (132nd Amendment) Bill, 2026",
+        "url": "https://newsonair.gov.in/mizoram-meghalaya-arunachal-pradesh-ratify-constitution-132nd-amendment-bill-2026/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 3,
+      "direction": "down",
+      "answer": "NIPAH",
+      "clue": "Khelo India: Judo event moved from Karimnagar amid ___ threat",
+      "topic": "sports",
+      "source": {
+        "title": "Khelo India: Judo event moved from Karimnagar amid Nipah threat",
+        "url": "https://www.siasat.com/khelo-india-judo-event-moved-from-karimnagar-amid-nipah-threat-3597341/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 1,
+      "direction": "down",
+      "answer": "YUFEI",
+      "clue": "while Sindhu faces China\u2019s Chen ___ on Court 1.",
+      "topic": "sports",
+      "source": {
+        "title": "Lakshya Sen and PV Sindhu to begin India\u2019s campaign at BWF World Tour Finals in China today",
+        "url": "https://newsonair.gov.in/lakshya-sen-and-pv-sindhu-to-begin-indias-campaign-at-bwf-world-tour-finals-in-china-today/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 5,
+      "direction": "down",
+      "answer": "LAKSHYA",
+      "clue": "BWF World Tour Finals: Indian shuttler ___ Sen defeats world No.",
+      "topic": "sports",
+      "source": {
+        "title": "BWF World Tour Finals: Indian shuttler Lakshya Sen defeats world No. 1 Kunlavut Vitidsarn of Thailand",
+        "url": "https://newsonair.gov.in/bwf-world-tour-finals-indian-shuttler-lakshya-sen-defeats-world-no-1-kunlavut-vitidsarn-of-thailand/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 5,
+      "direction": "across",
+      "answer": "ALAN",
+      "clue": "___ Cumming, Hannah John-Kamen, Rebecca Romijn, Alex Livinalli, Mabel Cadena and Tenoch Huerta Mejia.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday: Russo Brothers Make A Special Appeal To Fans Not To Spoil The Film Ahead Of Release!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1326619",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 5,
+      "col": 1,
+      "direction": "across",
+      "answer": "FRANK",
+      "clue": "How ___ Miller Brought Spider-Man and Doctor Doom Together 46 Years Before Avengers: Doomsday",
+      "topic": "entertainment",
+      "source": {
+        "title": "How Frank Miller Brought Spider-Man and Doctor Doom Together 46 Years Before Avengers: Doomsday",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1326540",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "SAIRAJ",
+      "clue": "NADA bans junior Commonwealth weightlifting champion ___ Pardeshi for four years over failed dope test",
+      "topic": "sports",
+      "source": {
+        "title": "NADA bans junior Commonwealth weightlifting champion Sairaj Pardeshi for four years over failed dope test",
+        "url": "https://newsonair.gov.in/nada-bans-junior-commonwealth-weightlifting-champion-sairaj-pardeshi-for-four-years-over-failed-dope-test/",
+        "published_date": "2026-12-09"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SAIRAJ"
+        },
+        {
+          "word": "5D",
+          "guess": "LAKSHYA"
+        },
+        {
+          "word": "2D",
+          "guess": "AMENDMENT"
+        },
+        {
+          "word": "4D",
+          "guess": "YUFEI"
+        },
+        {
+          "word": "7A",
+          "guess": "FRANK"
+        },
+        {
+          "word": "3D",
+          "guess": "NIPAH"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SAIRAJ"
+        },
+        {
+          "word": "5D",
+          "guess": "LAKSHYA"
+        },
+        {
+          "word": "2D",
+          "guess": "AMENDMENT"
+        },
+        {
+          "word": "7A",
+          "guess": "FRANK"
+        },
+        {
+          "word": "3D",
+          "guess": "NIPAH"
+        },
+        {
+          "word": "6A",
+          "guess": "ALAN"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SAIRAJ"
+        },
+        {
+          "word": "1A",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "5D",
+          "guess": "LAKSHYA"
+        },
+        {
+          "word": "2D",
+          "guess": "AMENDMENT"
+        },
+        {
+          "word": "7A",
+          "guess": "FRANK"
+        },
+        {
+          "word": "3D",
+          "guess": "NIPAH"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

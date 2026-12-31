@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#########",
+    "D#ISHA##M",
+    "I####M##A",
+    "GRANGER#H",
+    "I####R##A",
+    "T#W##I##N",
+    "A#A##CUBA",
+    "L#R##A##D",
+    "#ESHAN##I"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "DIGITAL",
+      "clue": "RBI operationalises public directory of ___ Lending Applications to curb frauds",
+      "topic": "current_affairs",
+      "source": {
+        "title": "RBI\u00a0 operationalises\u00a0 public directory of Digital Lending Applications to curb frauds",
+        "url": "https://newsonair.gov.in/rbi-operationalises-public-directory-of-digital-lending-applications-to-curb-frauds/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 3,
+      "direction": "across",
+      "answer": "ISHA",
+      "clue": "Women trade kitchens for throwball courts at ___ Gramotsavam",
+      "topic": "sports",
+      "source": {
+        "title": "Women trade kitchens for throwball courts at Isha Gramotsavam",
+        "url": "https://www.siasat.com/women-trade-kitchens-for-throwball-courts-at-isha-gramotsavam-3609839/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 6,
+      "direction": "down",
+      "answer": "AMERICAN",
+      "clue": "ordering ___ diplomats out of Havana and accusing Washington of violating international law.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "President Trump terms precision airstrikes on Cuban naval shipyard successful operation",
+        "url": "https://newsonair.gov.in/president-trump-terms-precision-airstrikes-on-cuban-naval-shipyard-successful-operation/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "MAHANADI",
+      "clue": "HM Amit Shah chairs meeting on optimal usage of ___ water by Odisha and Chhattisgarh",
+      "topic": "current_affairs",
+      "source": {
+        "title": "HM Amit Shah chairs meeting on optimal usage of Mahanadi water by Odisha and Chhattisgarh",
+        "url": "https://newsonair.gov.in/hm-amit-shah-chairs-meeting-on-optimal-usage-of-mahanadi-water-by-odisha-and-chhattisgarh/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "GRANGER",
+      "clue": "it seems like Hermione ___ has some entirely different plans.",
+      "topic": "entertainment",
+      "source": {
+        "title": "OG Hermione Emma Watson Quits Hollywood? Harry Potter Star\u2019s Career Plans After Master\u2019s Will Surprise You!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1332176",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 6,
+      "col": 3,
+      "direction": "down",
+      "answer": "WARS",
+      "clue": "Loki\u2019s TVA Holds the Key To Fixing The MCU Hero\u2019s Memories In Avengers: Secret ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Loki\u2019s TVA Holds the Key To Fixing The MCU Hero\u2019s Memories In Avengers: Secret Wars",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1331740",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 6,
+      "direction": "across",
+      "answer": "CUBA",
+      "clue": "Worldwide condemnation of US military strike against ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Worldwide condemnation of US military strike against Cuba",
+        "url": "https://newsonair.gov.in/worldwide-condemnation-of-us-military-strike-against-cuba/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "ESHAN",
+      "clue": "For Sri Lanka, ___ Malinga and Tharindu Ratnayake claimed two wickets each",
+      "topic": "sports",
+      "source": {
+        "title": "India beat Sri Lanka in 3rd and final T20 International to complete 3-0 series sweep",
+        "url": "https://newsonair.gov.in/india-defeat-sri-lanka-in-3rd-and-final-t20-international-in-pune/",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "MAHANADI"
+        },
+        {
+          "word": "1D",
+          "guess": "DIGITAL"
+        },
+        {
+          "word": "8A",
+          "guess": "ESHAN"
+        },
+        {
+          "word": "2A",
+          "guess": "ISHA"
+        },
+        {
+          "word": "7A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "6D",
+          "guess": "WARS"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "MAHANADI"
+        },
+        {
+          "word": "1D",
+          "guess": "DIGITAL"
+        },
+        {
+          "word": "5A",
+          "guess": "GRANGER"
+        },
+        {
+          "word": "2A",
+          "guess": "ISHA"
+        },
+        {
+          "word": "7A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "6D",
+          "guess": "WARS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "MAHANADI"
+        },
+        {
+          "word": "1D",
+          "guess": "DIGITAL"
+        },
+        {
+          "word": "2A",
+          "guess": "ISHA"
+        },
+        {
+          "word": "3D",
+          "guess": "AMERICAN"
+        },
+        {
+          "word": "7A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "6D",
+          "guess": "WARS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

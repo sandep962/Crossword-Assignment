@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-10-19",
+  "news_date": "2026-10-19",
+  "grid": [
+    "AJAY##N##",
+    "#A####E#A",
+    "#I##J#H#S",
+    "#DROUPADI",
+    "#E##S###A",
+    "#E##T###N",
+    "#P##I####",
+    "####CHAAR",
+    "SHREE####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "AJAY",
+      "clue": "RP Singh, ___ Ratra and Ramesh Powar.",
+      "topic": "sports",
+      "source": {
+        "title": "Former India spinner Ramesh Powar appointed to senior men\u2019s cricket selection committee",
+        "url": "https://newsonair.gov.in/former-india-spinner-ramesh-powar-appointed-to-senior-mens-cricket-selection-committee/",
+        "published_date": "2026-10-19"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "answer": "JAIDEEP",
+      "clue": "It also stars Wamiqa Gabbi, ___ Ahlawat",
+      "topic": "entertainment",
+      "source": {
+        "title": "Prahaar Box Office Collection Day 3: Beats Opening Weekend Of Badhaai Do & 2 More Rajkummar Rao\u2019s Post-COVID Releases!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1313043",
+        "published_date": "2026-10-19"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "NEHA",
+      "clue": "NCW takes suo motu cognizance of alleged defamatory content against folk singer ___ Singh Rathore",
+      "topic": "current_affairs",
+      "source": {
+        "title": "NCW takes suo motu cognizance of alleged defamatory content against folk singer Neha Singh Rathore",
+        "url": "https://newsonair.gov.in/ncw-takes-suo-motu-cognizance-of-alleged-defamatory-content-against-folk-singer-neha-singh-rathore/",
+        "published_date": "2026-10-19"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "ASIAN",
+      "clue": "PM Modi congratulates Indian shooter Mona Agarwal on winning Gold at ___ Para Games 2026",
+      "topic": "sports",
+      "source": {
+        "title": "PM Modi congratulates Indian shooter Mona Agarwal on winning Gold at Asian Para Games 2026",
+        "url": "https://newsonair.gov.in/pm-modi-congratulates-indian-shooter-mona-agarwal-on-winning-gold-at-asian-para-games-2026/",
+        "published_date": "2026-10-19"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 5,
+      "direction": "down",
+      "answer": "JUSTICE",
+      "clue": "Social ___ Minister Dr Virendra Kumar reviews implementation of key central welfare schemes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Social Justice Minister Dr Virendra Kumar reviews implementation of key central welfare schemes",
+        "url": "https://newsonair.gov.in/social-justice-minister-dr-virendra-kumar-reviews-implementation-of-key-central-welfare-schemes/",
+        "published_date": "2026-10-19"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "DROUPADI",
+      "clue": "President ___ Murmu and Prime Minister Narendra Modi congratulated the player on winning the medals.",
+      "topic": "sports",
+      "source": {
+        "title": "India wins 11 medals, including four gold, on day one of Asian Para Games 2026",
+        "url": "https://newsonair.gov.in/india-wins-11-medals-including-four-gold-on-day-one-of-asian-para-games-2026/",
+        "published_date": "2026-10-19"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 5,
+      "direction": "across",
+      "answer": "CHAAR",
+      "clue": "Leading the lineup is Amazon Prime Video\u2019s web series ___ Yaar.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Latest OTT Releases This Week (October 19- October 25): Gajab Raat, Dorothy, Nobody Wants This 3 & More To Stream Online",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1312866",
+        "published_date": "2026-10-19"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "SHREE",
+      "clue": "The film, starring ___ Raam, has surpassed the lifetime total of James (2022)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Premada Oorali Box Office Collection Day 24: Beats James To Become 9th Highest Grossing Kannada Film In India",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1313029",
+        "published_date": "2026-10-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "NEHA"
+        },
+        {
+          "word": "4D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "6A",
+          "guess": "DROUPADI"
+        },
+        {
+          "word": "5D",
+          "guess": "JUSTICE"
+        },
+        {
+          "word": "1A",
+          "guess": "AJAY"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SHREE"
+        },
+        {
+          "word": "3D",
+          "guess": "NEHA"
+        },
+        {
+          "word": "5D",
+          "guess": "JUSTICE"
+        },
+        {
+          "word": "4D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "7A",
+          "guess": "CHAAR"
+        },
+        {
+          "word": "2D",
+          "guess": "JAIDEEP"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "NEHA"
+        },
+        {
+          "word": "4D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "5D",
+          "guess": "JUSTICE"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 3,
+      "gave_up": false
+    }
+  ]
+}

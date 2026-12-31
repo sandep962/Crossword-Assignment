@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-17",
+  "news_date": "2026-11-17",
+  "grid": [
+    "##R#####R",
+    "#YANG###U",
+    "##J#R###L",
+    "#JAPANESE",
+    "##S#C##T#",
+    "##T#E##R#",
+    "##H##HEAD",
+    "QUAD###I#",
+    "##N####T#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "RAJASTHAN",
+      "clue": "Mohammed Shami traded to ___ Royals for IPL 2027",
+      "topic": "sports",
+      "source": {
+        "title": "Mohammed Shami traded to Rajasthan Royals for IPL 2027",
+        "url": "https://www.siasat.com/mohammed-shami-traded-to-rajasthan-royals-for-ipl-2027-3579583/",
+        "published_date": "2026-11-17"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "RULE",
+      "clue": "Bajrangi Bhaijaan\u2019s ___ Ends After 4141 Days!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana Overseas Box Office: Ranbir Kapoor Dethrones Salman Khan After 4141 Days From The Top 3, Next Target \u2013 2 Aamir Khans!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1320457",
+        "published_date": "2026-11-17"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 2,
+      "direction": "across",
+      "answer": "YANG",
+      "clue": "The star Indian pair defeated Chinese Taipei\u2019s Lee Jhe-huei and ___ Po-han",
+      "topic": "sports",
+      "source": {
+        "title": "Badminton: Men\u2019s Doubles pair of S. Rankireddy and Chirag Shetty advance to  second round",
+        "url": "https://newsonair.gov.in/badminton-mens-doubles-pair-of-s-rankireddy-and-chirag-shetty-advance-to-second-round/",
+        "published_date": "2026-11-17"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 5,
+      "direction": "down",
+      "answer": "GRACE",
+      "clue": "Netflix\u2019s The Body Ending, Explained: Is ___ Really The God The Show Wants Us To Believe?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Netflix\u2019s The Body Ending, Explained: Is Grace Really The God The Show Wants Us To Believe?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1320523",
+        "published_date": "2026-11-17"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "JAPANESE",
+      "clue": "Australian Prime Minister Anthony Albanese and ___ Prime Minister Sanae Takaichi attended the meeting.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Quad leaders announce new maritime surveillance and cybersecurity initiatives",
+        "url": "https://newsonair.gov.in/quad-leaders-announce-new-maritime-surveillance-and-cybersecurity-initiatives/",
+        "published_date": "2026-11-17"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 8,
+      "direction": "down",
+      "answer": "STRAIT",
+      "clue": "India condemns attack on LPG tanker in ___ of Hormuz; 21 nationals rescued, 1 missing",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India condemns attack on LPG tanker in Strait of Hormuz; 21 nationals rescued, 1 missing",
+        "url": "https://newsonair.gov.in/india-condemns-attack-on-lpg-tanker-in-strait-of-hormuz-21-nationals-rescued-1-missin/",
+        "published_date": "2026-11-17"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 6,
+      "direction": "across",
+      "answer": "HEAD",
+      "clue": "Better work-life balance: Travis ___ set to miss IPL 2027",
+      "topic": "sports",
+      "source": {
+        "title": "Better work-life balance: Travis Head set to miss IPL 2027",
+        "url": "https://www.siasat.com/better-work-life-balance-travis-head-set-to-miss-ipl-2027-3579921/",
+        "published_date": "2026-11-17"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 1,
+      "direction": "across",
+      "answer": "QUAD",
+      "clue": "PM Modi says, ___ grouping provides trusted solutions for maritime security and disaster response",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi says, Quad grouping provides trusted solutions for maritime security and disaster response",
+        "url": "https://newsonair.gov.in/pm-modi-calls-for-setting-concrete-goals-to-strengthen-cooperation-among-quad-members/",
+        "published_date": "2026-11-17"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "STRAIT"
+        },
+        {
+          "word": "4D",
+          "guess": "GRACE"
+        },
+        {
+          "word": "7A",
+          "guess": "HEAD"
+        },
+        {
+          "word": "8A",
+          "guess": "QUAD"
+        },
+        {
+          "word": "1D",
+          "guess": "RAJASTHAN"
+        },
+        {
+          "word": "3A",
+          "guess": "YANG"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "STRAIT"
+        },
+        {
+          "word": "4D",
+          "guess": "GRACE"
+        },
+        {
+          "word": "7A",
+          "guess": "HEAD"
+        },
+        {
+          "word": "8A",
+          "guess": "QUAD"
+        },
+        {
+          "word": "1D",
+          "guess": "RAJASTHAN"
+        },
+        {
+          "word": "2D",
+          "guess": "RULE"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "JAPANESE"
+        },
+        {
+          "word": "4D",
+          "guess": "GRACE"
+        },
+        {
+          "word": "6D",
+          "guess": "STRAIT"
+        },
+        {
+          "word": "7A",
+          "guess": "HEAD"
+        },
+        {
+          "word": "8A",
+          "guess": "QUAD"
+        },
+        {
+          "word": "1D",
+          "guess": "RAJASTHAN"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

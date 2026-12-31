@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-14",
+  "news_date": "2026-11-14",
+  "grid": [
+    "#L#######",
+    "#A#D#PUJA",
+    "#K#E#A###",
+    "#STARK###",
+    "#H#D#I#K#",
+    "#Y##ASIAN",
+    "#A###T#V#",
+    "#####A#Y#",
+    "##DEAN#A#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "answer": "LAKSHYA",
+      "clue": "Badminton: Indian shuttler ___ Sen storms into singles final",
+      "topic": "sports",
+      "source": {
+        "title": "Badminton: Indian shuttler Lakshya Sen storms into singles final",
+        "url": "https://newsonair.gov.in/badminton-indian-shuttlers-k-srikanth-and-lakshya-sen-advance-to-mens-singles-qrtfinals/",
+        "published_date": "2026-11-14"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 4,
+      "direction": "down",
+      "answer": "DEAD",
+      "clue": "Why Jason Voorhees Refuses To Stay ___ No Matter How Many Times He\u2019s Killed",
+      "topic": "entertainment",
+      "source": {
+        "title": "Friday the 13th: Why Jason Voorhees Refuses To Stay Dead No Matter How Many Times He\u2019s Killed",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1319690",
+        "published_date": "2026-11-14"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 6,
+      "direction": "across",
+      "answer": "PUJA",
+      "clue": "President Murmu extends greetings on Chhath ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "President Murmu extends greetings on Chhath Puja",
+        "url": "https://newsonair.gov.in/president-murmu-extends-greetings-on-chhath-puja/",
+        "published_date": "2026-11-14"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 6,
+      "direction": "down",
+      "answer": "PAKISTAN",
+      "clue": "India clinch U-19 Asia Cup after one-wicket win over ___",
+      "topic": "sports",
+      "source": {
+        "title": "India clinch U-19 Asia Cup after one-wicket win over Pakistan",
+        "url": "https://www.siasat.com/india-clinch-u-19-asia-cup-after-one-wicket-win-over-pakistan-3577596/",
+        "published_date": "2026-11-14"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "STARK",
+      "clue": "shouldn\u2019t Tony ___, Steve Rogers, and the rest of the Avengers have faced the same consequences?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Endgame Exposed the TVA\u2019s Biggest Double Standard & Loki Ended Up Paying The Price!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1319681",
+        "published_date": "2026-11-14"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 5,
+      "col": 8,
+      "direction": "down",
+      "answer": "KAVYA",
+      "clue": "For India, ___ Patel led India\u2019s bowling attack, claiming four wickets.",
+      "topic": "sports",
+      "source": {
+        "title": "Men\u2019s U-19 Asia Cup: India defeat Pakistan to clinch title for ninth time",
+        "url": "https://newsonair.gov.in/second-semi-final-of-mens-u19-asia-cup-cricket-between-india-afghanistan-underway-in-oman/",
+        "published_date": "2026-11-14"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 5,
+      "direction": "across",
+      "answer": "ASIAN",
+      "clue": "The summit is expected to further strengthen cooperation between India and Southeast ___ countries.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "49th ASEAN Summit to begin in the Philippines tomorrow",
+        "url": "https://newsonair.gov.in/49th-asean-summit-to-begin-in-the-philippines-tomorrow/",
+        "published_date": "2026-11-14"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "answer": "DEAN",
+      "clue": "Gilmore Girls: Did ___ Have Better Chemistry With Lorelai Than Rory?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Gilmore Girls: Did Dean Have Better Chemistry With Lorelai Than Rory? Their Scenes Make Me Want To Say Yes!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1319651",
+        "published_date": "2026-11-14"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DEAD"
+        },
+        {
+          "word": "7A",
+          "guess": "DEAN"
+        },
+        {
+          "word": "1D",
+          "guess": "LAKSHYA"
+        },
+        {
+          "word": "5D",
+          "guess": "KAVYA"
+        },
+        {
+          "word": "3A",
+          "guess": "PUJA"
+        },
+        {
+          "word": "3D",
+          "guess": "PAKISTAN"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DEAD"
+        },
+        {
+          "word": "4A",
+          "guess": "STARK"
+        },
+        {
+          "word": "1D",
+          "guess": "LAKSHYA"
+        },
+        {
+          "word": "7A",
+          "guess": "DEAN"
+        },
+        {
+          "word": "3A",
+          "guess": "PUJA"
+        },
+        {
+          "word": "3D",
+          "guess": "PAKISTAN"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DEAD"
+        },
+        {
+          "word": "7A",
+          "guess": "DEAN"
+        },
+        {
+          "word": "1D",
+          "guess": "LAKSHYA"
+        },
+        {
+          "word": "6A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "3A",
+          "guess": "PUJA"
+        },
+        {
+          "word": "3D",
+          "guess": "PAKISTAN"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

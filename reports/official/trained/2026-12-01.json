@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-01",
+  "news_date": "2026-12-01",
+  "grid": [
+    "#FINALS##",
+    "####N###K",
+    "####U###A",
+    "####RULER",
+    "Y#R#A###U",
+    "A#A#####P",
+    "D#HARDEEP",
+    "A#U#####U",
+    "VILLAIN##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 2,
+      "direction": "across",
+      "answer": "FINALS",
+      "clue": "Four Indian women boxers deliver impressive performance at World Boxing Cup ___ in Tashkent",
+      "topic": "sports",
+      "source": {
+        "title": "Four Indian women boxers deliver impressive performance at World Boxing Cup Finals in Tashkent",
+        "url": "https://newsonair.gov.in/four-indian-women-boxers-deliver-impressive-performance-at-world-boxing-cup-finals-in-tashkent/",
+        "published_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "ANURA",
+      "clue": "Sri Lankan President ___ Kumara Dissanayake rules out budget changes amid public sector protests",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sri Lankan President Anura Kumara Dissanayake rules out budget changes amid public sector protests",
+        "url": "https://newsonair.gov.in/sri-lankan-president-anura-kumara-dissanayake-rules-out-budget-changes-amid-public-sector-protests/",
+        "published_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "KARUPPU",
+      "clue": "With only one film, he has outshone the ___ star\u2019s splendid run this year.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: Suriya Has A Gala 2026, But Rajinikanth Is Set To Remain Kollywood\u2019s Highest-Grossing Male Star Of The Year!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1324386",
+        "published_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 5,
+      "direction": "across",
+      "answer": "RULER",
+      "clue": "Vice President and Prime Minister of the UAE and ___ of Dubai",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UAE leaders order release of thousands of inmates ahead of 55th National Day",
+        "url": "https://newsonair.gov.in/uae-leaders-order-release-of-thousands-of-inmates-ahead-of-55th-national-day/",
+        "published_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 5,
+      "col": 1,
+      "direction": "down",
+      "answer": "YADAV",
+      "clue": "Vision of developed, self-reliant India needs active participation of women: Union Minister Bhupender ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Vision of developed, self-reliant India needs active participation of women: Union Minister Bhupender Yadav",
+        "url": "https://newsonair.gov.in/vision-of-developed-self-reliant-india-needs-active-participation-of-women-union-minister-bhupender-yadav/",
+        "published_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 5,
+      "col": 3,
+      "direction": "down",
+      "answer": "RAHUL",
+      "clue": "KL ___ remained unbeaten on 62, while Devdutt Padikkal was not out on 59.",
+      "topic": "sports",
+      "source": {
+        "title": "Rain washes out final day\u2019s play as India-New Zealand second Test ends in draw",
+        "url": "https://newsonair.gov.in/rain-washes-out-final-days-play-as-india-new-zealand-second-test-ends-in-draw/",
+        "published_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 3,
+      "direction": "across",
+      "answer": "HARDEEP",
+      "clue": "PNG Minister ___ Singh Puri says Bills will strengthen parliamentary participation",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PNG Minister Hardeep Singh Puri says Bills will strengthen parliamentary participation",
+        "url": "https://newsonair.gov.in/png-minister-hardeep-singh-puri-says-bills-will-strengthen-parliamentary-participation/",
+        "published_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "VILLAIN",
+      "clue": "Cut The Most Disturbing ___ From One Of J.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Harry Potter: Warner Bros. Cut The Most Disturbing Villain From One Of J. K. Rowling Books\u2019 Biggest Betrayals & I\u2019m Not Okay With It!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1324039",
+        "published_date": "2026-12-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ANURA"
+        },
+        {
+          "word": "1A",
+          "guess": "FINALS"
+        },
+        {
+          "word": "7A",
+          "guess": "HARDEEP"
+        },
+        {
+          "word": "8A",
+          "guess": "VILLAIN"
+        },
+        {
+          "word": "6D",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "5D",
+          "guess": "YADAV"
+        },
+        {
+          "word": "4A",
+          "guess": "REACH"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KARUPPU"
+        },
+        {
+          "word": "2D",
+          "guess": "ANURA"
+        },
+        {
+          "word": "1A",
+          "guess": "FINALS"
+        },
+        {
+          "word": "7A",
+          "guess": "HARDEEP"
+        },
+        {
+          "word": "5D",
+          "guess": "YADAV"
+        },
+        {
+          "word": "8A",
+          "guess": "VILLAIN"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ANURA"
+        },
+        {
+          "word": "1A",
+          "guess": "FINALS"
+        },
+        {
+          "word": "7A",
+          "guess": "HARDEEP"
+        },
+        {
+          "word": "4A",
+          "guess": "RULER"
+        },
+        {
+          "word": "5D",
+          "guess": "YADAV"
+        },
+        {
+          "word": "8A",
+          "guess": "VILLAIN"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

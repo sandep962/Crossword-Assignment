@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-25",
+  "news_date": "2026-11-25",
+  "grid": [
+    "#########",
+    "######M##",
+    "###Y##O##",
+    "#DOOMSDAY",
+    "###U##I##",
+    "MATT###A#",
+    "A##HOCKEY",
+    "H######R#",
+    "E###BROOK"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 2,
+      "col": 7,
+      "direction": "down",
+      "answer": "MODI",
+      "clue": "PM ___ chairs 55th PRAGATI meeting, reviews key projects",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi chairs 55th PRAGATI meeting, reviews key projects",
+        "url": "https://newsonair.gov.in/pm-modi-chairs-55th-pragati-meeting-reviews-key-projects/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 3,
+      "col": 4,
+      "direction": "down",
+      "answer": "YOUTH",
+      "clue": "Khelo India ___ Games to make Telangana global sports hub: CM",
+      "topic": "sports",
+      "source": {
+        "title": "Khelo India Youth Games to make Telangana global sports hub: CM",
+        "url": "https://www.siasat.com/khelo-india-youth-games-to-make-telangana-global-sports-hub-cm-3586740/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "DOOMSDAY",
+      "clue": "Avengers ___: Could Magneto End Up Destroying His Own Grandsons\u2019 Home?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday: Could Magneto End Up Destroying His Own Grandsons\u2019 Home? VisionQuest\u2019s Ending Has A Connection",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1322751",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 6,
+      "col": 1,
+      "direction": "across",
+      "answer": "MATT",
+      "clue": "Byrne, Jay Duplass, ___ Dillon, Stephan James, and Tracy Letts.",
+      "topic": "entertainment",
+      "source": {
+        "title": "I Play Rocky Worldwide Box Office: Inches Away From Surpassing The Social Reckoning\u2019s Global Total",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1322283",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 6,
+      "col": 1,
+      "direction": "down",
+      "answer": "MAHE",
+      "clue": "___, Tamil Nadu, Puducherry and Karaikal during the next two days.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "IMD forecasts dense fog across north India and parts of Northeast",
+        "url": "https://newsonair.gov.in/imd-forecasts-dense-fog-across-north-india-and-parts-of-northeast/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 6,
+      "col": 8,
+      "direction": "down",
+      "answer": "AERO",
+      "clue": "Defence Ministry expands infrastructure for ___ India 2027",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Defence Ministry expands infrastructure for Aero India 2027",
+        "url": "https://newsonair.gov.in/defence-ministry-expands-infrastructure-for-aero-india-2027/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 4,
+      "direction": "across",
+      "answer": "HOCKEY",
+      "clue": "___: India beat China 6-2 in league-stage match of Women\u2019s Asian Champions Trophy",
+      "topic": "sports",
+      "source": {
+        "title": "Hockey: India beat China 6-2 in league-stage match of Women\u2019s Asian Champions Trophy",
+        "url": "https://newsonair.gov.in/hockey-india-beat-china-6-2-in-league-stage-match-of-womens-asian-champions-trophy/",
+        "published_date": "2026-11-25"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 5,
+      "direction": "across",
+      "answer": "BROOK",
+      "clue": "England\u2019s Harry ___ and Joe Root continue to occupy the top two positions.",
+      "topic": "sports",
+      "source": {
+        "title": "Jasprit Bumrah rises to joint second in ICC Test bowling rankings",
+        "url": "https://newsonair.gov.in/jasprit-bumrah-rises-to-joint-second-in-icc-test-bowling-rankings/",
+        "published_date": "2026-11-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "BROOK"
+        },
+        {
+          "word": "5D",
+          "guess": "AERO"
+        },
+        {
+          "word": "2D",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "3A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "1D",
+          "guess": "MODI"
+        },
+        {
+          "word": "6A",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "MATT"
+        },
+        {
+          "word": "2D",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "3A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "1D",
+          "guess": "MODI"
+        },
+        {
+          "word": "5D",
+          "guess": "AERO"
+        },
+        {
+          "word": "6A",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "7A",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "5D",
+          "guess": "AERO"
+        },
+        {
+          "word": "3A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "1D",
+          "guess": "MODI"
+        },
+        {
+          "word": "4D",
+          "guess": "MAHE"
+        },
+        {
+          "word": "6A",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

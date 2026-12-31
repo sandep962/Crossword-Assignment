@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "puzzles/2026-09-23",
+  "news_date": "2026-09-23",
+  "grid": [
+    "##TEST###",
+    "##E######",
+    "##E#E#K##",
+    "L#RUSSO##",
+    "U###H#N##",
+    "CHINA#K##",
+    "I#####O##",
+    "A##MEENA#",
+    "N#####A##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 3,
+      "direction": "across",
+      "answer": "TEST",
+      "clue": "Exactly 40 years ago, an India vs Australia ___ created history",
+      "topic": "sports",
+      "source": {
+        "title": "Exactly 40 years ago, an India vs Australia Test created history",
+        "url": "https://www.siasat.com/exactly-40-years-ago-an-india-vs-australia-test-created-history-3546788/",
+        "published_date": "2026-09-23"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "TEER",
+      "clue": "Udta ___ Trailer Review: Ayushmann Khurrana Starrer Promises An India-Pakistan Story With No Chest-Thumping",
+      "topic": "entertainment",
+      "source": {
+        "title": "Udta Teer Trailer Review: Ayushmann Khurrana Starrer Promises An India-Pakistan Story With No Chest-Thumping, Just LOL Moments, Chaos, Action & Heart",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1308135",
+        "published_date": "2026-09-23"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 3,
+      "col": 5,
+      "direction": "down",
+      "answer": "ESHA",
+      "clue": "Suruchi Singh and ___ Singh failed to qualify in the team event.",
+      "topic": "sports",
+      "source": {
+        "title": "India\u2019s medal tally reaches eight at Asian Games as women\u2019s skeet team wins bronze",
+        "url": "https://newsonair.gov.in/asian-games-indian-rower-balraj-panwar-qualifies-for-mens-singles-sculls-finals/",
+        "published_date": "2026-09-23"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 7,
+      "direction": "down",
+      "answer": "KONKONA",
+      "clue": "Lust Stories: From Kiara Advani\u2019s Unforgettable Segment To ___ SenSharma\u2019s Directorial Stint",
+      "topic": "entertainment",
+      "source": {
+        "title": "Lust Stories: From Kiara Advani\u2019s Unforgettable Segment To Konkona SenSharma\u2019s Directorial Stint, Ranking Top 5 Stories From Last 3 Seasons",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1308100",
+        "published_date": "2026-09-23"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 4,
+      "col": 1,
+      "direction": "down",
+      "answer": "LUCIAN",
+      "clue": "along with his Saint ___ counterpart Alva Baptist.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "EAM Jaishankar co-chairs L.69 ministerial interaction on UNSC reform",
+        "url": "https://newsonair.gov.in/eam-jaishankar-co-chairs-l-69-ministerial-interaction-on-unsc-reform/",
+        "published_date": "2026-09-23"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "RUSSO",
+      "clue": "Joe ___, who co-directed both Avengers",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Endgame: Encore: 5 Major Things To Know Before You Watch",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1308151",
+        "published_date": "2026-09-23"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 1,
+      "direction": "across",
+      "answer": "CHINA",
+      "clue": "India extends anti-dumping duty on decor paper imports from ___ till March 2027",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India extends anti-dumping duty on decor paper imports from China till March 2027",
+        "url": "https://newsonair.gov.in/india-extends-anti-dumping-duty-on-decor-paper-imports-from-china-till-march-2027/",
+        "published_date": "2026-09-23"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 4,
+      "direction": "across",
+      "answer": "MEENA",
+      "clue": "PM Modi congratulates Jay ___ on becoming India\u2019s first Asian Games Soft Tennis medallist",
+      "topic": "sports",
+      "source": {
+        "title": "PM Modi congratulates Jay Meena on becoming India\u2019s first Asian Games Soft Tennis medallist",
+        "url": "https://newsonair.gov.in/pm-modi-congratulates-jay-meena-on-becoming-indias-first-asian-games-soft-tennis-medallist/",
+        "published_date": "2026-09-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KONKONA"
+        },
+        {
+          "word": "7A",
+          "guess": "MEENA"
+        },
+        {
+          "word": "2D",
+          "guess": "ESHA"
+        },
+        {
+          "word": "6A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "1D",
+          "guess": "TEER"
+        },
+        {
+          "word": "1A",
+          "guess": "TEST"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KONKONA"
+        },
+        {
+          "word": "7A",
+          "guess": "MEENA"
+        },
+        {
+          "word": "6A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "1A",
+          "guess": "TEST"
+        },
+        {
+          "word": "1D",
+          "guess": "TEER"
+        },
+        {
+          "word": "5A",
+          "guess": "RUSSO"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KONKONA"
+        },
+        {
+          "word": "7A",
+          "guess": "MEENA"
+        },
+        {
+          "word": "6A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "1A",
+          "guess": "TEST"
+        },
+        {
+          "word": "1D",
+          "guess": "TEER"
+        },
+        {
+          "word": "4D",
+          "guess": "LUCIAN"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

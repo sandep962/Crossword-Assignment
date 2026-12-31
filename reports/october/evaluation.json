@@ -1,0 +1,740 @@
+{
+  "overall": {
+    "baseline": {
+      "target": 0.6538461538461539,
+      "distance": 0.4358974358974359,
+      "quits": 0.30769230769230765,
+      "early": 0.08974358974358974,
+      "hits": [
+        17,
+        18,
+        16
+      ]
+    },
+    "trained": {
+      "target": 0.9615384615384616,
+      "distance": 0.03846153846153846,
+      "quits": 0.03846153846153846,
+      "early": 0,
+      "hits": [
+        24,
+        25,
+        26
+      ]
+    },
+    "target_difference": [
+      0.3076923076923077,
+      0.1794871794871795,
+      0.4358974358974359
+    ],
+    "distance_difference": [
+      -0.3974358974358974,
+      -0.5641025641025641,
+      -0.24358974358974358
+    ]
+  },
+  "days": [
+    {
+      "day": "2026-10-06",
+      "candidates": 220,
+      "seconds": 1.066,
+      "baseline": {
+        "scores": [
+          7,
+          6,
+          6
+        ],
+        "target": 0.6666666666666666,
+        "distance": 0.3333333333333333,
+        "quits": 0,
+        "early": 0
+      },
+      "trained": {
+        "scores": [
+          7,
+          6,
+          6
+        ],
+        "target": 0.6666666666666666,
+        "distance": 0.3333333333333333,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-07",
+      "candidates": 100,
+      "seconds": 2.065,
+      "baseline": {
+        "scores": [
+          5,
+          5,
+          4
+        ],
+        "target": 0.6666666666666666,
+        "distance": 0.3333333333333333,
+        "quits": 0.3333333333333333,
+        "early": 0
+      },
+      "trained": {
+        "scores": [
+          6,
+          6,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-08",
+      "candidates": 155,
+      "seconds": 2.009,
+      "baseline": {
+        "scores": [
+          4,
+          4,
+          4
+        ],
+        "target": 0,
+        "distance": 1,
+        "quits": 0.6666666666666666,
+        "early": 0.3333333333333333
+      },
+      "trained": {
+        "scores": [
+          6,
+          6,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-09",
+      "candidates": 15,
+      "seconds": 1.548,
+      "baseline": {
+        "scores": [
+          3,
+          6,
+          5
+        ],
+        "target": 0.6666666666666666,
+        "distance": 0.6666666666666666,
+        "quits": 0.3333333333333333,
+        "early": 0.3333333333333333
+      },
+      "trained": {
+        "scores": [
+          5,
+          7,
+          6
+        ],
+        "target": 0.6666666666666666,
+        "distance": 0.3333333333333333,
+        "quits": 0.3333333333333333,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-10",
+      "candidates": 208,
+      "seconds": 2.103,
+      "baseline": {
+        "scores": [
+          6,
+          5,
+          5
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      },
+      "trained": {
+        "scores": [
+          6,
+          6,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-11",
+      "candidates": 102,
+      "seconds": 1.979,
+      "baseline": {
+        "scores": [
+          6,
+          5,
+          5
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      },
+      "trained": {
+        "scores": [
+          6,
+          5,
+          5
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-12",
+      "candidates": 28,
+      "seconds": 1.732,
+      "baseline": {
+        "scores": [
+          5,
+          4,
+          5
+        ],
+        "target": 0.6666666666666666,
+        "distance": 0.3333333333333333,
+        "quits": 0.6666666666666666,
+        "early": 0
+      },
+      "trained": {
+        "scores": [
+          5,
+          5,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0.3333333333333333,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-13",
+      "candidates": 126,
+      "seconds": 1.832,
+      "baseline": {
+        "scores": [
+          4,
+          6,
+          6
+        ],
+        "target": 0.6666666666666666,
+        "distance": 0.3333333333333333,
+        "quits": 0.3333333333333333,
+        "early": 0.3333333333333333
+      },
+      "trained": {
+        "scores": [
+          6,
+          6,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-14",
+      "candidates": 210,
+      "seconds": 1.779,
+      "baseline": {
+        "scores": [
+          6,
+          6,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      },
+      "trained": {
+        "scores": [
+          6,
+          6,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-15",
+      "candidates": 220,
+      "seconds": 1.257,
+      "baseline": {
+        "scores": [
+          5,
+          5,
+          5
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0.3333333333333333,
+        "early": 0
+      },
+      "trained": {
+        "scores": [
+          7,
+          6,
+          6
+        ],
+        "target": 0.6666666666666666,
+        "distance": 0.3333333333333333,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-16",
+      "candidates": 135,
+      "seconds": 1.587,
+      "baseline": {
+        "scores": [
+          6,
+          8,
+          6
+        ],
+        "target": 0.6666666666666666,
+        "distance": 0.6666666666666666,
+        "quits": 0,
+        "early": 0
+      },
+      "trained": {
+        "scores": [
+          6,
+          6,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-17",
+      "candidates": 215,
+      "seconds": 1.859,
+      "baseline": {
+        "scores": [
+          5,
+          7,
+          6
+        ],
+        "target": 0.6666666666666666,
+        "distance": 0.3333333333333333,
+        "quits": 0.3333333333333333,
+        "early": 0
+      },
+      "trained": {
+        "scores": [
+          6,
+          6,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-18",
+      "candidates": 82,
+      "seconds": 1.672,
+      "baseline": {
+        "scores": [
+          5,
+          5,
+          4
+        ],
+        "target": 0.6666666666666666,
+        "distance": 0.3333333333333333,
+        "quits": 0.3333333333333333,
+        "early": 0
+      },
+      "trained": {
+        "scores": [
+          6,
+          6,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-19",
+      "candidates": 220,
+      "seconds": 1.696,
+      "baseline": {
+        "scores": [
+          5,
+          6,
+          3
+        ],
+        "target": 0.6666666666666666,
+        "distance": 0.6666666666666666,
+        "quits": 0.3333333333333333,
+        "early": 0
+      },
+      "trained": {
+        "scores": [
+          6,
+          6,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-20",
+      "candidates": 175,
+      "seconds": 1.892,
+      "baseline": {
+        "scores": [
+          8,
+          7,
+          7
+        ],
+        "target": 0,
+        "distance": 1.3333333333333333,
+        "quits": 0,
+        "early": 0
+      },
+      "trained": {
+        "scores": [
+          6,
+          6,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-21",
+      "candidates": 203,
+      "seconds": 1.613,
+      "baseline": {
+        "scores": [
+          5,
+          6,
+          5
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0.3333333333333333,
+        "early": 0
+      },
+      "trained": {
+        "scores": [
+          6,
+          6,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-22",
+      "candidates": 209,
+      "seconds": 1.945,
+      "baseline": {
+        "scores": [
+          3,
+          6,
+          5
+        ],
+        "target": 0.6666666666666666,
+        "distance": 0.6666666666666666,
+        "quits": 0.3333333333333333,
+        "early": 0.3333333333333333
+      },
+      "trained": {
+        "scores": [
+          6,
+          6,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-23",
+      "candidates": 220,
+      "seconds": 2.144,
+      "baseline": {
+        "scores": [
+          5,
+          6,
+          7
+        ],
+        "target": 0.6666666666666666,
+        "distance": 0.3333333333333333,
+        "quits": 0.3333333333333333,
+        "early": 0
+      },
+      "trained": {
+        "scores": [
+          6,
+          6,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-24",
+      "candidates": 220,
+      "seconds": 2.446,
+      "baseline": {
+        "scores": [
+          6,
+          4,
+          6
+        ],
+        "target": 0.6666666666666666,
+        "distance": 0.3333333333333333,
+        "quits": 0.3333333333333333,
+        "early": 0
+      },
+      "trained": {
+        "scores": [
+          6,
+          6,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-25",
+      "candidates": 220,
+      "seconds": 1.309,
+      "baseline": {
+        "scores": [
+          5,
+          5,
+          4
+        ],
+        "target": 0.6666666666666666,
+        "distance": 0.3333333333333333,
+        "quits": 0.3333333333333333,
+        "early": 0
+      },
+      "trained": {
+        "scores": [
+          6,
+          6,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-26",
+      "candidates": 141,
+      "seconds": 1.959,
+      "baseline": {
+        "scores": [
+          4,
+          4,
+          4
+        ],
+        "target": 0,
+        "distance": 1,
+        "quits": 0.6666666666666666,
+        "early": 0.3333333333333333
+      },
+      "trained": {
+        "scores": [
+          6,
+          6,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-27",
+      "candidates": 220,
+      "seconds": 2.312,
+      "baseline": {
+        "scores": [
+          5,
+          4,
+          5
+        ],
+        "target": 0.6666666666666666,
+        "distance": 0.3333333333333333,
+        "quits": 0.6666666666666666,
+        "early": 0
+      },
+      "trained": {
+        "scores": [
+          6,
+          6,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-28",
+      "candidates": 195,
+      "seconds": 1.998,
+      "baseline": {
+        "scores": [
+          5,
+          6,
+          5
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0.3333333333333333,
+        "early": 0
+      },
+      "trained": {
+        "scores": [
+          6,
+          6,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-29",
+      "candidates": 220,
+      "seconds": 2.25,
+      "baseline": {
+        "scores": [
+          4,
+          6,
+          4
+        ],
+        "target": 0.3333333333333333,
+        "distance": 0.6666666666666666,
+        "quits": 0.3333333333333333,
+        "early": 0.3333333333333333
+      },
+      "trained": {
+        "scores": [
+          6,
+          6,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-30",
+      "candidates": 220,
+      "seconds": 1.607,
+      "baseline": {
+        "scores": [
+          5,
+          6,
+          5
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0.3333333333333333,
+        "early": 0
+      },
+      "trained": {
+        "scores": [
+          6,
+          6,
+          6
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0,
+        "early": 0
+      }
+    },
+    {
+      "day": "2026-10-31",
+      "candidates": 148,
+      "seconds": 2.474,
+      "baseline": {
+        "scores": [
+          3,
+          6,
+          3
+        ],
+        "target": 0.3333333333333333,
+        "distance": 1.3333333333333333,
+        "quits": 0.3333333333333333,
+        "early": 0.3333333333333333
+      },
+      "trained": {
+        "scores": [
+          5,
+          6,
+          5
+        ],
+        "target": 1,
+        "distance": 0,
+        "quits": 0.3333333333333333,
+        "early": 0
+      }
+    }
+  ]
+}

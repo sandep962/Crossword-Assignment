@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-30",
+  "grid": [
+    "##E###B##",
+    "KONKONA#C",
+    "##G###N#O",
+    "BOLLYWOOD",
+    "L#I#####E",
+    "I#S####B#",
+    "T#HOUTHI#",
+    "Z######R#",
+    "#######D#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "ENGLISH",
+      "clue": "The Minister said this in an interview with an ___ newspaper.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Union Minister Ashwini Vaishnaw stresses compliance with Indian laws is must for all digital services to ensure online safety and accountability",
+        "url": "https://newsonair.gov.in/union-minister-ashwini-vaishnaw-stresses-compliance-with-indian-laws-is-must-for-all-digital-services-to-ensure-online-safety-and-accountability/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "BANO",
+      "clue": "Congress leader Begum Noor ___ claimed that his estranged wife Hasin Jahan met her in Rampur.",
+      "topic": "sports",
+      "source": {
+        "title": "Shami\u2019s wife met me, hinted at poll ticket: UP Congress leader",
+        "url": "https://www.siasat.com/shamis-wife-met-me-hinted-at-poll-ticket-up-congress-leader-3610612/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "KONKONA",
+      "clue": "___ Sen Sharma & Tapsee Pannu Rule Over Male Actors Sunny Deol & Saif Ali Khan!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Top 10 Most-Viewed Netflix Original Indian Films Of 2026: Konkona Sen Sharma & Tapsee Pannu Rule Over Male Actors Sunny Deol & Saif Ali Khan!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1332899",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "CODE",
+      "clue": "Rajasthan Cabinet approves Social Security ___, other measures",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rajasthan Cabinet approves Social Security Code, other measures",
+        "url": "https://newsonair.gov.in/rajasthan-cabinet-approves-social-security-code-other-measures/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "BOLLYWOOD",
+      "clue": "Top 10 Most-Viewed ___ Films Of 2026 On Netflix (Theater To OTT Release)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Top 10 Most-Viewed Bollywood Films Of 2026 On Netflix (Theater To OTT Release): Dhurandhar Sits On Top, Ajay Devgn Claims 2 Spots!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1332895",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 1,
+      "direction": "down",
+      "answer": "BLITZ",
+      "clue": "1 Carlsen at World ___ Championship",
+      "topic": "sports",
+      "source": {
+        "title": "Indian Grandmaster Praggnanandhaa defeats world No. 1 Carlsen at World Blitz Championship",
+        "url": "https://newsonair.gov.in/indian-grandmaster-praggnanandhaa-defeats-world-no-1-carlsen-at-world-blitz-championship/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 6,
+      "col": 8,
+      "direction": "down",
+      "answer": "BIRD",
+      "clue": "The 2023 biographical drama, based on American Prometheus by Kai ___ and Martin J.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Robert Downey Jr Box Office: Which Film Outside Marvel Gave Him His Biggest Global Success?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1332905",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 3,
+      "direction": "across",
+      "answer": "HOUTHI",
+      "clue": "Saudi-led Coalition says it intercepted ___ missiles and drones amid regional escalation",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Saudi-led Coalition says it intercepted Houthi missiles and drones amid regional escalation",
+        "url": "https://newsonair.gov.in/saudi-led-coalition-says-it-intercepted-houthi-missiles-and-drones-amid-regional-escalation/",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "HOUTHI"
+        },
+        {
+          "word": "2D",
+          "guess": "BANO"
+        },
+        {
+          "word": "5A",
+          "guess": "BOLLYWOOD"
+        },
+        {
+          "word": "4D",
+          "guess": "CODE"
+        },
+        {
+          "word": "3A",
+          "guess": "KONKONA"
+        },
+        {
+          "word": "5D",
+          "guess": "BLITZ"
+        },
+        {
+          "word": "6D",
+          "guess": "MILK"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "HOUTHI"
+        },
+        {
+          "word": "6D",
+          "guess": "BIRD"
+        },
+        {
+          "word": "4D",
+          "guess": "CODE"
+        },
+        {
+          "word": "5A",
+          "guess": "BOLLYWOOD"
+        },
+        {
+          "word": "3A",
+          "guess": "KONKONA"
+        },
+        {
+          "word": "5D",
+          "guess": "BLITZ"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "HOUTHI"
+        },
+        {
+          "word": "4D",
+          "guess": "CODE"
+        },
+        {
+          "word": "5A",
+          "guess": "BOLLYWOOD"
+        },
+        {
+          "word": "1D",
+          "guess": "ENGLISH"
+        },
+        {
+          "word": "3A",
+          "guess": "KONKONA"
+        },
+        {
+          "word": "5D",
+          "guess": "BLITZ"
+        },
+        {
+          "word": "6D",
+          "guess": "MILK"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

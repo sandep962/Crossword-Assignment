@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-30",
+  "news_date": "2026-11-30",
+  "grid": [
+    "###S#####",
+    "C#MODI##H",
+    "O##U####A",
+    "BOLLYWOOD",
+    "O#######L",
+    "L####G##E",
+    "L#SUPREME",
+    "I####A###",
+    "##VERMA##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "SOUL",
+      "clue": "Marvel: Who Was The Asgardian After The ___ Stone Before Thanos?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Marvel: Who Was The Asgardian After The Soul Stone Before Thanos? Know About The Dark MCU Theory",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1324063",
+        "published_date": "2026-11-30"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "COBOLLI",
+      "clue": "7-6 victory over Flavio ___ on Sunday.",
+      "topic": "sports",
+      "source": {
+        "title": "Italy beat Spain to clinch fourth consecutive Davis Cup crown in Bologna",
+        "url": "https://newsonair.gov.in/italy-beat-spain-to-clinch-fourth-consecutive-davis-cup-crown-in-bologna/",
+        "published_date": "2026-11-30"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 3,
+      "direction": "across",
+      "answer": "MODI",
+      "clue": "where Prime Minister Narendra ___ reaffirmed India\u2019s commitment to economic cooperation",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India strengthening its position as rising global economic power and influential strategic player: Report",
+        "url": "https://newsonair.gov.in/india-strengthening-its-position-as-rising-global-economic-power-and-influential-strategic-player-report/",
+        "published_date": "2026-11-30"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "HADLEE",
+      "clue": "Bumrah far better than any fast bowler in modern game: Richard ___",
+      "topic": "sports",
+      "source": {
+        "title": "Bumrah far better than any fast bowler in modern game: Richard Hadlee",
+        "url": "https://www.siasat.com/bumrah-far-better-than-any-fast-bowler-in-modern-game-richard-hadlee-3589943/",
+        "published_date": "2026-11-30"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "BOLLYWOOD",
+      "clue": "For more such updates, check out ___ News .",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eetha: Shraddha Kapoor\u2019s First Pune Show Sells Out In Just 30 Minutes Amid Growing Buzz",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1324158",
+        "published_date": "2026-11-30"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 6,
+      "col": 6,
+      "direction": "down",
+      "answer": "GRAM",
+      "clue": "DDWS organises 13th edition of multilingual Sujal ___ Samvad in New Delhi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "DDWS organises 13th edition of multilingual Sujal Gram Samvad in New Delhi",
+        "url": "https://newsonair.gov.in/ddws-organises-13th-edition-of-multilingual-sujal-gram-samvad-in-new-delhi/",
+        "published_date": "2026-11-30"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 3,
+      "direction": "across",
+      "answer": "SUPREME",
+      "clue": "___ Court asks Centre, States to consider complete ban on retail acid sales",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Supreme Court asks Centre, States to consider complete ban on retail acid sales",
+        "url": "https://newsonair.gov.in/supreme-court-asks-centre-states-to-consider-complete-ban-on-retail-acid-sales/",
+        "published_date": "2026-11-30"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "answer": "VERMA",
+      "clue": "President Murmu accepts resignation of B L ___ from Union Council of Ministers with immediate effect",
+      "topic": "current_affairs",
+      "source": {
+        "title": "President Murmu accepts resignation of B L Verma from Union Council of Ministers with immediate effect",
+        "url": "https://newsonair.gov.in/president-murmu-accepts-resignation-of-b-l-verma-from-union-council-of-ministers-with-immediate-effect/",
+        "published_date": "2026-11-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "VERMA"
+        },
+        {
+          "word": "6D",
+          "guess": "GRAM"
+        },
+        {
+          "word": "1D",
+          "guess": "SOUL"
+        },
+        {
+          "word": "7A",
+          "guess": "SUPREME"
+        },
+        {
+          "word": "4D",
+          "guess": "HADLEE"
+        },
+        {
+          "word": "2D",
+          "guess": "COBOLLI"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "VERMA"
+        },
+        {
+          "word": "6D",
+          "guess": "GRAM"
+        },
+        {
+          "word": "1D",
+          "guess": "SOUL"
+        },
+        {
+          "word": "7A",
+          "guess": "SUPREME"
+        },
+        {
+          "word": "4D",
+          "guess": "HADLEE"
+        },
+        {
+          "word": "5A",
+          "guess": "BOLLYWOOD"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "VERMA"
+        },
+        {
+          "word": "3A",
+          "guess": "MODI"
+        },
+        {
+          "word": "6D",
+          "guess": "GRAM"
+        },
+        {
+          "word": "1D",
+          "guess": "SOUL"
+        },
+        {
+          "word": "7A",
+          "guess": "SUPREME"
+        },
+        {
+          "word": "4D",
+          "guess": "HADLEE"
+        },
+        {
+          "word": "2D",
+          "guess": "FOCUSED"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

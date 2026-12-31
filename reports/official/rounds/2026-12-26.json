@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "rounds/2026-12-26",
+  "news_date": "2026-12-26",
+  "grid": [
+    "C##B#####",
+    "O##AUNT##",
+    "N##A#I##A",
+    "VILLAGE#F",
+    "I####E##R",
+    "N#BHARATI",
+    "C####I##C",
+    "E##SHAH#A",
+    "D########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "CONVINCED",
+      "clue": "Why Are Harry Potter Fans Not Entirely ___ By Nick Frost\u2019s Hagrid?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Harry Potter & The Philosopher\u2019s Stone: Is Nick Frost The Right Fit For Hagrid? These 3 Roles Could Finally Answer Your Doubts!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1331646",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "BAAL",
+      "clue": "VP, PM and other leaders pay tribute to brave Sahibzades on Veer ___ Diwas",
+      "topic": "current_affairs",
+      "source": {
+        "title": "VP, PM and other leaders pay tribute to brave Sahibzades on Veer Baal Diwas",
+        "url": "https://newsonair.gov.in/vp-pm-and-other-leaders-pay-tribute-to-brave-sahibzades-on-veer-baal-diwas/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 4,
+      "direction": "across",
+      "answer": "AUNT",
+      "clue": "Bel Powley\u2019s ___ Petunia Was Trying To Protect Harry Potter?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bel Powley\u2019s Aunt Petunia Was Trying To Protect Harry Potter? I Think We\u2019ve Been Reading Her All Wrong!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1331589",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 6,
+      "direction": "down",
+      "answer": "NIGERIA",
+      "clue": "Crowd crush at ___ Christmas event kills 20",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Crowd crush at Nigeria Christmas event kills 20",
+        "url": "https://newsonair.gov.in/crowd-crush-at-nigeria-christmas-event-kills-20/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "answer": "AFRICA",
+      "clue": "Indian women\u2019s team to take on hosts South ___ in a first T20I in Benoni today",
+      "topic": "sports",
+      "source": {
+        "title": "Indian women\u2019s team to take on hosts South Africa in a first T20I in Benoni today",
+        "url": "https://newsonair.gov.in/indian-womens-team-to-take-on-hosts-south-africa-in-first-t20i-in-benoni-today/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "VILLAGE",
+      "clue": "In international recognition, UN Tourism named Gujarat\u2019s Dholavira as the Best Tourism ___ 2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India rises nine places to lead South Asia in 2026 global tourism rankings",
+        "url": "https://newsonair.gov.in/india-rises-nine-places-to-lead-south-asia-in-2026-global-tourism-rankings/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 3,
+      "direction": "across",
+      "answer": "BHARATI",
+      "clue": "\u2026 National Championship at the Vivekananda Yuba ___ Hockey Stadium in Kolkata tomorrow.",
+      "topic": "sports",
+      "source": {
+        "title": "16th Hockey India Sr Women National Championship: Punjab & Odisha will play final in Kolkata tomorrow",
+        "url": "https://newsonair.gov.in/16th-hockey-india-sr-women-national-championship-punjab-odisha-will-play-final-in-kolkata-tomorrow/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 4,
+      "direction": "across",
+      "answer": "SHAH",
+      "clue": "Amit ___ says recent trade agreements open new opportunities for farmers and MSMEs",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Amit Shah says recent trade agreements open new opportunities for farmers and MSMEs",
+        "url": "https://newsonair.gov.in/amit-shah-says-recent-trade-agreements-open-new-opportunities-for-farmers-and-msmes/",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "BHARATI"
+        },
+        {
+          "word": "5D",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "3A",
+          "guess": "AUNT"
+        },
+        {
+          "word": "4D",
+          "guess": "NIGERIA"
+        },
+        {
+          "word": "8A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "2D",
+          "guess": "BAAL"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CONVINCED"
+        },
+        {
+          "word": "5D",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "3A",
+          "guess": "AUNT"
+        },
+        {
+          "word": "2D",
+          "guess": "BAAL"
+        },
+        {
+          "word": "4D",
+          "guess": "NIGERIA"
+        },
+        {
+          "word": "8A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "3A",
+          "guess": "AUNT"
+        },
+        {
+          "word": "2D",
+          "guess": "BAAL"
+        },
+        {
+          "word": "4D",
+          "guess": "NIGERIA"
+        },
+        {
+          "word": "8A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "6A",
+          "guess": "VILLAGE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

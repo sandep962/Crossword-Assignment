@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-04",
+  "news_date": "2026-12-04",
+  "grid": [
+    "####P#N#A",
+    "#GAZA#A#K",
+    "#R##H#R#H",
+    "#E#VAKITI",
+    "#A##L###L",
+    "#T##GAME#",
+    "####A####",
+    "#ADAM####",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "PAHALGAM",
+      "clue": "India and Australia reiterate their strong condemnation of heinous terrorist attacks, including ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India and Australia reiterate their strong condemnation of heinous terrorist attacks, including Pahalgam",
+        "url": "https://newsonair.gov.in/india-and-australia-reiterate-their-strong-condemnation-of-heinous-terrorist-attacks-including-pahalgam/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "NARI",
+      "clue": "Addressing the ___ Shakti Harathi programme in Tirupati today",
+      "topic": "current_affairs",
+      "source": {
+        "title": "33% reservation in LS and assemblies will strengthen women\u2019s role in nation-building, says PM Modi",
+        "url": "https://newsonair.gov.in/pm-modi-reaches-andhra-pradesh-to-participate-in-nari-shakti-harathi-and-police-conference/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "AKHIL",
+      "clue": "___ Sheoran wins gold in men\u2019s 50-metre rifle prone event at National Shooting Championship",
+      "topic": "sports",
+      "source": {
+        "title": "Akhil Sheoran wins gold in men\u2019s 50-metre rifle prone event at National Shooting Championship",
+        "url": "https://newsonair.gov.in/akhil-sheoran-wins-gold-in-mens-50-metre-rifle-prone-event-at-national-shooting-championship/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 2,
+      "col": 2,
+      "direction": "across",
+      "answer": "GAZA",
+      "clue": "Lewis Hamilton recalls meeting injured ___ children, urges action",
+      "topic": "sports",
+      "source": {
+        "title": "Lewis Hamilton recalls meeting injured Gaza children, urges action",
+        "url": "https://www.siasat.com/lewis-hamilton-recalls-meeting-injured-gaza-children-urges-action-3593401/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 2,
+      "direction": "down",
+      "answer": "GREAT",
+      "clue": "Alias Rukmini X Review: ___ Acting, Preachy & Predictable- Netizens Share Thoughts On Nithiin\u2019s Latest Film",
+      "topic": "entertainment",
+      "source": {
+        "title": "Alias Rukmini X Review: Great Acting, Preachy & Predictable- Netizens Share Thoughts On Nithiin\u2019s Latest Film",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1325237",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 4,
+      "direction": "across",
+      "answer": "VAKITI",
+      "clue": "State Sports Minister ___ Srihari on Friday",
+      "topic": "sports",
+      "source": {
+        "title": "Telangana reviews final preparations for Khelo India Youth Games",
+        "url": "https://www.siasat.com/telangana-reviews-final-preparations-for-khelo-india-youth-games-3593516/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 5,
+      "direction": "across",
+      "answer": "GAME",
+      "clue": "India\u2019s D Gukesh draws with Uzbekistan\u2019s Javokhir Sindarov in ___ 8 of World Chess Championship",
+      "topic": "sports",
+      "source": {
+        "title": "India\u2019s D Gukesh draws with Uzbekistan\u2019s Javokhir Sindarov in Game 8 of World Chess Championship",
+        "url": "https://newsonair.gov.in/indias-d-gukesh-draws-with-uzbekistans-javokhir-sindarov-in-game-8-of-world-chess-championship/",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 2,
+      "direction": "across",
+      "answer": "ADAM",
+      "clue": "Directed by ___ Shankman and released on December 2",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Man With The Bag Ending Explained: How Does Arnold Schwarzenegger\u2019s Santa Save Christmas With Vance?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1325220",
+        "published_date": "2026-12-04"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "GREAT"
+        },
+        {
+          "word": "6A",
+          "guess": "GAME"
+        },
+        {
+          "word": "4A",
+          "guess": "GAZA"
+        },
+        {
+          "word": "1D",
+          "guess": "PAHALGAM"
+        },
+        {
+          "word": "5A",
+          "guess": "VAKITI"
+        },
+        {
+          "word": "3D",
+          "guess": "AKHIL"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "GREAT"
+        },
+        {
+          "word": "6A",
+          "guess": "GAME"
+        },
+        {
+          "word": "4A",
+          "guess": "GAZA"
+        },
+        {
+          "word": "1D",
+          "guess": "PAHALGAM"
+        },
+        {
+          "word": "7A",
+          "guess": "ADAM"
+        },
+        {
+          "word": "3D",
+          "guess": "AKHIL"
+        },
+        {
+          "word": "2D",
+          "guess": "FILM"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "GREAT"
+        },
+        {
+          "word": "6A",
+          "guess": "GAME"
+        },
+        {
+          "word": "4A",
+          "guess": "GAZA"
+        },
+        {
+          "word": "2D",
+          "guess": "NARI"
+        },
+        {
+          "word": "1D",
+          "guess": "PAHALGAM"
+        },
+        {
+          "word": "3D",
+          "guess": "AKHIL"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

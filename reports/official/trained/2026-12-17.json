@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-17",
+  "news_date": "2026-12-17",
+  "grid": [
+    "ZEALAND##",
+    "E########",
+    "L##D##C##",
+    "E#MOTION#",
+    "N##W##U#G",
+    "S##N##N#A",
+    "KOREA#C#N",
+    "Y##Y#KING",
+    "Y#####L#A"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "ZEALAND",
+      "clue": "\u2026 since featuring in the fifth ODI against New ___ at Mount Maunganui.",
+      "topic": "sports",
+      "source": {
+        "title": "Ishan Kishan lauds Mohammed Siraj\u2019s work ethic",
+        "url": "https://www.siasat.com/ishan-kishan-lauds-mohammed-sirajs-work-ethic-3602820/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "ZELENSKYY",
+      "clue": "PM Modi holds talks with Ukrainian President ___ in Brussels with emphasis on ending Russia-Ukraine conflict",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi holds talks with Ukrainian President Zelenskyy in Brussels with emphasis on ending Russia-Ukraine conflict",
+        "url": "https://newsonair.gov.in/pm-modi-holds-talks-with-ukrainian-president-zelenskyy-in-brussels-with-emphasis-on-ending-russia-ukraine-conflict/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 3,
+      "col": 4,
+      "direction": "down",
+      "answer": "DOWNEY",
+      "clue": "Avengers: Doomsday Ending, Explained \u2013 Robert ___ Jr.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday Ending, Explained \u2013 Robert Downey Jr. Might Just Be The MCU\u2019s Biggest Problem & Its Only Solution!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1328821",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 7,
+      "direction": "down",
+      "answer": "COUNCIL",
+      "clue": "European ___ President Ant\u00f3nio Costa said the agreement reflected a shared commitment to openness",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi leaves for New Delhi after wrapping up his successful four nation tour; European leaders welcome historic India-EU Free Trade Agreement",
+        "url": "https://newsonair.gov.in/pm-modi-leaves-for-new-delhi-after-wrapping-up-his-successful-four-nation-tour-european-leaders-welcome-historic-india-eu-free-trade-agreement/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "MOTION",
+      "clue": "It premiered at the Academy Museum of ___ Pictures.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Werwulf North America Box Office: Can Robert Eggers\u2019 New Horror Film Beat Nosferatu\u2019s Christmas Debut?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1328784",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 5,
+      "col": 9,
+      "direction": "down",
+      "answer": "GANGA",
+      "clue": "Supreme Court bans construction work in entire 100-year floodplain zone of river ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Supreme Court bans construction work in entire 100-year floodplain zone of river Ganga",
+        "url": "https://newsonair.gov.in/supreme-court-bans-construction-work-in-entire-100-year-floodplain-zone-of-river-ganga/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "KOREA",
+      "clue": "India\u2019s men\u2019s team reaches semi-finals of World Squash Team Championships in South ___",
+      "topic": "sports",
+      "source": {
+        "title": "India\u2019s men\u2019s team reaches semi-finals of World Squash Team Championships in South Korea; Assured of historic medal",
+        "url": "https://newsonair.gov.in/indias-mens-team-reaches-semi-finals-of-world-squash-team-championships-in-south-korea-assured-of-historic-medal/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 6,
+      "direction": "across",
+      "answer": "KING",
+      "clue": "PM Modi meets Ukrainian President Zelensky, ___ Philippe of Belgium on final day of four-nation tour",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi meets Ukrainian President Zelensky, King Philippe of Belgium on final day of four-nation tour",
+        "url": "https://newsonair.gov.in/pm-modi-meets-ukrainian-president-zelensky-king-philippe-of-belgium-on-final-day-of-four-nation-tour/",
+        "published_date": "2026-12-17"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "KING"
+        },
+        {
+          "word": "1D",
+          "guess": "ZELENSKYY"
+        },
+        {
+          "word": "1A",
+          "guess": "ZEALAND"
+        },
+        {
+          "word": "6A",
+          "guess": "KOREA"
+        },
+        {
+          "word": "2D",
+          "guess": "DOWNEY"
+        },
+        {
+          "word": "5D",
+          "guess": "GANGA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "KING"
+        },
+        {
+          "word": "1D",
+          "guess": "ZELENSKYY"
+        },
+        {
+          "word": "6A",
+          "guess": "KOREA"
+        },
+        {
+          "word": "2D",
+          "guess": "DOWNEY"
+        },
+        {
+          "word": "4A",
+          "guess": "MOTION"
+        },
+        {
+          "word": "5D",
+          "guess": "GANGA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "KING"
+        },
+        {
+          "word": "1D",
+          "guess": "ZELENSKYY"
+        },
+        {
+          "word": "3D",
+          "guess": "COUNCIL"
+        },
+        {
+          "word": "6A",
+          "guess": "KOREA"
+        },
+        {
+          "word": "2D",
+          "guess": "DOWNEY"
+        },
+        {
+          "word": "5D",
+          "guess": "GANGA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

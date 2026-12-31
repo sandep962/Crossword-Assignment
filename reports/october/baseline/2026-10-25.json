@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-10-25",
+  "news_date": "2026-10-25",
+  "grid": [
+    "R#MARVEL#",
+    "A####O##T",
+    "D####C##R",
+    "C#SIBANDA",
+    "L#I##L##N",
+    "I#M#####S",
+    "FORUM###F",
+    "F#A##LAKE",
+    "E#N#####R"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "RADCLIFFE",
+      "clue": "The Woman in Black, starring Harry Potter \u2018s Daniel ___ ",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: Ranking James Watkins\u2019 Highest-Grossing Films Worldwide As Clayface Hits Theaters",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1314117",
+        "published_date": "2026-10-25"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 3,
+      "direction": "across",
+      "answer": "MARVEL",
+      "clue": "The movie is one of the most anticipated films among comic-book movie fans, especially ___ fans.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday North America Box Office: How Much Must It Earn To Surpass Spider-Man: Brand New Day & Become The Biggest Comic Book Movie Ever?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1314102",
+        "published_date": "2026-10-25"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "VOCAL",
+      "clue": "\u2018___ for Local\u2019 movement is taking Indian products to global markets",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM in Mann Ki Baat highlights, \u2018Vocal for Local\u2019 movement is taking Indian products to global markets",
+        "url": "https://newsonair.gov.in/pm-in-mann-ki-baat-highlights-vocal-for-local-movement-is-taking-indian-products-to-global-markets/",
+        "published_date": "2026-10-25"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "TRANSFER",
+      "clue": "including the Real-Time Gross Settlement and National Electronic Funds ___ systems.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi warns against economic warfare, stressing need to shield country\u2019s banking system from cyber terrorism",
+        "url": "https://newsonair.gov.in/pm-modi-inaugurates-rbi-data-centre-and-cybersecurity-training-institute-in-odisha/",
+        "published_date": "2026-10-25"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "SIBANDA",
+      "clue": "For Zimbabwe, Nomvelo ___ claimed two wickets.",
+      "topic": "sports",
+      "source": {
+        "title": "Women\u2019s Cricket: India Beat Zimbabwe by 121 Runs to Seal Women\u2019s ODI Series",
+        "url": "https://newsonair.gov.in/womens-cricket-india-set-329-run-target-for-zimbabwe-in-2nd-odi/",
+        "published_date": "2026-10-25"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 3,
+      "direction": "down",
+      "answer": "SIMRAN",
+      "clue": "while ___ Sharma won gold in both the women\u2019s 100m and 200m T12 events",
+      "topic": "sports",
+      "source": {
+        "title": "PT Usha Congratulates Indian Para-Athletes on Record 114-Medal Haul",
+        "url": "https://newsonair.gov.in/pt-usha-congratulates-indian-para-athletes-on-record-114-medal-haul/",
+        "published_date": "2026-10-25"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "FORUM",
+      "clue": "Lok Sabha Speaker Om Birla Holds Talks with Egyptian Delegation Head Ahead of BRICS Parliamentary ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Lok Sabha Speaker\u00a0Om Birla Holds Talks with Egyptian Delegation Head Ahead of BRICS Parliamentary Forum",
+        "url": "https://newsonair.gov.in/lok-sabha-speaker-om-birla-holds-talks-with-egyptian-delegation-head-ahead-of-brics-parliamentary-forum/",
+        "published_date": "2026-10-25"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 6,
+      "direction": "across",
+      "answer": "LAKE",
+      "clue": "Nepal Plans Expanded Flood Warnings and Measures to Reduce Glacial ___ Risks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nepal Plans Expanded Flood Warnings and Measures to Reduce Glacial Lake Risks",
+        "url": "https://newsonair.gov.in/nepal-plans-expanded-flood-warnings-and-measures-to-reduce-glacial-lake-risks/",
+        "published_date": "2026-10-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "LAKE"
+        },
+        {
+          "word": "6A",
+          "guess": "FORUM"
+        },
+        {
+          "word": "5D",
+          "guess": "SIMRAN"
+        },
+        {
+          "word": "5A",
+          "guess": "SIBANDA"
+        },
+        {
+          "word": "3D",
+          "guess": "VOCAL"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "LAKE"
+        },
+        {
+          "word": "2A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "6A",
+          "guess": "FORUM"
+        },
+        {
+          "word": "1D",
+          "guess": "RADCLIFFE"
+        },
+        {
+          "word": "3D",
+          "guess": "VOCAL"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "LAKE"
+        },
+        {
+          "word": "4D",
+          "guess": "TRANSFER"
+        },
+        {
+          "word": "6A",
+          "guess": "FORUM"
+        },
+        {
+          "word": "3D",
+          "guess": "VOCAL"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

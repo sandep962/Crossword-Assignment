@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-22",
+  "news_date": "2026-12-22",
+  "grid": [
+    "#########",
+    "ARCHERY##",
+    "#A#####K#",
+    "#JAMES#H#",
+    "#K#O#AREA",
+    "#O#D#A#L#",
+    "#T#I#N#O#",
+    "#####V###",
+    "#BATTING#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "ARCHERY",
+      "clue": "___: India tops medal tally at Asian Youth Championships 2026",
+      "topic": "sports",
+      "source": {
+        "title": "Archery: India tops medal tally at Asian Youth Championships 2026",
+        "url": "https://newsonair.gov.in/archery-india-tops-medal-tally-at-asian-youth-championships-2026/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 2,
+      "direction": "down",
+      "answer": "RAJKOT",
+      "clue": "India defeats Sri Lanka in first T20 International in ___",
+      "topic": "sports",
+      "source": {
+        "title": "India defeats Sri Lanka in first T20 International in Rajkot",
+        "url": "https://newsonair.gov.in/t20i-indian-men-defeat-lanka-by-five-wickets-in-first-match/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 8,
+      "direction": "down",
+      "answer": "KHELO",
+      "clue": "Closing ceremony of 8th Edition of ___ India Youth Games 2026 to be held in Hyderabad",
+      "topic": "sports",
+      "source": {
+        "title": "Closing ceremony of 8th Edition of Khelo India Youth Games 2026 to be held in Hyderabad",
+        "url": "https://newsonair.gov.in/closing-ceremony-of-8th-edition-of-khelo-india-youth-games-2026-to-be-held-in-hyderabad/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "JAMES",
+      "clue": "marking the beginning of the new DCU headed by ___ Gunn and Peter Safran.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mr Irrelevant Worldwide Box Office: Can David Corenswet\u2019s Sports Biography Outgross His DCU Hit, Superman?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1330467",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 4,
+      "direction": "down",
+      "answer": "MODI",
+      "clue": "Trade pacts with Canada, US and EU to boost export opportunities for Indian artisans: PM ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trade pacts with Canada, US and EU to boost export opportunities for Indian artisans: PM Modi",
+        "url": "https://newsonair.gov.in/trade-pacts-with-canada-us-and-eu-to-boost-export-opportunities-for-indian-artisans-pm-modi/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 6,
+      "direction": "down",
+      "answer": "SAANVI",
+      "clue": "Maharashtra\u2019s swimmers ___ Deshwal and Aditi Hegde clinched seven gold medals each \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "Khelo India Youth Games conclude with Maharashtra clinching its fourth consecutive championship title",
+        "url": "https://newsonair.gov.in/khelo-india-youth-games-conclude-with-maharashtra-clinching-its-fourth-consecutive-championship-title/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 5,
+      "col": 6,
+      "direction": "across",
+      "answer": "AREA",
+      "clue": "The Floor ___ Ratio has also been increased from three to five to accommodate more residents.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "RS passes billl to protect certain unauthorised development and encroachment in Delhi from punitive action",
+        "url": "https://newsonair.gov.in/rs-passes-billl-to-protect-certain-unauthorised-development-and-encroachment-in-delhi-from-punitive-action/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "BATTING",
+      "clue": "India\u2019s Smriti Mandhana reclaims top position in ICC Women\u2019s ODI ___ Rankings",
+      "topic": "sports",
+      "source": {
+        "title": "India\u2019s Smriti Mandhana reclaims top position in ICC Women\u2019s ODI Batting Rankings",
+        "url": "https://newsonair.gov.in/indias-smriti-mandhana-reclaims-top-position-in-icc-womens-odi-batting-rankings/",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KHELO"
+        },
+        {
+          "word": "6D",
+          "guess": "SAANVI"
+        },
+        {
+          "word": "8A",
+          "guess": "BATTING"
+        },
+        {
+          "word": "5D",
+          "guess": "MODI"
+        },
+        {
+          "word": "2D",
+          "guess": "RAJKOT"
+        },
+        {
+          "word": "1A",
+          "guess": "ARCHERY"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KHELO"
+        },
+        {
+          "word": "4A",
+          "guess": "JAMES"
+        },
+        {
+          "word": "5D",
+          "guess": "MODI"
+        },
+        {
+          "word": "8A",
+          "guess": "BATTING"
+        },
+        {
+          "word": "2D",
+          "guess": "RAJKOT"
+        },
+        {
+          "word": "1A",
+          "guess": "ARCHERY"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KHELO"
+        },
+        {
+          "word": "7A",
+          "guess": "AREA"
+        },
+        {
+          "word": "8A",
+          "guess": "BATTING"
+        },
+        {
+          "word": "5D",
+          "guess": "MODI"
+        },
+        {
+          "word": "1A",
+          "guess": "ARCHERY"
+        },
+        {
+          "word": "2D",
+          "guess": "RAJKOT"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

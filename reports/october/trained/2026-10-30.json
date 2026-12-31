@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-30",
+  "news_date": "2026-10-30",
+  "grid": [
+    "LANKA####",
+    "##E###B##",
+    "##T###A#H",
+    "HOFFMAN#O",
+    "##L###A#C",
+    "##I##TREK",
+    "#AXAR#A#E",
+    "######S#Y",
+    "KABADDI##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "LANKA",
+      "clue": "India to provide 430 electric motorbikes to Sri ___ to strengthen mobility of fisheries officials",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India to provide 430 electric motorbikes to Sri Lanka to strengthen mobility of fisheries officials",
+        "url": "https://newsonair.gov.in/india-to-provide-430-electric-motorbikes-to-sri-lanka-to-strengthen-mobility-of-fisheries-officials/",
+        "published_date": "2026-10-30"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "NETFLIX",
+      "clue": "Manoj Bajpayee Debuts With A Roaring Viewership \u2013 Breaks 3 Opening Records On ___!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Gajab Raat OTT Verdict: Manoj Bajpayee Debuts With A Roaring Viewership \u2013 Breaks 3 Opening Records On Netflix!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1314925",
+        "published_date": "2026-10-30"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 7,
+      "direction": "down",
+      "answer": "BANARASI",
+      "clue": "The event highlighted the diversity of India\u2019s traditional weaves, including ___ silk",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian Embassy in UAE celebrates India\u2019s rich saree culture",
+        "url": "https://newsonair.gov.in/indian-embassy-in-uae-celebrates-indias-rich-saree-culture/",
+        "published_date": "2026-10-30"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "answer": "HOCKEY",
+      "clue": "___: India beat Japan 4-1, third consecutive win for the hosts",
+      "topic": "sports",
+      "source": {
+        "title": "Hockey: India beat Japan 4-1, third consecutive win for the hosts",
+        "url": "https://newsonair.gov.in/mens-hero-asian-champions-trophy-india-defeat-china-5-2-in-second-league-match-in-punjab/",
+        "published_date": "2026-10-30"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "HOFFMAN",
+      "clue": "Philip Seymour ___, Jeffrey Wright, Stanley Tucci, and Donald Sutherland.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Hunger Games: Sunrise On The Reaping Worldwide Box Office: Needs Under $900M To Become The Franchise\u2019s Biggest Hit",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1315246",
+        "published_date": "2026-10-30"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 6,
+      "direction": "across",
+      "answer": "TREK",
+      "clue": "Top Movies & TV Shows To Remember The X-Men & Star ___ Legend!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Patrick Stewart Passes Away At 86: Top Movies & TV Shows To Remember The X-Men & Star Trek Legend!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1315221",
+        "published_date": "2026-10-30"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 2,
+      "direction": "across",
+      "answer": "AXAR",
+      "clue": "Nitish Kumar Reddy and ___ Patel took one wicket each.",
+      "topic": "sports",
+      "source": {
+        "title": "4th ODI: NZ defeat India by 87 runs",
+        "url": "https://newsonair.gov.in/4th-odi-nz-defeat-india-by-87-runs/",
+        "published_date": "2026-10-30"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "KABADDI",
+      "clue": "Commonwealth ___: Title clash between India and Uganda",
+      "topic": "sports",
+      "source": {
+        "title": "Commonwealth Kabaddi: Title clash between India and Uganda",
+        "url": "https://newsonair.gov.in/india-to-take-on-japan-in-hero-asian-hockey-championship/",
+        "published_date": "2026-10-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LANKA"
+        },
+        {
+          "word": "7A",
+          "guess": "AXAR"
+        },
+        {
+          "word": "8A",
+          "guess": "KABADDI"
+        },
+        {
+          "word": "2D",
+          "guess": "NETFLIX"
+        },
+        {
+          "word": "6A",
+          "guess": "TREK"
+        },
+        {
+          "word": "4D",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LANKA"
+        },
+        {
+          "word": "5A",
+          "guess": "HOFFMAN"
+        },
+        {
+          "word": "8A",
+          "guess": "KABADDI"
+        },
+        {
+          "word": "2D",
+          "guess": "NETFLIX"
+        },
+        {
+          "word": "6A",
+          "guess": "TREK"
+        },
+        {
+          "word": "4D",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LANKA"
+        },
+        {
+          "word": "8A",
+          "guess": "KABADDI"
+        },
+        {
+          "word": "3D",
+          "guess": "BANARASI"
+        },
+        {
+          "word": "6A",
+          "guess": "TREK"
+        },
+        {
+          "word": "2D",
+          "guess": "NETFLIX"
+        },
+        {
+          "word": "4D",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

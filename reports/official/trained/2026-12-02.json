@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-02",
+  "news_date": "2026-12-02",
+  "grid": [
+    "####P#K##",
+    "R#M#R#A##",
+    "A#O#O#R#D",
+    "T#DEFENCE",
+    "I#I#E#A#E",
+    "N###S#L#P",
+    "GIRLS#I##",
+    "####O####",
+    "KHURRANA#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "PROFESSOR",
+      "clue": "___ Krishnaswamy Vijayraghavan becomes first Indian appointed Foreign Secretary of UK\u2019s Royal Society",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Professor Krishnaswamy Vijayraghavan becomes first Indian appointed Foreign Secretary of UK\u2019s Royal Society",
+        "url": "https://newsonair.gov.in/professor-krishnaswamy-vijayraghavan-becomes-first-indian-appointed-foreign-secretary-of-uks-royal-society/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "KARNALI",
+      "clue": "Nepal\u2019s 10th National Games begin in ___ Province",
+      "topic": "sports",
+      "source": {
+        "title": "Nepal\u2019s 10th National Games begin in Karnali Province",
+        "url": "https://newsonair.gov.in/nepals-10th-national-games-begin-in-karnali-province/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "RATING",
+      "clue": "Language: English Available On: Prime Video Runtime: 113 Minutes User ___: It\u2019s the season!",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Man With The Bag Movie Review: All Nice & No Naughty! Arnold Schwarzenegger\u2019s Christmas Film Plays It Too Safe",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1324499",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 3,
+      "direction": "down",
+      "answer": "MODI",
+      "clue": "PM ___ says 33% reservation for women is single biggest decision to empower women after independence",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi says 33% reservation for women is single biggest decision to empower women after independence",
+        "url": "https://newsonair.gov.in/pm-modi-says-33-reservation-for-women-is-single-biggest-decision-to-empower-women-after-independence/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "answer": "DEEP",
+      "clue": "India chose Jaspreet Bumrah, Gurnoor Brar, Anshul Kamboj, Akash ___ over an experienced Siraj.",
+      "topic": "sports",
+      "source": {
+        "title": "Explained: Why Gautam Gambhir is facing backlash after NZ Test series",
+        "url": "https://www.siasat.com/explained-why-gautam-gambhir-is-facing-backlash-after-nz-test-series-3591667/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "DEFENCE",
+      "clue": "Israel\u2019s ___ Ministry disclosed today that it had recently conducted the first \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Israel successfully tests next-generation Arrow 4 missile interceptor",
+        "url": "https://newsonair.gov.in/israel-successfully-tests-next-generation-arrow-4-missile-interceptor/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "GIRLS",
+      "clue": "Atiqa Mir becomes first Asian to win FIA ___ on Track title",
+      "topic": "sports",
+      "source": {
+        "title": "Atiqa Mir becomes first Asian to win FIA Girls on Track title",
+        "url": "https://www.siasat.com/atiqa-mir-becomes-first-asian-to-win-fia-girls-on-track-title-3591888/",
+        "published_date": "2026-12-02"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "KHURRANA",
+      "clue": "Ayushmann ___ & Sharvari Wagh\u2019s Film Recovers Its Entire Budget Through Non-Theatrical Deals Alone!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Yeh Prem Mol Liya Pre-Release Business: Ayushmann Khurrana & Sharvari Wagh\u2019s Film Recovers Its Entire Budget Through Non-Theatrical Deals Alone!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1324701",
+        "published_date": "2026-12-02"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "DEEP"
+        },
+        {
+          "word": "7A",
+          "guess": "GIRLS"
+        },
+        {
+          "word": "1D",
+          "guess": "PROFESSOR"
+        },
+        {
+          "word": "8A",
+          "guess": "KHURRANA"
+        },
+        {
+          "word": "4D",
+          "guess": "MODI"
+        },
+        {
+          "word": "2D",
+          "guess": "KARNALI"
+        },
+        {
+          "word": "3D",
+          "guess": "MAKING"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "RATING"
+        },
+        {
+          "word": "7A",
+          "guess": "GIRLS"
+        },
+        {
+          "word": "1D",
+          "guess": "PROFESSOR"
+        },
+        {
+          "word": "8A",
+          "guess": "KHURRANA"
+        },
+        {
+          "word": "4D",
+          "guess": "MODI"
+        },
+        {
+          "word": "2D",
+          "guess": "KARNALI"
+        },
+        {
+          "word": "5D",
+          "guess": "TAKE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "GIRLS"
+        },
+        {
+          "word": "1D",
+          "guess": "PROFESSOR"
+        },
+        {
+          "word": "6A",
+          "guess": "DEFENCE"
+        },
+        {
+          "word": "8A",
+          "guess": "KHURRANA"
+        },
+        {
+          "word": "2D",
+          "guess": "KARNALI"
+        },
+        {
+          "word": "4D",
+          "guess": "MODI"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline/2026-10-08",
+  "news_date": "2026-10-08",
+  "grid": [
+    "#########",
+    "OXFORD##S",
+    "#####E##E",
+    "RATCHANOK",
+    "#R###R##H",
+    "#M##C###A",
+    "SEPTEMBER",
+    "#D##L####",
+    "##BALOCH#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "OXFORD",
+      "clue": "had a deep affection for his old ___ friend till his last breath.",
+      "topic": "sports",
+      "source": {
+        "title": "A writer, a cricketer and a friendship that lasted nearly 50 years",
+        "url": "https://www.siasat.com/a-writer-a-cricketer-and-a-friendship-that-lasted-nearly-50-years-3554371/",
+        "published_date": "2026-10-08"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 6,
+      "direction": "down",
+      "answer": "DEAR",
+      "clue": "after Geetha Govindam and ___ Comrade.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ranabaali USA Box Office Advance Sales (8 Days To Go): Only 2.7% Of Final Pre-Sales Of Vijay Deverakonda\u2019s Last Premiere!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1310852",
+        "published_date": "2026-10-08"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "SEKHAR",
+      "clue": "India Aims for 10% Share of Global 6G Patents and Standards: Chandra ___ Pemmasani",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India Aims for 10% Share of Global 6G Patents and Standards: Chandra Sekhar Pemmasani",
+        "url": "https://newsonair.gov.in/india-aims-for-10-share-of-global-6g-patents-and-standards-chandra-sekhar-pemmasani/",
+        "published_date": "2026-10-08"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "RATCHANOK",
+      "clue": "The sixth-seeded Indian will now face top seed and former world champion ___ Inthanon from Thailand.",
+      "topic": "sports",
+      "source": {
+        "title": "Badminton: PV Sindhu sails into Women\u2019s Singles quarterfinal of Arctic Open",
+        "url": "https://newsonair.gov.in/badminton-pv-sindhu-sails-into-womens-singles-quarterfinal-of-arctic-open/",
+        "published_date": "2026-10-08"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 2,
+      "direction": "down",
+      "answer": "ARMED",
+      "clue": "Central ___ Police Forces (General Administration) Act, 2026 came into force today.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "CAPF Act 2026 takes effect today",
+        "url": "https://newsonair.gov.in/capf-act-2026-takes-effect-today/",
+        "published_date": "2026-10-08"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 6,
+      "col": 5,
+      "direction": "down",
+      "answer": "CELL",
+      "clue": "MNRE Organises Event to Mark World Hydrogen and Fuel ___ Day in New Delhi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MNRE Organises Event to Mark World Hydrogen and Fuel Cell Day in New Delhi",
+        "url": "https://newsonair.gov.in/mnre-organises-event-to-mark-world-hydrogen-and-fuel-cell-day-in-new-delhi/",
+        "published_date": "2026-10-08"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "SEPTEMBER",
+      "clue": "It arrived in theaters on ___ 25, 2026.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Endgame Encore India Box Office: Surpasses Baahubali \u2013 The Epic To Become 2nd Highest-Grossing Re-Release!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1311081",
+        "published_date": "2026-10-08"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "answer": "BALOCH",
+      "clue": "Human rights organisation ___ Yakjehti Committee",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BYC Condemns Bombing in Balochistan\u2019s Panjgur That Killed Two Children",
+        "url": "https://newsonair.gov.in/byc-condemns-bombing-in-balochistans-panjgur-that-killed-two-children/",
+        "published_date": "2026-10-08"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "OXFORD"
+        },
+        {
+          "word": "4A",
+          "guess": "RATCHANOK"
+        },
+        {
+          "word": "6D",
+          "guess": "CELL"
+        },
+        {
+          "word": "3D",
+          "guess": "SEKHAR"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "CELL"
+        },
+        {
+          "word": "3D",
+          "guess": "SEKHAR"
+        },
+        {
+          "word": "7A",
+          "guess": "SEPTEMBER"
+        },
+        {
+          "word": "2D",
+          "guess": "DEAR"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "CELL"
+        },
+        {
+          "word": "5D",
+          "guess": "ARMED"
+        },
+        {
+          "word": "3D",
+          "guess": "SEKHAR"
+        },
+        {
+          "word": "8A",
+          "guess": "BALOCH"
+        },
+        {
+          "word": "2D",
+          "guess": "COST"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-12-11",
+  "news_date": "2026-12-11",
+  "grid": [
+    "#P##WEST#",
+    "JAYA###E#",
+    "#R#####L#",
+    "NIZAMABAD",
+    "#S#####N#",
+    "A######G#",
+    "MALDIVIAN",
+    "I######N#",
+    "T#ARJUNA#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "answer": "PARIS",
+      "clue": "issues regarding her disqualification from the ___ Olympics in 2024 for failing to make weight",
+      "topic": "sports",
+      "source": {
+        "title": "Wrestler Vinesh Phogat challenges WFI suspension in Delhi HC",
+        "url": "https://www.siasat.com/wrestler-vinesh-phogat-challenges-wfi-suspension-in-delhi-hc-3598750/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 5,
+      "direction": "across",
+      "answer": "WEST",
+      "clue": "Psalm ___, Sam Richardson, James Austin Johnson, Lily James, and Keke Palmer.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Angry Birds Movie 3 North America Box Office: How Much Does It Need To Push The Franchise Past $200 Million?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1327109",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 8,
+      "direction": "down",
+      "answer": "TELANGANA",
+      "clue": "___ working to help athletes win Olympic medals: CM Reddy",
+      "topic": "sports",
+      "source": {
+        "title": "Telangana working to help athletes win Olympic medals: CM Reddy",
+        "url": "https://www.siasat.com/telangana-working-to-help-athletes-win-olympic-medals-cm-reddy-3598689/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "JAYA",
+      "clue": "Kabhi Khushi Kabhie Gham Remains A Fan Favorite Starring Amitabh Bachchan, ___ Bachchan",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kabhi Khushi Kabhie Gham Re-Release: Houseful Shows Spark Demand For More Screenings",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1327146",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "NIZAMABAD",
+      "clue": "Apart from Hyderabad, sporting events will also be held in Khammam, Hanamkonda, ___ and Mahabubnagar.",
+      "topic": "sports",
+      "source": {
+        "title": "8th Khelo India Youth Games to begin in Hyderabad today",
+        "url": "https://newsonair.gov.in/8th-khelo-india-youth-games-to-begin-in-hyderabad-today/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 6,
+      "col": 1,
+      "direction": "down",
+      "answer": "AMIT",
+      "clue": "HM ___ Shah says govt will eradicate drug cartels from India by Dec 2029",
+      "topic": "current_affairs",
+      "source": {
+        "title": "HM Amit Shah says govt will eradicate drug cartels from India by Dec 2029",
+        "url": "https://newsonair.gov.in/hm-amit-shah-says-govt-will-eradicate-drug-cartels-from-india-by-dec-2029/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "MALDIVIAN",
+      "clue": "National airline ___ says flights to the southern atolls will gradually resume.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cyclone Kanni weakens; Maldives to resume suspended flights gradually",
+        "url": "https://newsonair.gov.in/cyclone-kanni-weakens-maldives-to-resume-suspended-flights-gradually/",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "answer": "ARJUNA",
+      "clue": "Itllu ___ Movie Review: Aniesh & Anaswara Rajan\u2019s Chemistry Is Cute",
+      "topic": "entertainment",
+      "source": {
+        "title": "Itllu Arjuna Movie Review: Aniesh & Anaswara Rajan\u2019s Chemistry Is Cute, But The Plot Forgets To Take Itself Seriously!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1326957",
+        "published_date": "2026-12-11"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PARIS"
+        },
+        {
+          "word": "5A",
+          "guess": "NIZAMABAD"
+        },
+        {
+          "word": "8A",
+          "guess": "ARJUNA"
+        },
+        {
+          "word": "3D",
+          "guess": "TELANGANA"
+        },
+        {
+          "word": "6D",
+          "guess": "AMIT"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "WEST"
+        },
+        {
+          "word": "8A",
+          "guess": "ARJUNA"
+        },
+        {
+          "word": "4A",
+          "guess": "JAYA"
+        },
+        {
+          "word": "3D",
+          "guess": "TELANGANA"
+        },
+        {
+          "word": "6D",
+          "guess": "AMIT"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "MALDIVIAN"
+        },
+        {
+          "word": "8A",
+          "guess": "ARJUNA"
+        },
+        {
+          "word": "6D",
+          "guess": "AMIT"
+        },
+        {
+          "word": "3D",
+          "guess": "TELANGANA"
+        },
+        {
+          "word": "1D",
+          "guess": "ANGRY"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

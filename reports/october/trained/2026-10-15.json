@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-15",
+  "news_date": "2026-10-15",
+  "grid": [
+    "#########",
+    "###UNITED",
+    "#A##I####",
+    "#I#STORYS",
+    "#R##I#A#A",
+    "#P#P##H#U",
+    "#O#U##U#D",
+    "#RAJPAL#I",
+    "#T#A#####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 2,
+      "col": 4,
+      "direction": "across",
+      "answer": "UNITED",
+      "clue": "the NorthEast ___ FC versus Mohun Bagan Super Giant led the Hindi feed with 100,660 viewers.",
+      "topic": "sports",
+      "source": {
+        "title": "First five Indian Super League matches record 65M YouTube views",
+        "url": "https://www.siasat.com/first-five-indian-super-league-matches-record-65m-youtube-views-3558962/",
+        "published_date": "2026-10-15"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 5,
+      "direction": "down",
+      "answer": "NITI",
+      "clue": "___ Taylor exposes ugly side of Tollywood: I blocked his number",
+      "topic": "entertainment",
+      "source": {
+        "title": "Niti Taylor exposes ugly side of Tollywood: I blocked his number",
+        "url": "https://www.siasat.com/niti-taylor-exposes-ugly-side-of-tollywood-i-blocked-his-number-3558338/",
+        "published_date": "2026-10-15"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 2,
+      "direction": "down",
+      "answer": "AIRPORT",
+      "clue": "Meanwhile, flight operations remain suspended at King Khalid International ___ in Riyadh.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Saudi Arabia: Indian Embassy advises its nationals to\u00a0 stay indoors in case of aerial attack",
+        "url": "https://newsonair.gov.in/saudi-arabia-indian-embassy-advises-its-nationals-to-stay-indoors-in-case-of-aerial-attack/",
+        "published_date": "2026-10-15"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 4,
+      "direction": "across",
+      "answer": "STORYS",
+      "clue": "I Hate Luv ___ and Delhi Belly ",
+      "topic": "entertainment",
+      "source": {
+        "title": "Imran Khan told to leave India: His Bollywood return in trouble?",
+        "url": "https://www.siasat.com/imran-khan-told-to-leave-india-his-bollywood-return-in-trouble-3558670/",
+        "published_date": "2026-10-15"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 7,
+      "direction": "down",
+      "answer": "RAHUL",
+      "clue": "SC issues notice to Congress leader ___ Gandhi, SP chief Akhilesh Yadav over alleged SIR irregularities",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SC issues notice to Congress leader Rahul Gandhi, SP chief Akhilesh Yadav over alleged SIR irregularities",
+        "url": "https://newsonair.gov.in/sc-issues-notice-to-congress-leader-rahul-gandhi-samajwadi-party-chief-akhilesh-yadav-over-march-against-sir-of-electoral-rolls/",
+        "published_date": "2026-10-15"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "answer": "SAUDI",
+      "clue": "___ Arabia postpones major events amid Houthi attacks",
+      "topic": "sports",
+      "source": {
+        "title": "Saudi Arabia postpones major events amid Houthi attacks",
+        "url": "https://www.siasat.com/saudi-arabia-postpones-major-events-amid-houthi-attacks-3558902/",
+        "published_date": "2026-10-15"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 6,
+      "col": 4,
+      "direction": "down",
+      "answer": "PUJA",
+      "clue": "Bangladesh: Preparations on for Durga ___ beginning on Friday",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bangladesh: Preparations on for Durga Puja beginning on Friday",
+        "url": "https://newsonair.gov.in/bangladesh-preparations-on-for-durga-puja-beginning-on-friday/",
+        "published_date": "2026-10-15"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 2,
+      "direction": "across",
+      "answer": "RAJPAL",
+      "clue": "SC refers ___ Yadav\u2019s cheque-bounce dispute to mediation",
+      "topic": "entertainment",
+      "source": {
+        "title": "SC refers Rajpal Yadav\u2019s cheque-bounce dispute to mediation",
+        "url": "https://www.siasat.com/sc-refers-rajpal-yadavs-cheque-bounce-dispute-to-mediation-3558539/",
+        "published_date": "2026-10-15"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "7D",
+          "guess": "PUJA"
+        },
+        {
+          "word": "8A",
+          "guess": "RAJPAL"
+        },
+        {
+          "word": "1A",
+          "guess": "UNITED"
+        },
+        {
+          "word": "2D",
+          "guess": "NITI"
+        },
+        {
+          "word": "6D",
+          "guess": "SAUDI"
+        },
+        {
+          "word": "3D",
+          "guess": "AIRPORT"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "7D",
+          "guess": "PUJA"
+        },
+        {
+          "word": "8A",
+          "guess": "RAJPAL"
+        },
+        {
+          "word": "6D",
+          "guess": "SAUDI"
+        },
+        {
+          "word": "2D",
+          "guess": "NITI"
+        },
+        {
+          "word": "4A",
+          "guess": "STORYS"
+        },
+        {
+          "word": "3D",
+          "guess": "INDOORS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "8A",
+          "guess": "RAJPAL"
+        },
+        {
+          "word": "7D",
+          "guess": "PUJA"
+        },
+        {
+          "word": "3D",
+          "guess": "AIRPORT"
+        },
+        {
+          "word": "6D",
+          "guess": "SAUDI"
+        },
+        {
+          "word": "2D",
+          "guess": "NITI"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-24",
+  "news_date": "2026-10-24",
+  "grid": [
+    "J###Y#V##",
+    "O##BOXING",
+    "R###U#D##",
+    "DEFENSE##",
+    "A#I#G#O##",
+    "N#N####J#",
+    "##D####O#",
+    "##SOMEONE",
+    "#######G#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "JORDAN",
+      "clue": "India condemns attack on church in ___, expresses condolences",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India condemns attack on church in Jordan, expresses condolences",
+        "url": "https://newsonair.gov.in/india-condemns-attack-on-church-in-jordan-expresses-condolences/",
+        "published_date": "2026-10-24"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "YOUNG",
+      "clue": "1 An Se ___ in the summit clash tomorrow.",
+      "topic": "sports",
+      "source": {
+        "title": "P V Sindhu enters French Open final after hard-fought semifinal win over Hina Akechi",
+        "url": "https://newsonair.gov.in/p-v-sindhu-enters-french-open-final-after-hard-fought-semifinal-win-over-hina-akechi/",
+        "published_date": "2026-10-24"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "VIDEO",
+      "clue": "Waiting Hai: 5 Reasons To Watch Divyenndu & Bhuvan Arora\u2019s Crime Comedy Series On Prime ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Waiting Hai: 5 Reasons To Watch Divyenndu & Bhuvan Arora\u2019s Crime Comedy Series On Prime Video",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1313972",
+        "published_date": "2026-10-24"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 2,
+      "col": 4,
+      "direction": "across",
+      "answer": "BOXING",
+      "clue": "Aditya assures India\u2019s first men\u2019s medal at World ___ U-19 Championships",
+      "topic": "sports",
+      "source": {
+        "title": "Aditya assures India\u2019s first men\u2019s medal at World Boxing U-19 Championships",
+        "url": "https://newsonair.gov.in/aditya-assures-indias-first-mens-medal-at-world-boxing-u-19-championships/",
+        "published_date": "2026-10-24"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "DEFENSE",
+      "clue": "The Civil ___ urged residents to follow safety instructions, avoid gatherings and refrain from filming.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Saudi Arabia issues emergency alerts over aerial threat in four cities",
+        "url": "https://newsonair.gov.in/saudi-arabia-issues-emergency-alerts-over-aerial-threat-in-four-cities/",
+        "published_date": "2026-10-24"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 3,
+      "direction": "down",
+      "answer": "FINDS",
+      "clue": "How Hye-sun ___ Her Place In South Korea Furthermore",
+      "topic": "entertainment",
+      "source": {
+        "title": "Extraordinary Attorney Woo vs Extraordinary Attorney Minami: Episode 1 Compared",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1313961",
+        "published_date": "2026-10-24"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 6,
+      "col": 8,
+      "direction": "down",
+      "answer": "JONG",
+      "clue": "North Korean leader Kim ___ Un inaugurates new bridge with China, seeks stronger ties",
+      "topic": "current_affairs",
+      "source": {
+        "title": "North Korean leader Kim Jong Un inaugurates new bridge with China, seeks stronger ties",
+        "url": "https://newsonair.gov.in/north-korean-leader-kim-jong-un-inaugurates-new-bridge-with-china-seeks-stronger-ties/",
+        "published_date": "2026-10-24"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 3,
+      "direction": "across",
+      "answer": "SOMEONE",
+      "clue": "Did ___ Happen To Mention Me?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Did Someone Happen To Mention Me? Ending Explained: Does Gen Get His Popularity Back?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1313988",
+        "published_date": "2026-10-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "JONG"
+        },
+        {
+          "word": "4A",
+          "guess": "BOXING"
+        },
+        {
+          "word": "1D",
+          "guess": "JORDAN"
+        },
+        {
+          "word": "2D",
+          "guess": "YOUNG"
+        },
+        {
+          "word": "3D",
+          "guess": "VIDEO"
+        },
+        {
+          "word": "8A",
+          "guess": "SOMEONE"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "JONG"
+        },
+        {
+          "word": "6D",
+          "guess": "FINDS"
+        },
+        {
+          "word": "4A",
+          "guess": "BOXING"
+        },
+        {
+          "word": "1D",
+          "guess": "JORDAN"
+        },
+        {
+          "word": "3D",
+          "guess": "VIDEO"
+        },
+        {
+          "word": "8A",
+          "guess": "SOMEONE"
+        },
+        {
+          "word": "2D",
+          "guess": "HOLDS"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "JONG"
+        },
+        {
+          "word": "1D",
+          "guess": "JORDAN"
+        },
+        {
+          "word": "5A",
+          "guess": "DEFENSE"
+        },
+        {
+          "word": "4A",
+          "guess": "BOXING"
+        },
+        {
+          "word": "3D",
+          "guess": "VIDEO"
+        },
+        {
+          "word": "8A",
+          "guess": "SOMEONE"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-12-18",
+  "news_date": "2026-12-18",
+  "grid": [
+    "###K#####",
+    "#TORI####",
+    "A##I#U#K#",
+    "A##SINGH#",
+    "R##H#V#A#",
+    "O##N#E#M#",
+    "NEPALI#M#",
+    "#####L#A#",
+    "STATES#M#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "KRISHNA",
+      "clue": "Khelo India Youth Games: Ranaware, ___ Chandra set records",
+      "topic": "sports",
+      "source": {
+        "title": "Khelo India Youth Games: Ranaware, Krishna Chandra set records",
+        "url": "https://www.siasat.com/khelo-india-youth-games-ranaware-krishna-chandra-set-records-3603944/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 2,
+      "direction": "across",
+      "answer": "TORI",
+      "clue": "Beverly Hills, 90210: The Personal Connection That Made Michael Durrell\u2019s Role Unforgettable To ___ Spelling",
+      "topic": "entertainment",
+      "source": {
+        "title": "Beverly Hills, 90210: The Personal Connection That Made Michael Durrell\u2019s Role Unforgettable To Tori Spelling",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1329345",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 1,
+      "direction": "down",
+      "answer": "AARON",
+      "clue": "SRH expected Hetmyer to fetch higher auction price: Varun ___",
+      "topic": "sports",
+      "source": {
+        "title": "SRH expected Hetmyer to fetch higher auction price: Varun Aaron",
+        "url": "https://www.siasat.com/srh-expected-hetmyer-to-fetch-higher-auction-price-varun-aaron-3603945/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 6,
+      "direction": "down",
+      "answer": "UNVEILS",
+      "clue": "King: Shah Rukh Khan ___ Suhana Khan\u2019s Fierce",
+      "topic": "entertainment",
+      "source": {
+        "title": "King: Shah Rukh Khan Unveils Suhana Khan\u2019s Fierce, Relentless & Ruthless First Look, Announces Advance Booking Open!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1328481",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 8,
+      "direction": "down",
+      "answer": "KHAMMAM",
+      "clue": "In the seven matches for ___ Aces",
+      "topic": "sports",
+      "source": {
+        "title": "Hyderabad batter bought by Rajasthan Royals at IPL auction",
+        "url": "https://www.siasat.com/hyderabad-batter-bought-by-rajasthan-royals-at-ipl-auction-3603456/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 4,
+      "direction": "across",
+      "answer": "SINGH",
+      "clue": "while Abhay ___ overcame Dimitri Steinmann to seal India\u2019s quarterfinal victory.",
+      "topic": "sports",
+      "source": {
+        "title": "India men storm into semifinals of World Squash Team Championships in Cheongju, South Korea",
+        "url": "https://newsonair.gov.in/india-men-storm-into-semifinals-of-world-squash-team-championships-in-cheongju-south-korea/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "NEPALI",
+      "clue": "and members of the Indian and ___ armies participated in the meeting.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India and Nepal review defence and security cooperation at 17th bilateral meeting",
+        "url": "https://newsonair.gov.in/india-and-nepal-review-defence-and-security-cooperation-at-17th-bilateral-meeting/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "STATES",
+      "clue": "including in developed markets such as the United ___ and Europe.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India must become global pharma powerhouse by 2047: LS Speaker Om Birla",
+        "url": "https://newsonair.gov.in/india-must-become-global-pharma-powerhouse-by-2047-ls-speaker-om-birla/",
+        "published_date": "2026-12-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SINGH"
+        },
+        {
+          "word": "1D",
+          "guess": "KRISHNA"
+        },
+        {
+          "word": "4D",
+          "guess": "UNVEILS"
+        },
+        {
+          "word": "2A",
+          "guess": "TORI"
+        },
+        {
+          "word": "3D",
+          "guess": "AARON"
+        },
+        {
+          "word": "5D",
+          "guess": "KHAMMAM"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KRISHNA"
+        },
+        {
+          "word": "2A",
+          "guess": "TORI"
+        },
+        {
+          "word": "3D",
+          "guess": "AARON"
+        },
+        {
+          "word": "4D",
+          "guess": "UNVEILS"
+        },
+        {
+          "word": "8A",
+          "guess": "SERIES"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "NEPALI"
+        },
+        {
+          "word": "1D",
+          "guess": "KRISHNA"
+        },
+        {
+          "word": "4D",
+          "guess": "UNVEILS"
+        },
+        {
+          "word": "8A",
+          "guess": "STATES"
+        },
+        {
+          "word": "2A",
+          "guess": "TORI"
+        },
+        {
+          "word": "3D",
+          "guess": "AARON"
+        },
+        {
+          "word": "5D",
+          "guess": "LASTING"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

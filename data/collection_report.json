@@ -1,0 +1,885 @@
+{
+  "days": 92,
+  "selected": 1557,
+  "topics": {
+    "sports": 453,
+    "entertainment": 552,
+    "current_affairs": 552
+  },
+  "sources": {
+    "newsonair.gov.in": 880,
+    "www.koimoi.com": 516,
+    "siasat.com": 155,
+    "www.sports247.ng": 6
+  },
+  "duplicates": 6,
+  "failed_requests": 6,
+  "errors": [
+    {
+      "day": "2026-10-06",
+      "publisher": "www.koimoi.com",
+      "topic": "entertainment",
+      "error": "HTTPSConnectionPool(host='www.koimoi.com', port=443): Read timed out. (read timeout=18)"
+    },
+    {
+      "day": "2026-10-14",
+      "publisher": "www.koimoi.com",
+      "topic": "entertainment",
+      "error": "HTTPSConnectionPool(host='www.koimoi.com', port=443): Read timed out. (read timeout=18)"
+    },
+    {
+      "day": "2026-10-15",
+      "publisher": "www.koimoi.com",
+      "topic": "entertainment",
+      "error": "HTTPSConnectionPool(host='www.koimoi.com', port=443): Read timed out. (read timeout=18)"
+    },
+    {
+      "day": "2026-10-20",
+      "publisher": "www.koimoi.com",
+      "topic": "entertainment",
+      "error": "HTTPSConnectionPool(host='www.koimoi.com', port=443): Read timed out. (read timeout=18)"
+    },
+    {
+      "day": "2026-10-23",
+      "publisher": "www.koimoi.com",
+      "topic": "entertainment",
+      "error": "HTTPSConnectionPool(host='www.koimoi.com', port=443): Read timed out. (read timeout=18)"
+    },
+    {
+      "day": "2026-10-26",
+      "publisher": "www.koimoi.com",
+      "topic": "entertainment",
+      "error": "HTTPSConnectionPool(host='www.koimoi.com', port=443): Read timed out. (read timeout=18)"
+    }
+  ],
+  "dates": {
+    "2026-10-01": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:56:43.128799+05:30",
+      "available": 37
+    },
+    "2026-10-02": {
+      "topics": {
+        "sports": 4,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:56:47.687167+05:30",
+      "available": 36
+    },
+    "2026-10-03": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:56:44.767688+05:30",
+      "available": 39
+    },
+    "2026-10-04": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:56:47.038239+05:30",
+      "available": 39
+    },
+    "2026-10-05": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:57:03.086482+05:30",
+      "available": 38
+    },
+    "2026-10-06": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:57:06.990609+05:30",
+      "available": 36
+    },
+    "2026-10-07": {
+      "topics": {
+        "sports": 4,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:57:07.418058+05:30",
+      "available": 36
+    },
+    "2026-10-08": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:57:07.884172+05:30",
+      "available": 38
+    },
+    "2026-10-09": {
+      "topics": {
+        "sports": 1,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:57:22.715388+05:30",
+      "available": 33
+    },
+    "2026-10-10": {
+      "topics": {
+        "sports": 4,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:57:27.190393+05:30",
+      "available": 36
+    },
+    "2026-10-11": {
+      "topics": {
+        "sports": 3,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:57:27.872727+05:30",
+      "available": 35
+    },
+    "2026-10-12": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:57:27.907269+05:30",
+      "available": 39
+    },
+    "2026-10-13": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:57:44.249169+05:30",
+      "available": 37
+    },
+    "2026-10-14": {
+      "topics": {
+        "sports": 3,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:57:53.760321+05:30",
+      "available": 30
+    },
+    "2026-10-15": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:57:51.840392+05:30",
+      "available": 37
+    },
+    "2026-10-16": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:57:47.707507+05:30",
+      "available": 37
+    },
+    "2026-10-17": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:58:03.909974+05:30",
+      "available": 37
+    },
+    "2026-10-18": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:58:09.037741+05:30",
+      "available": 37
+    },
+    "2026-10-19": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:58:11.790524+05:30",
+      "available": 40
+    },
+    "2026-10-20": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:58:16.080340+05:30",
+      "available": 31
+    },
+    "2026-10-21": {
+      "topics": {
+        "sports": 3,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:58:25.165825+05:30",
+      "available": 35
+    },
+    "2026-10-22": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:58:27.909502+05:30",
+      "available": 41
+    },
+    "2026-10-23": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:58:34.459792+05:30",
+      "available": 30
+    },
+    "2026-10-24": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:58:36.015762+05:30",
+      "available": 41
+    },
+    "2026-10-25": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:58:45.131712+05:30",
+      "available": 39
+    },
+    "2026-10-26": {
+      "topics": {
+        "sports": 2,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:58:50.365339+05:30",
+      "available": 29
+    },
+    "2026-10-27": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:58:53.944951+05:30",
+      "available": 38
+    },
+    "2026-10-28": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:58:54.695428+05:30",
+      "available": 37
+    },
+    "2026-10-29": {
+      "topics": {
+        "sports": 4,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:58:56.898609+05:30",
+      "available": 36
+    },
+    "2026-10-30": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:58:59.672559+05:30",
+      "available": 41
+    },
+    "2026-10-31": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:00.948558+05:30",
+      "available": 38
+    },
+    "2026-11-01": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:01.593450+05:30",
+      "available": 41
+    },
+    "2026-11-02": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:03.379624+05:30",
+      "available": 38
+    },
+    "2026-11-03": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:06.870305+05:30",
+      "available": 37
+    },
+    "2026-11-04": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:04.913571+05:30",
+      "available": 38
+    },
+    "2026-11-05": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:05.583120+05:30",
+      "available": 38
+    },
+    "2026-11-06": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:08.343746+05:30",
+      "available": 37
+    },
+    "2026-11-07": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:08.510862+05:30",
+      "available": 37
+    },
+    "2026-11-08": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:09.282244+05:30",
+      "available": 37
+    },
+    "2026-11-09": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:10.645499+05:30",
+      "available": 38
+    },
+    "2026-11-10": {
+      "topics": {
+        "sports": 4,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:11.910422+05:30",
+      "available": 36
+    },
+    "2026-11-11": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:12.861051+05:30",
+      "available": 40
+    },
+    "2026-11-12": {
+      "topics": {
+        "sports": 1,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:13.218325+05:30",
+      "available": 33
+    },
+    "2026-11-13": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:14.646783+05:30",
+      "available": 38
+    },
+    "2026-11-14": {
+      "topics": {
+        "sports": 3,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:15.355147+05:30",
+      "available": 35
+    },
+    "2026-11-15": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:18.034785+05:30",
+      "available": 41
+    },
+    "2026-11-16": {
+      "topics": {
+        "sports": 4,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:17.307066+05:30",
+      "available": 36
+    },
+    "2026-11-17": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:18.665469+05:30",
+      "available": 40
+    },
+    "2026-11-18": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:18.746751+05:30",
+      "available": 37
+    },
+    "2026-11-19": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:20.211225+05:30",
+      "available": 37
+    },
+    "2026-11-20": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:22.132357+05:30",
+      "available": 37
+    },
+    "2026-11-21": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:21.123966+05:30",
+      "available": 37
+    },
+    "2026-11-22": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:21.220592+05:30",
+      "available": 39
+    },
+    "2026-11-23": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:23.724947+05:30",
+      "available": 37
+    },
+    "2026-11-24": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:24.685075+05:30",
+      "available": 38
+    },
+    "2026-11-25": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:24.633794+05:30",
+      "available": 37
+    },
+    "2026-11-26": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:25.930222+05:30",
+      "available": 38
+    },
+    "2026-11-27": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:26.562231+05:30",
+      "available": 37
+    },
+    "2026-11-28": {
+      "topics": {
+        "sports": 3,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:28.292926+05:30",
+      "available": 35
+    },
+    "2026-11-29": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:28.694802+05:30",
+      "available": 39
+    },
+    "2026-11-30": {
+      "topics": {
+        "sports": 3,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:29.566958+05:30",
+      "available": 35
+    },
+    "2026-12-01": {
+      "topics": {
+        "sports": 3,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:32.975701+05:30",
+      "available": 35
+    },
+    "2026-12-02": {
+      "topics": {
+        "sports": 4,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:32.332316+05:30",
+      "available": 36
+    },
+    "2026-12-03": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:31.068014+05:30",
+      "available": 37
+    },
+    "2026-12-04": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:33.117399+05:30",
+      "available": 38
+    },
+    "2026-12-05": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:34.898100+05:30",
+      "available": 41
+    },
+    "2026-12-06": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:35.366647+05:30",
+      "available": 40
+    },
+    "2026-12-07": {
+      "topics": {
+        "sports": 2,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:36.489627+05:30",
+      "available": 34
+    },
+    "2026-12-08": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:36.644838+05:30",
+      "available": 38
+    },
+    "2026-12-09": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:38.493569+05:30",
+      "available": 40
+    },
+    "2026-12-10": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:39.962180+05:30",
+      "available": 42
+    },
+    "2026-12-11": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:39.998379+05:30",
+      "available": 39
+    },
+    "2026-12-12": {
+      "topics": {
+        "sports": 4,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:40.432552+05:30",
+      "available": 36
+    },
+    "2026-12-13": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:40.951543+05:30",
+      "available": 38
+    },
+    "2026-12-14": {
+      "topics": {
+        "sports": 4,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:43.695787+05:30",
+      "available": 36
+    },
+    "2026-12-15": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:42.430776+05:30",
+      "available": 37
+    },
+    "2026-12-16": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:43.263326+05:30",
+      "available": 37
+    },
+    "2026-12-17": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:45.037493+05:30",
+      "available": 38
+    },
+    "2026-12-18": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:45.844520+05:30",
+      "available": 37
+    },
+    "2026-12-19": {
+      "topics": {
+        "sports": 4,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:46.572018+05:30",
+      "available": 36
+    },
+    "2026-12-20": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:47.116788+05:30",
+      "available": 38
+    },
+    "2026-12-21": {
+      "topics": {
+        "entertainment": 6,
+        "current_affairs": 6,
+        "sports": 6
+      },
+      "retrieved": "2026-12-31T15:00:28.350865+05:30",
+      "available": 48
+    },
+    "2026-12-22": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:48.359864+05:30",
+      "available": 37
+    },
+    "2026-12-23": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:50.204998+05:30",
+      "available": 37
+    },
+    "2026-12-24": {
+      "topics": {
+        "sports": 3,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:50.463144+05:30",
+      "available": 35
+    },
+    "2026-12-25": {
+      "topics": {
+        "sports": 4,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:52.091221+05:30",
+      "available": 36
+    },
+    "2026-12-26": {
+      "topics": {
+        "sports": 3,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:51.981729+05:30",
+      "available": 35
+    },
+    "2026-12-27": {
+      "topics": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:55.460759+05:30",
+      "available": 38
+    },
+    "2026-12-28": {
+      "topics": {
+        "sports": 5,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:53.912439+05:30",
+      "available": 37
+    },
+    "2026-12-29": {
+      "topics": {
+        "sports": 3,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:59.095628+05:30",
+      "available": 35
+    },
+    "2026-12-30": {
+      "topics": {
+        "sports": 4,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:56.193025+05:30",
+      "available": 35
+    },
+    "2026-12-31": {
+      "topics": {
+        "sports": 4,
+        "entertainment": 6,
+        "current_affairs": 6
+      },
+      "retrieved": "2026-12-31T14:59:57.529985+05:30",
+      "available": 32
+    }
+  }
+}

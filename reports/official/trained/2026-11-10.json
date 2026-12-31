@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-10",
+  "news_date": "2026-11-10",
+  "grid": [
+    "######C##",
+    "K####WEST",
+    "U##A##L#A",
+    "L##GAME#L",
+    "D##E##B#I",
+    "E##N##R#K",
+    "EARTH#I##",
+    "P##S##T##",
+    "####GOYAL"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "CELEBRITY",
+      "clue": "Johnny Depp Once Caught Christina Applegate\u2019s Eye: The Surprising Story Behind Her ___ Crush",
+      "topic": "entertainment",
+      "source": {
+        "title": "Johnny Depp Once Caught Christina Applegate\u2019s Eye: The Surprising Story Behind Her Celebrity Crush",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1318443",
+        "published_date": "2026-11-10"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "KULDEEP",
+      "clue": "They will be accompanied by ___ Yadav, Anshul Kamboj and Mohammed Siraj.",
+      "topic": "sports",
+      "source": {
+        "title": "Third ODI between India and NZ called off due to rain",
+        "url": "https://www.siasat.com/third-odi-between-india-and-nz-called-off-due-to-rain-3572976/",
+        "published_date": "2026-11-10"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 6,
+      "direction": "across",
+      "answer": "WEST",
+      "clue": "Ti ___ directed the black comedy thriller film; its premiere was held in New York City.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ebenezer First Reactions Out: Critics Praise Johnny Depp\u2019s Comeback As Scrooge, Calling The Film Haunting & Deeply Moving!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1318419",
+        "published_date": "2026-11-10"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "TALIK",
+      "clue": "Khyoda ___ wins gold at Commonwealth Karate Championship in Glasgow",
+      "topic": "sports",
+      "source": {
+        "title": "Khyoda Talik wins gold at Commonwealth Karate Championship in Glasgow",
+        "url": "https://newsonair.gov.in/khyoda-talik-wins-gold-at-commonwealth-karate-championship-in-glasgow/",
+        "published_date": "2026-11-10"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 4,
+      "direction": "down",
+      "answer": "AGENTS",
+      "clue": "On US Foreign ___ Registration Act FARA Filings",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India reiterates stand on Russia-Ukraine conflict",
+        "url": "https://newsonair.gov.in/india-reiterates-stand-on-russia-ukraine-conflict/",
+        "published_date": "2026-11-10"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 4,
+      "direction": "across",
+      "answer": "GAME",
+      "clue": "The Blind ___ OTT Release Date Update",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Blind Game OTT Release Date Update: When & Where To Watch Arjun Rampal & Priyamani\u2019s Thriller Film",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1318405",
+        "published_date": "2026-11-10"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "EARTH",
+      "clue": "Minister of State for ___ Sciences Dr Jitendra Singh calls for accessible science communication",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Minister of State for Earth Sciences Dr Jitendra Singh calls for accessible science communication",
+        "url": "https://newsonair.gov.in/minister-of-state-for-earth-sciences-dr-jitendra-singh-calls-for-accessible-science-communication/",
+        "published_date": "2026-11-10"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 5,
+      "direction": "across",
+      "answer": "GOYAL",
+      "clue": "Piyush ___ says India on track to achieve $1 trillion export target",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Piyush Goyal says India on track to achieve $1 trillion export target",
+        "url": "https://newsonair.gov.in/piyush-goyal-says-india-on-track-to-achieve-1-trillion-export-target/",
+        "published_date": "2026-11-10"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "KULDEEP"
+        },
+        {
+          "word": "7A",
+          "guess": "EARTH"
+        },
+        {
+          "word": "4D",
+          "guess": "TALIK"
+        },
+        {
+          "word": "1D",
+          "guess": "CELEBRITY"
+        },
+        {
+          "word": "8A",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "6A",
+          "guess": "GAME"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "EARTH"
+        },
+        {
+          "word": "4D",
+          "guess": "TALIK"
+        },
+        {
+          "word": "3A",
+          "guess": "WEST"
+        },
+        {
+          "word": "1D",
+          "guess": "CELEBRITY"
+        },
+        {
+          "word": "8A",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "6A",
+          "guess": "GAME"
+        },
+        {
+          "word": "2D",
+          "guess": "CHARLES"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "EARTH"
+        },
+        {
+          "word": "4D",
+          "guess": "TALIK"
+        },
+        {
+          "word": "5D",
+          "guess": "AGENTS"
+        },
+        {
+          "word": "1D",
+          "guess": "CELEBRITY"
+        },
+        {
+          "word": "8A",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "6A",
+          "guess": "GAME"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

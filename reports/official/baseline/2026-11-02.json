@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline/2026-11-02",
+  "news_date": "2026-11-02",
+  "grid": [
+    "PETHURAJ#",
+    "U#######O",
+    "N#M#####D",
+    "JAAYE#K#I",
+    "A#T###I#S",
+    "B#T###M#H",
+    "#THALAIVA",
+    "##E######",
+    "#AWARDING"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "PETHURAJ",
+      "clue": "It also stars Yuvina Parthavi, Raja Prajwal, Nivetha ___, and others.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Aadarsha Kutumbam House No: 47 Box Office Day 3: Lags Behind F3: Fun And Frustration\u2019s Opening Weekend By 26%",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1314993",
+        "published_date": "2026-11-02"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "PUNJAB",
+      "clue": "frustrating Malaysia by 4-2 in the 9th Hero Asian Hockey Championship in Jalandhar, ___, yesterday.",
+      "topic": "sports",
+      "source": {
+        "title": "Asian Hockey Championship: Harmanpreet Singh hat-trick helps India beat Malaysia 4-2",
+        "url": "https://newsonair.gov.in/asian-hockey-championship-harmanpreet-singh-hat-trick-helps-india-beat-malaysia-4-2/",
+        "published_date": "2026-11-02"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "ODISHA",
+      "clue": "___ steps up evacuation and disaster preparedness measures in wake of Cyclone Murasu",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Odisha steps up evacuation and disaster preparedness measures in wake of Cyclone Murasu",
+        "url": "https://newsonair.gov.in/odisha-steps-up-evacuation-and-disaster-preparedness-measures-in-wake-of-cyclone-murasu/",
+        "published_date": "2026-11-02"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 3,
+      "direction": "down",
+      "answer": "MATTHEW",
+      "clue": "___ Perry\u2019s Friends Wedding Scene Became A Painful Memory For His Family",
+      "topic": "entertainment",
+      "source": {
+        "title": "Matthew Perry\u2019s Friends Wedding Scene Became A Painful Memory For His Family",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1315864",
+        "published_date": "2026-11-02"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "JAAYE",
+      "clue": "King\u2019s first song, Tu Mil ___, has been unveiled, and it has stormed the internet.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: Can Shah Rukh Khan Create History By Delivering His Third 500 Crore Net Grosser With King?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1315887",
+        "published_date": "2026-11-02"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 7,
+      "direction": "down",
+      "answer": "KIMI",
+      "clue": "\u2060Italian ___ Antonelli becomes Formula One\u2019s youngest world champion \u2060at 20 years",
+      "topic": "sports",
+      "source": {
+        "title": "\u2060Italian Kimi Antonelli becomes Formula One\u2019s youngest world champion \u2060at 20 years",
+        "url": "https://newsonair.gov.in/%e2%81%a0italian-kimi-antonelli-becomes-formula-ones-youngest-world-champion-%e2%81%a0at-20-years/",
+        "published_date": "2026-11-02"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 2,
+      "direction": "across",
+      "answer": "THALAIVA",
+      "clue": "the film has helped ___ score a massive cumulative collection in the post-COVID era",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: Rajinikanth Needs Less Than 30 Crore To Beat Prabhas\u2019 Post-COVID Worldwide Total",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1315961",
+        "published_date": "2026-11-02"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "AWARDING",
+      "clue": "Addressing the Recognition of Excellence \u2013 Certificate ___ Ceremony in New Delhi today",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Need to impart specialised training to skilled youth, including foreign language courses: Secretary, MSDE",
+        "url": "https://newsonair.gov.in/need-to-impart-specialised-training-to-skilled-youth-including-foreign-language-courses-secretary-msde/",
+        "published_date": "2026-11-02"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PUNJAB"
+        },
+        {
+          "word": "5D",
+          "guess": "KIMI"
+        },
+        {
+          "word": "2D",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "3D",
+          "guess": "MATTHEW"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "JAAYE"
+        },
+        {
+          "word": "6A",
+          "guess": "THALAIVA"
+        },
+        {
+          "word": "5D",
+          "guess": "KIMI"
+        },
+        {
+          "word": "1A",
+          "guess": "PETHURAJ"
+        },
+        {
+          "word": "2D",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "3D",
+          "guess": "MATTHEW"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "AWARDING"
+        },
+        {
+          "word": "5D",
+          "guess": "KIMI"
+        },
+        {
+          "word": "2D",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "3D",
+          "guess": "MATTHEW"
+        },
+        {
+          "word": "1A",
+          "guess": "SERVICES"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

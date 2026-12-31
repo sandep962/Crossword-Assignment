@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "baseline/2026-10-22",
+  "news_date": "2026-10-22",
+  "grid": [
+    "C########",
+    "H#SCIENCE",
+    "A##I#####",
+    "L#FRENCH#",
+    "A##C####M",
+    "M#SUVARNA",
+    "E##L####T",
+    "TINA####T",
+    "###ROAD##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "CHALAMET",
+      "clue": "The Timothee ___ starrer shattered first-day booking records at BFI IMAX",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dune 3 Box Office: Beats Christopher Nolan\u2019s The Odyssey To Set A New Pre-Sales Record At BFI IMAX!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1313550",
+        "published_date": "2026-10-22"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 3,
+      "direction": "across",
+      "answer": "SCIENCE",
+      "clue": "IITM Pravartak is a technology innovation hub funded by India\u2019s Department of ___ and Technology.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "IIT Madras Pravartak signs MoU with Sri Lanka\u2019s Dialog Axiata to support research and innovation",
+        "url": "https://newsonair.gov.in/iit-madras-pravartak-signs-mou-with-sri-lankas-dialog-axiata-to-support-research-and-innovation/",
+        "published_date": "2026-10-22"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 4,
+      "direction": "down",
+      "answer": "CIRCULAR",
+      "clue": "Addressing the ___ Economy Conference in New Delhi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Environment Minister says India has introduced sector-specific rules for nine waste streams",
+        "url": "https://newsonair.gov.in/environment-minister-says-india-has-introduced-sector-specific-rules-for-nine-waste-streams/",
+        "published_date": "2026-10-22"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "FRENCH",
+      "clue": "P V Sindhu Battles Past Thailand\u2019s Supanida Katethong to Advance at ___ Open",
+      "topic": "sports",
+      "source": {
+        "title": "P V Sindhu Battles Past Thailand\u2019s Supanida Katethong to Advance at French Open",
+        "url": "https://newsonair.gov.in/p-v-sindhu-battles-past-thailands-supanida-katethong-to-advance-at-french-open/",
+        "published_date": "2026-10-22"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 5,
+      "col": 9,
+      "direction": "down",
+      "answer": "MATT",
+      "clue": "The film follows rising movie star ___ Hagen",
+      "topic": "entertainment",
+      "source": {
+        "title": "Clayface North America Box Office: Here\u2019s How Much DC\u2019s R-Rated Horror Must Earn To Break Into The Top 10",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1313557",
+        "published_date": "2026-10-22"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 3,
+      "direction": "across",
+      "answer": "SUVARNA",
+      "clue": "Asian Para Games: ___ Raj Clinches Gold, Swati Chaudhary Wins Silver for India",
+      "topic": "sports",
+      "source": {
+        "title": "Asian Para Games: Suvarna Raj Clinches Gold, Swati Chaudhary Wins Silver for India",
+        "url": "https://newsonair.gov.in/asian-para-games-suvarna-raj-clinches-gold-swati-chaudhary-wins-silver-for-india/",
+        "published_date": "2026-10-22"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 1,
+      "direction": "across",
+      "answer": "TINA",
+      "clue": "The core team comprises two police officers, ___ and Justin",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eyes: 5 Reasons This SonyLIV Malayalam Thriller Is Worth Watching",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1313566",
+        "published_date": "2026-10-22"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 4,
+      "direction": "across",
+      "answer": "ROAD",
+      "clue": "___ Ministry proposes mandatory emergency braking systems for all new car models from October 2030",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Road Ministry proposes mandatory emergency braking systems for all new car models from October 2030",
+        "url": "https://newsonair.gov.in/road-ministry-proposes-mandatory-emergency-braking-systems-for-all-new-car-models-from-october-2030/",
+        "published_date": "2026-10-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SUVARNA"
+        },
+        {
+          "word": "8A",
+          "guess": "ROAD"
+        },
+        {
+          "word": "4A",
+          "guess": "FRENCH"
+        },
+        {
+          "word": "7A",
+          "guess": "DEVI"
+        },
+        {
+          "word": "2A",
+          "guess": "EFFORTS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 3,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CHALAMET"
+        },
+        {
+          "word": "7A",
+          "guess": "TINA"
+        },
+        {
+          "word": "6A",
+          "guess": "SUVARNA"
+        },
+        {
+          "word": "8A",
+          "guess": "ROAD"
+        },
+        {
+          "word": "5D",
+          "guess": "MATT"
+        },
+        {
+          "word": "4A",
+          "guess": "FRENCH"
+        },
+        {
+          "word": "2A",
+          "guess": "PASSION"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "SCIENCE"
+        },
+        {
+          "word": "6A",
+          "guess": "SUVARNA"
+        },
+        {
+          "word": "3D",
+          "guess": "CIRCULAR"
+        },
+        {
+          "word": "8A",
+          "guess": "ROAD"
+        },
+        {
+          "word": "4A",
+          "guess": "FRENCH"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

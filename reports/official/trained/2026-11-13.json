@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-13",
+  "news_date": "2026-11-13",
+  "grid": [
+    "#########",
+    "##CORPS#H",
+    "Z####A##O",
+    "E#GLENN#C",
+    "A#A##K##K",
+    "L#U#VANDE",
+    "A#R##J##Y",
+    "N#A######",
+    "DAVID####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 2,
+      "col": 3,
+      "direction": "across",
+      "answer": "CORPS",
+      "clue": "Iran\u2019s Islamic Revolutionary Guard ___ (IRGC) claimed that its forces targeted and \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Washington\u00a0 refutes Tehran\u2019s claim of destroying US early-warning radar system in Bahrain",
+        "url": "https://newsonair.gov.in/washington-refutes-tehrans-claim-of-destroying-us-early-warning-radar-system-in-bahrain/",
+        "published_date": "2026-11-13"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 6,
+      "direction": "down",
+      "answer": "PANKAJ",
+      "clue": "___ Tripathi Dares To Fall In Love With His Househelp In A Spineless Film Ft.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Parivarik ManuRanjan Movie Review: Pankaj Tripathi Dares To Fall In Love With His Househelp In A Spineless Film Ft. Aditi Rao Hydari!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1318308",
+        "published_date": "2026-11-13"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "HOCKEY",
+      "clue": "___ player Lalremsiami Hmar becomes first sportperson from Mizoram to receive Arjuna award",
+      "topic": "sports",
+      "source": {
+        "title": "Hockey player Lalremsiami Hmar becomes first sportperson from Mizoram to receive Arjuna award",
+        "url": "https://newsonair.gov.in/hockey-player-lalremsiami-hmar-becomes-first-sportperson-from-mizoram-to-receive-arjuna-award/",
+        "published_date": "2026-11-13"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 1,
+      "direction": "down",
+      "answer": "ZEALAND",
+      "clue": "New ___ crush India by 244 runs, keep series-levelling hopes alive",
+      "topic": "sports",
+      "source": {
+        "title": "New Zealand crush India by 244 runs, keep series-levelling hopes alive",
+        "url": "https://www.siasat.com/new-zealand-crush-india-by-244-runs-keep-series-levelling-hopes-alive-3576395/",
+        "published_date": "2026-11-13"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "GLENN",
+      "clue": "Jesse Plemons, Ralph Fiennes, ___ Close",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Hunger Games: Sunrise On The Reaping Box Office: Lionsgate\u2019s Most Expensive Film Ever \u2013 Here\u2019s Its Massive Break-Even Target!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1319328",
+        "published_date": "2026-11-13"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 3,
+      "direction": "down",
+      "answer": "GAURAV",
+      "clue": "Nepal: Janjatiya ___ Diwas celebrated in Kathmandu",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nepal: Janjatiya Gaurav Diwas celebrated in Kathmandu",
+        "url": "https://newsonair.gov.in/nepal-janjatiya-gaurav-diwas-celebrated-in-kathmandu/",
+        "published_date": "2026-11-13"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 5,
+      "direction": "across",
+      "answer": "VANDE",
+      "clue": "PM Modi flags off Bengaluru-Mangaluru-Madgaon ___ Bharat Express",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi flags off Bengaluru-Mangaluru-Madgaon Vande Bharat Express",
+        "url": "https://newsonair.gov.in/pm-modi-to-flag-off-the-bengaluru-mangaluru-madgaon-vande-bharat-express-from-bengaluru-today/",
+        "published_date": "2026-11-13"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "DAVID",
+      "clue": "Based on a subsequent response from ___ Warner, that\u2019s unlikely.",
+      "topic": "sports",
+      "source": {
+        "title": "\u2018Complete nonsense\u2019: Cummins denies role in Sandpapergate plot",
+        "url": "https://www.siasat.com/complete-nonsense-cummins-denies-role-in-sandpapergate-plot-3576068/",
+        "published_date": "2026-11-13"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "DAVID"
+        },
+        {
+          "word": "6A",
+          "guess": "VANDE"
+        },
+        {
+          "word": "3D",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "5D",
+          "guess": "GAURAV"
+        },
+        {
+          "word": "4D",
+          "guess": "ZEALAND"
+        },
+        {
+          "word": "2D",
+          "guess": "PANKAJ"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "VANDE"
+        },
+        {
+          "word": "3D",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "5D",
+          "guess": "GAURAV"
+        },
+        {
+          "word": "4D",
+          "guess": "ZEALAND"
+        },
+        {
+          "word": "2D",
+          "guess": "PANKAJ"
+        },
+        {
+          "word": "5A",
+          "guess": "GLENN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CORPS"
+        },
+        {
+          "word": "6A",
+          "guess": "VANDE"
+        },
+        {
+          "word": "3D",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "5D",
+          "guess": "GAURAV"
+        },
+        {
+          "word": "2D",
+          "guess": "PANKAJ"
+        },
+        {
+          "word": "4D",
+          "guess": "ZEALAND"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-10",
+  "news_date": "2026-12-10",
+  "grid": [
+    "########J",
+    "####KHELO",
+    "##S#H###I",
+    "#VIJAY##N",
+    "##N#N###T",
+    "##G##T###",
+    "#WHEDON##",
+    "#####U###",
+    "NIAGARA##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "JOINT",
+      "clue": "India and Kenya co-chair 5th ___ Defence Cooperation Committee Meeting in New Delhi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India and Kenya co-chair 5th Joint Defence Cooperation Committee Meeting in New Delhi",
+        "url": "https://newsonair.gov.in/india-and-kenya-co-chair-5th-joint-defence-cooperation-committee-meeting-in-new-delhi/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 5,
+      "direction": "across",
+      "answer": "KHELO",
+      "clue": "Sports Minister Mansukh Mandaviya and Telangana CM to inaugurate ___ India Youth Games in Hyderabad tomorrow",
+      "topic": "sports",
+      "source": {
+        "title": "Sports Minister Mansukh Mandaviya and Telangana CM to inaugurate Khelo India Youth Games in Hyderabad tomorrow",
+        "url": "https://newsonair.gov.in/sports-minister-mansukh-mandaviya-and-telangana-cm-to-inaugurate-khelo-india-youth-games-tomorrow/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 5,
+      "direction": "down",
+      "answer": "KHAN",
+      "clue": "Exclusive: Bollywood 2027 Astrology Forecast: What Shah Rukh ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Exclusive: Bollywood 2027 Astrology Forecast: What Shah Rukh Khan, Ranbir Kapoor, Alia Bhatt & More Can Expect",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1325185",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 3,
+      "direction": "down",
+      "answer": "SINGH",
+      "clue": "NRAI Secretary General Pawankumar ___ received the honour on behalf of the \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "NRAI named Sports Federation of Year at CII Sports Business Awards 2026-27",
+        "url": "https://newsonair.gov.in/nrai-named-sports-federation-of-year-at-cii-sports-business-awards-2026-27/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "VIJAY",
+      "clue": "with Bhawna and ___ Sundi winning two gold medals each.",
+      "topic": "sports",
+      "source": {
+        "title": "India win five gold and two silver medals at Fazza Dubai Para Archery World Series",
+        "url": "https://newsonair.gov.in/india-win-five-gold-and-two-silver-medals-at-fazza-dubai-para-archery-world-series/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 6,
+      "col": 6,
+      "direction": "down",
+      "answer": "TOUR",
+      "clue": "3 Anders Antonsen to enter BWF World ___ Finals semifinals",
+      "topic": "sports",
+      "source": {
+        "title": "Lakshya Sen defeats world No. 3 Anders Antonsen to enter BWF World Tour Finals semifinals",
+        "url": "https://newsonair.gov.in/lakshya-sen-defeats-world-no-3-anders-antonsen-to-enter-bwf-world-tour-finals-semifinals/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 2,
+      "direction": "across",
+      "answer": "WHEDON",
+      "clue": "Directed by Joss ___ , it delivered one of the most ambitious \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Avengers Box Office: Revisiting Marvel\u2019s First $1B \u00a0Blockbuster As It Earns A Place In The National Film Registry",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1326783",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "NIAGARA",
+      "clue": "___ Falls to be lit up in tricolour in honour of PM Modi\u2019s visit to Canada",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Niagara Falls to be lit up in tricolour in honour of PM Modi\u2019s visit to Canada",
+        "url": "https://newsonair.gov.in/pm-narendra-modi-to-address-indian-diaspora-in-toronto-during-canada-visit/",
+        "published_date": "2026-12-10"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "JOINT"
+        },
+        {
+          "word": "2A",
+          "guess": "KHELO"
+        },
+        {
+          "word": "4A",
+          "guess": "VIJAY"
+        },
+        {
+          "word": "5D",
+          "guess": "TOUR"
+        },
+        {
+          "word": "2D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "7A",
+          "guess": "NIAGARA"
+        },
+        {
+          "word": "6A",
+          "guess": "WEAPON"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "JOINT"
+        },
+        {
+          "word": "2A",
+          "guess": "KHELO"
+        },
+        {
+          "word": "5D",
+          "guess": "TOUR"
+        },
+        {
+          "word": "6A",
+          "guess": "WHEDON"
+        },
+        {
+          "word": "2D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "7A",
+          "guess": "NIAGARA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "KHELO"
+        },
+        {
+          "word": "1D",
+          "guess": "JOINT"
+        },
+        {
+          "word": "3D",
+          "guess": "SINGH"
+        },
+        {
+          "word": "5D",
+          "guess": "TOUR"
+        },
+        {
+          "word": "2D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "7A",
+          "guess": "NIAGARA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

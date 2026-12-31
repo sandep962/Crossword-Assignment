@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-14",
+  "news_date": "2026-12-14",
+  "grid": [
+    "#K#KIDMAN",
+    "#H####O##",
+    "#A####D##",
+    "#NEPALI#Y",
+    "###O####O",
+    "WESTERN#U",
+    "###T####T",
+    "###SANATH",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "answer": "KHAN",
+      "clue": "K3G At 25: Karan Johar Unveils Special Experience At Madame Tussauds London, Featuring Shah Rukh ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "K3G At 25: Karan Johar Unveils Special Experience At Madame Tussauds London, Featuring Shah Rukh Khan, Amitabh Bachchan & Others",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1328054",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 4,
+      "direction": "across",
+      "answer": "KIDMAN",
+      "clue": "starring Zoe Salda\u00f1a and Nicole ___, is now climbing Netflix\u2019s streaming charts.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Taylor Sheridan\u2019s 3-Season Spy Thriller Is A Netflix Fav \u2013 But It\u2019s Bad News For Native Viewers!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1328020",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "MODI",
+      "clue": "PM ___ to arrive in Brussels on final leg of four-nation tour",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi to arrive in Brussels on final leg of four-nation tour",
+        "url": "https://newsonair.gov.in/pm-modi-to-arrive-in-brussels-on-final-leg-of-four-nation-tour/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "NEPALI",
+      "clue": "The discussions also covered market access for ___ products in India",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian Ambassador Sudhakar Dalela meets Nepal Chamber of Commerce delegation to discuss bilateral trade",
+        "url": "https://newsonair.gov.in/indian-ambassador-sudhakar-dalela-meets-nepal-chamber-of-commerce-delegation-to-discuss-bilateral-trade/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 4,
+      "direction": "down",
+      "answer": "POTTS",
+      "clue": "Annie ___\u2019 Comments Reopen The Debate",
+      "topic": "entertainment",
+      "source": {
+        "title": "Did Young Sheldon Sacrifice Its Own Ending For The Big Bang Theory Nostalgia? Annie Potts\u2019 Comments Reopen The Debate",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1328042",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "answer": "YOUTH",
+      "clue": "Maharashtra retains top spot at Khelo India ___ Games",
+      "topic": "sports",
+      "source": {
+        "title": "Maharashtra retains top spot at Khelo India Youth Games",
+        "url": "https://newsonair.gov.in/maharashtra-retains-top-spot-at-khelo-india-youth-games/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 1,
+      "direction": "across",
+      "answer": "WESTERN",
+      "clue": "___ Air Command launches Vayu Vidwata 2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Western Air Command launches Vayu Vidwata 2026",
+        "url": "https://newsonair.gov.in/western-air-command-launches-vayu-vidwata-2026/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 4,
+      "direction": "across",
+      "answer": "SANATH",
+      "clue": "He, along with the captain Arjuna Ranatunga, senior players Aravinda De Silva and ___ Jayasuriya",
+      "topic": "sports",
+      "source": {
+        "title": "Thirty years ago, Sri Lanka power hitters reshaped ODI batting",
+        "url": "https://www.siasat.com/30-yrs-ago-sri-lanka-power-hitters-reshaped-odi-batting-3601156/",
+        "published_date": "2026-12-14"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SANATH"
+        },
+        {
+          "word": "6D",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "1D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "7A",
+          "guess": "WESTERN"
+        },
+        {
+          "word": "3D",
+          "guess": "MODI"
+        },
+        {
+          "word": "5D",
+          "guess": "POTTS"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "KIDMAN"
+        },
+        {
+          "word": "3D",
+          "guess": "MODI"
+        },
+        {
+          "word": "1D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "7A",
+          "guess": "WESTERN"
+        },
+        {
+          "word": "6D",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "5D",
+          "guess": "POTTS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "NEPALI"
+        },
+        {
+          "word": "3D",
+          "guess": "MODI"
+        },
+        {
+          "word": "1D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "7A",
+          "guess": "WESTERN"
+        },
+        {
+          "word": "6D",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "5D",
+          "guess": "POTTS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

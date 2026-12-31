@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-19",
+  "news_date": "2026-11-19",
+  "grid": [
+    "######R##",
+    "######E#H",
+    "##S###M#A",
+    "SAHU#MODI",
+    "##A###T#N",
+    "##HOCKEY#",
+    "#####O###",
+    "PAIRINGS#",
+    "#####G###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "REMOTE",
+      "clue": "Digital Economy and ___ Work Applications.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Union Minister Pralhad Joshi holds bilateral discussion on AI and education cooperation  with UAE Minister",
+        "url": "https://newsonair.gov.in/union-minister-pralhad-joshi-holds-bilateral-discussion-on-ai-and-education-cooperation-with-uae-minister/",
+        "published_date": "2026-11-19"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "HAIN",
+      "clue": "Hum Saath-Saath ___ is about the bond of siblings and the responsibilities that come with it",
+      "topic": "entertainment",
+      "source": {
+        "title": "As Yeh Prem Mol Liya Is Ready To Arrive In Theaters \u2013 Here\u2019s What Makes A Sooraj Barjatya Film A Sooraj Barjatya Film?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1318372",
+        "published_date": "2026-11-19"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 3,
+      "direction": "down",
+      "answer": "SHAH",
+      "clue": "\u2026 enable police stations to work under unified anti-terror strategy: HM Amit ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Govt developing integrated system to enable police stations to work under unified anti-terror strategy: HM Amit Shah",
+        "url": "https://newsonair.gov.in/hm-amit-shah-inaugurates-6th-anti-terror-conference-in-new-delhi/",
+        "published_date": "2026-11-19"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "SAHU",
+      "clue": "Khan Mumtaz, captain Salima Tete, Pooja ___ and Lalremsiami scored one goal each for India.",
+      "topic": "sports",
+      "source": {
+        "title": "Women\u2019s hockey: India defeat Malaysia 4-1",
+        "url": "https://newsonair.gov.in/womens-hockey-india-defeat-malaysia-4-1/",
+        "published_date": "2026-11-19"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 6,
+      "direction": "across",
+      "answer": "MODI",
+      "clue": "PM ___ calls upon Indian industries to seize new opportunities arising from country\u2019s growth story",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi calls upon Indian industries to seize new opportunities arising from country\u2019s growth story",
+        "url": "https://newsonair.gov.in/pm-modi-to-inaugurate-ficcis-annual-general-meeting-and-convention-in-new-delhi/",
+        "published_date": "2026-11-19"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 3,
+      "direction": "across",
+      "answer": "HOCKEY",
+      "clue": "___: Indian men register 3-2 victory over NZ",
+      "topic": "sports",
+      "source": {
+        "title": "Hockey: Indian men register 3-2 victory over NZ",
+        "url": "https://newsonair.gov.in/hockey-indian-men-register-3-2-victory-over-nz/",
+        "published_date": "2026-11-19"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 6,
+      "col": 6,
+      "direction": "down",
+      "answer": "KONG",
+      "clue": "India defeat Malaysia to enter quarterfinals of Hong ___ Open badminton tournament",
+      "topic": "sports",
+      "source": {
+        "title": "India defeat Malaysia to enter quarterfinals of Hong Kong Open badminton tournament",
+        "url": "https://newsonair.gov.in/india-defeat-malaysia-to-enter-quarterfinals-of-hong-kong-open-badminton-tournament/",
+        "published_date": "2026-11-19"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 1,
+      "direction": "across",
+      "answer": "PAIRINGS",
+      "clue": "Avengers Doomsday: From Loki-Mystique To Yelena-Gambit \u2013 3 Best & Worst Superhero ___ From MCU [Opinion]",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday: From Loki-Mystique To Yelena-Gambit \u2013 3 Best & Worst Superhero Pairings From MCU [Opinion]",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1320979",
+        "published_date": "2026-11-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "SAHU"
+        },
+        {
+          "word": "7D",
+          "guess": "KONG"
+        },
+        {
+          "word": "8A",
+          "guess": "PAIRINGS"
+        },
+        {
+          "word": "5A",
+          "guess": "MODI"
+        },
+        {
+          "word": "3D",
+          "guess": "SHAH"
+        },
+        {
+          "word": "6A",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "KONG"
+        },
+        {
+          "word": "8A",
+          "guess": "PAIRINGS"
+        },
+        {
+          "word": "2D",
+          "guess": "HAIN"
+        },
+        {
+          "word": "5A",
+          "guess": "MODI"
+        },
+        {
+          "word": "6A",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "3D",
+          "guess": "SHAH"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "KONG"
+        },
+        {
+          "word": "8A",
+          "guess": "PAIRINGS"
+        },
+        {
+          "word": "5A",
+          "guess": "MODI"
+        },
+        {
+          "word": "6A",
+          "guess": "HOCKEY"
+        },
+        {
+          "word": "3D",
+          "guess": "SHAH"
+        },
+        {
+          "word": "1D",
+          "guess": "REMOTE"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-28",
+  "news_date": "2026-10-28",
+  "grid": [
+    "DICKENS#K",
+    "####L#P#A",
+    "####E#A#B",
+    "####CHINA",
+    "####T#N#D",
+    "##ASIA##D",
+    "####O###I",
+    "ISHAN####",
+    "####SARA#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "DICKENS",
+      "clue": "When To Watch Johnny Depp\u2019s Reimagining Of Charles ___ A Christmas Carol In Theaters",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ebenezer Release Date Update: When To Watch Johnny Depp\u2019s Reimagining Of Charles Dickens A Christmas Carol In Theaters",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1314759",
+        "published_date": "2026-10-28"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "ELECTIONS",
+      "clue": "According to Israeli media reports, citing the Central ___ Committee",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Israel: Early trends show Netanyahu\u2019s bloc remains short of a parliamentary majority",
+        "url": "https://newsonair.gov.in/pm-benjamin-netanyahus-likud-bloc-leads-on-56-out-of-120-seats-in-early-parliamentary-israeli-election-results/",
+        "published_date": "2026-10-28"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "SPAIN",
+      "clue": "___ train collision: Death toll rises to 68, cause of accident yet to be ascertained",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Spain train collision: Death toll rises to 68, cause of accident yet to be ascertained",
+        "url": "https://newsonair.gov.in/spain-10-dead-in-train-collision-cause-of-accident-yet-to-be-ascertained/",
+        "published_date": "2026-10-28"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "KABADDI",
+      "clue": "India storm into semifinals of Commonwealth ___ Championship with 48-20 win over Tanzania in Ahmedabad",
+      "topic": "sports",
+      "source": {
+        "title": "India storm into semifinals of Commonwealth Kabaddi Championship with 48-20 win over Tanzania in Ahmedabad",
+        "url": "https://newsonair.gov.in/india-storm-into-semifinals-of-commonwealth-kabaddi-championship-with-48-20-win-over-tanzania-in-ahmedabad/",
+        "published_date": "2026-10-28"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 5,
+      "direction": "across",
+      "answer": "CHINA",
+      "clue": "Earlier, in the first two matches played during the day, Malaysia beat ___ by 5-4",
+      "topic": "sports",
+      "source": {
+        "title": "India wins over Bangladesh with 13-0 in Asian Champions Trophy 2026",
+        "url": "https://newsonair.gov.in/india-wins-over-bangladesh-with-13-0-in-asian-champions-trophy-2026/",
+        "published_date": "2026-10-28"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 3,
+      "direction": "across",
+      "answer": "ASIA",
+      "clue": "22 Indian nationals, including 14 seafarers killed in West ___ conflict so far: MEA",
+      "topic": "current_affairs",
+      "source": {
+        "title": "22 Indian nationals, including 14 seafarers killed in West Asia conflict so far: MEA",
+        "url": "https://newsonair.gov.in/eam-s-jaishankar-to-attend-g20-fms-meeting-this-week-mea/",
+        "published_date": "2026-10-28"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 1,
+      "direction": "across",
+      "answer": "ISHAN",
+      "clue": "Indian opener Abhishek dethrones compatriot ___ to claim top spot in ICC Men\u2019s T20I batting rankings",
+      "topic": "sports",
+      "source": {
+        "title": "Indian opener Abhishek dethrones compatriot Ishan to claim top spot in ICC Men\u2019s T20I batting rankings",
+        "url": "https://newsonair.gov.in/indian-opener-abhishek-dethrones-compatriot-ishan-to-claim-top-spot-in-icc-mens-t20i-batting-rankings/",
+        "published_date": "2026-10-28"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 5,
+      "direction": "across",
+      "answer": "SARA",
+      "clue": "starring Ayushmann Khurrana in the leading role alongside ___ Ali Khan .",
+      "topic": "entertainment",
+      "source": {
+        "title": "Udta Teer: New Song \u2018Jai Hind\u2019 Celebrates National Pride, Adds A Patriotic Note To Ayushmann Khurrana\u2019s Film",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1314747",
+        "published_date": "2026-10-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "KABADDI"
+        },
+        {
+          "word": "1A",
+          "guess": "DICKENS"
+        },
+        {
+          "word": "7A",
+          "guess": "ISHAN"
+        },
+        {
+          "word": "6A",
+          "guess": "ASIA"
+        },
+        {
+          "word": "5A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "3D",
+          "guess": "SPAIN"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "KABADDI"
+        },
+        {
+          "word": "7A",
+          "guess": "ISHAN"
+        },
+        {
+          "word": "6A",
+          "guess": "ASIA"
+        },
+        {
+          "word": "1A",
+          "guess": "DICKENS"
+        },
+        {
+          "word": "8A",
+          "guess": "SARA"
+        },
+        {
+          "word": "3D",
+          "guess": "SPAIN"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "KABADDI"
+        },
+        {
+          "word": "7A",
+          "guess": "ISHAN"
+        },
+        {
+          "word": "1A",
+          "guess": "DICKENS"
+        },
+        {
+          "word": "6A",
+          "guess": "ASIA"
+        },
+        {
+          "word": "2D",
+          "guess": "ELECTIONS"
+        },
+        {
+          "word": "3D",
+          "guess": "SPAIN"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

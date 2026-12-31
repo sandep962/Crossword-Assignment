@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-18",
+  "news_date": "2026-10-18",
+  "grid": [
+    "P########",
+    "A##PUJA##",
+    "L##O#####",
+    "ATHLETICS",
+    "M##I####Q",
+    "###C#P##U",
+    "##PENAL#A",
+    "#####R##S",
+    "#PATHAK#H"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "PALAM",
+      "clue": "IAF airlifts critically-ill civilian from Leh to ___, displaying operational readiness",
+      "topic": "current_affairs",
+      "source": {
+        "title": "IAF airlifts critically-ill civilian from Leh to Palam, displaying operational readiness",
+        "url": "https://newsonair.gov.in/iaf-airlifts-critically-ill-civilian-from-leh-to-palam-displaying-operational-readiness/",
+        "published_date": "2026-10-18"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 4,
+      "direction": "across",
+      "answer": "PUJA",
+      "clue": "Durga ___ celebrations on across the country with colourful illuminations, beautifully decorated pandals",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Durga Puja celebrations on across the country with colourful illuminations, beautifully decorated pandals",
+        "url": "https://newsonair.gov.in/durga-puja-celebrations-across-the-country-with-colourful-illuminations-beautifully-decorated-pandals/",
+        "published_date": "2026-10-18"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 4,
+      "direction": "down",
+      "answer": "POLICE",
+      "clue": "France: ___ arrest 1,800 people after violent clashes during demonstration against rising living cost",
+      "topic": "current_affairs",
+      "source": {
+        "title": "France: Police arrest 1,800 people after violent clashes during demonstration against rising living cost",
+        "url": "https://newsonair.gov.in/france-police-arrest-1800-people-after-violent-clashes-during-demonstration-against-rising-living-cost/",
+        "published_date": "2026-10-18"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "ATHLETICS",
+      "clue": "Raja Subramani and World ___ Vice President Adille Sumariwalla attended the event.",
+      "topic": "sports",
+      "source": {
+        "title": "Kenya\u2019s Charles Matata breaks course record to win men\u2019s elite race at Vedanta Delhi Half Marathon",
+        "url": "https://newsonair.gov.in/kenyas-charles-matata-breaks-course-record-to-win-mens-elite-race-at-vedanta-delhi-half-marathon/",
+        "published_date": "2026-10-18"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "answer": "SQUASH",
+      "clue": "___: Second-seeded Lokesh Subramani wins boys\u2019 U-17 title",
+      "topic": "sports",
+      "source": {
+        "title": "Squash: Second-seeded Lokesh Subramani wins boys\u2019 U-17 title",
+        "url": "https://newsonair.gov.in/squash-second-seeded-lokesh-subramani-wins-boys-u-17-title/",
+        "published_date": "2026-10-18"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 6,
+      "col": 6,
+      "direction": "down",
+      "answer": "PARA",
+      "clue": "Asian ___ Games begin in Japan",
+      "topic": "sports",
+      "source": {
+        "title": "Asian Para Games begin in Japan; Over 150 athletes from India to aim for over 100 medals",
+        "url": "https://newsonair.gov.in/asian-para-games-2026-to-begin-in-japan/",
+        "published_date": "2026-10-18"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 3,
+      "direction": "across",
+      "answer": "PENAL",
+      "clue": "The charges invoke several provisions of Bangladesh\u2019s ___ Code and the Prevention of Corruption Act.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bangladesh: Charge sheet filed against daughter of Sheikh Hasina for submitting false information",
+        "url": "https://newsonair.gov.in/bangladesh-charge-sheet-filed-against-daughter-of-sheikh-hasina-for-submitting-false-information/",
+        "published_date": "2026-10-18"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "PATHAK",
+      "clue": "Abhishek ___ All Set To Create History!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: Drishyam 3 Is Less Than 20 Crore Away From Axing Highest-Grossing Film Of Sanjay Leela Bhansali Worldwide!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1312784",
+        "published_date": "2026-10-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "ATHLETICS"
+        },
+        {
+          "word": "1D",
+          "guess": "PALAM"
+        },
+        {
+          "word": "2D",
+          "guess": "POLICE"
+        },
+        {
+          "word": "2A",
+          "guess": "PUJA"
+        },
+        {
+          "word": "4D",
+          "guess": "SQUASH"
+        },
+        {
+          "word": "5D",
+          "guess": "PARA"
+        },
+        {
+          "word": "6A",
+          "guess": "SELAH"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PALAM"
+        },
+        {
+          "word": "2A",
+          "guess": "PUJA"
+        },
+        {
+          "word": "2D",
+          "guess": "POLICE"
+        },
+        {
+          "word": "4D",
+          "guess": "SQUASH"
+        },
+        {
+          "word": "7A",
+          "guess": "PATHAK"
+        },
+        {
+          "word": "5D",
+          "guess": "PARA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "PENAL"
+        },
+        {
+          "word": "1D",
+          "guess": "PALAM"
+        },
+        {
+          "word": "2D",
+          "guess": "POLICE"
+        },
+        {
+          "word": "2A",
+          "guess": "PUJA"
+        },
+        {
+          "word": "4D",
+          "guess": "SQUASH"
+        },
+        {
+          "word": "5D",
+          "guess": "PARA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-11-24",
+  "news_date": "2026-11-24",
+  "grid": [
+    "######T##",
+    "GURDWARA#",
+    "H##E##O##",
+    "A#OLYMPIC",
+    "L##H##H##",
+    "I#VIJAY##",
+    "B###A####",
+    "A###K####",
+    "FLORENCE#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "TROPHY",
+      "clue": "India thrash China 6-2 in Women\u2019s Asian Champions ___",
+      "topic": "sports",
+      "source": {
+        "title": "India thrash China 6-2 in Women\u2019s Asian Champions Trophy",
+        "url": "https://newsonair.gov.in/india-thrash-china-6-2-in-womens-asian-champions-trophy/",
+        "published_date": "2026-11-24"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "GURDWARA",
+      "clue": "Guru Nanak Jayanti celebrated with devotion at Dhaka\u2019s ___ Nanak Shahi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Guru Nanak Jayanti celebrated with devotion at Dhaka\u2019s Gurdwara Nanak Shahi",
+        "url": "https://newsonair.gov.in/guru-nanak-jayanti-celebrated-with-devotion-at-dhakas-gurdwara-nanak-shahi/",
+        "published_date": "2026-11-24"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "GHALIBAF",
+      "clue": "Iranian Parliament Speaker ___ warns against negotiations with US",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Iranian Parliament Speaker Ghalibaf warns against negotiations with US",
+        "url": "https://newsonair.gov.in/iranian-parliament-speaker-ghalibaf-warns-against-negotiations-with-us/",
+        "published_date": "2026-11-24"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 4,
+      "direction": "down",
+      "answer": "DELHI",
+      "clue": "Maldives Foreign Minister Iruthisham Adam arrives in ___ for 25th IORA meeting",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Maldives Foreign Minister Iruthisham Adam arrives in Delhi for 25th IORA meeting",
+        "url": "https://newsonair.gov.in/maldives-foreign-minister-iruthisham-adam-arrives-in-delhi-for-25th-iora-meeting/",
+        "published_date": "2026-11-24"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "OLYMPIC",
+      "clue": "Sprint legend PT Usha will not seek re-election as president of the Indian ___ Association (IOA)",
+      "topic": "sports",
+      "source": {
+        "title": "PT Usha exits IOA chief race; Narang, Sachdeva, Mehta in fray",
+        "url": "https://www.siasat.com/pt-usha-exits-ioa-chief-race-narang-sachdeva-mehta-in-fray-3585937/",
+        "published_date": "2026-11-24"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 6,
+      "col": 3,
+      "direction": "across",
+      "answer": "VIJAY",
+      "clue": "They are Rajinikanth, Thalapathy ___, Suriya and Chiyaan Vikram.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: Dhanush Becomes Kollywood\u2019s 5th Male Star To Gross 1000 Crore Worldwide Post-COVID!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1322315",
+        "published_date": "2026-11-24"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 6,
+      "col": 5,
+      "direction": "down",
+      "answer": "JAKE",
+      "clue": "Sooryavanshi also surpassed Australian ___ Fraser-McGurk\u2019s record for the fastest List A century",
+      "topic": "sports",
+      "source": {
+        "title": "Sooryavanshi shatters record for fastest List A double century",
+        "url": "https://www.siasat.com/sooryavanshi-shatters-record-for-fastest-list-a-double-century-3585732/",
+        "published_date": "2026-11-24"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "FLORENCE",
+      "clue": "___ Pugh, Vanessa Kirby, and others in key roles.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday India Box Office Day 1 Advance Booking: Rakes In 59% Of Avengers: Infinity War\u2019s Opening Day Collection Through Pre-Sales Alone!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1322471",
+        "published_date": "2026-11-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "JAKE"
+        },
+        {
+          "word": "3D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "2D",
+          "guess": "GHALIBAF"
+        },
+        {
+          "word": "2A",
+          "guess": "GURDWARA"
+        },
+        {
+          "word": "4A",
+          "guess": "OLYMPIC"
+        },
+        {
+          "word": "1D",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "5A",
+          "guess": "VIJAY"
+        },
+        {
+          "word": "2D",
+          "guess": "GHALIBAF"
+        },
+        {
+          "word": "2A",
+          "guess": "GURDWARA"
+        },
+        {
+          "word": "1D",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "7A",
+          "guess": "FLORENCE"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "2A",
+          "guess": "GURDWARA"
+        },
+        {
+          "word": "2D",
+          "guess": "GHALIBAF"
+        },
+        {
+          "word": "1D",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

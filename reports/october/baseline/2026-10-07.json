@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-10-07",
+  "news_date": "2026-10-07",
+  "grid": [
+    "BHARAT###",
+    "H#######A",
+    "A###I#M#S",
+    "VIJAYPATH",
+    "I#U#E#L#W",
+    "N#L#R#V#I",
+    "A#Y###I#N",
+    "######K#I",
+    "##CARLA##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "BHARAT",
+      "clue": "On the occasion,the Prime Minister addressed the Viksit ___ Sankalp Sabha in New Delhi.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "After 2014, India transformed from policy paralysis to reform express, says PM Modi",
+        "url": "https://newsonair.gov.in/pm-modi-bjp-president-nitin-nabin-to-address-viksit-bharat-sankalp-sabha/",
+        "published_date": "2026-10-07"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "BHAVINA",
+      "clue": "Pramod Bhagat and ___ Patel to be flag bearers of Indian contingent at Asian Para Games",
+      "topic": "sports",
+      "source": {
+        "title": "Pramod Bhagat and Bhavina Patel to be flag bearers of Indian contingent at Asian Para Games",
+        "url": "https://newsonair.gov.in/pramod-bhagat-and-bhavina-patel-to-be-flag-bearers-of-indian-contingent-for-asian-para-games/",
+        "published_date": "2026-10-07"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "ASHWINI",
+      "clue": "Europe consider India a major hub for innovation and manufacturing, says I&B Minister ___ Vaishnaw",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Europe consider\u00a0 India a major hub for innovation and manufacturing, says I&B Minister Ashwini Vaishnaw",
+        "url": "https://newsonair.gov.in/europe-consider-india-a-major-hub-for-innovation-and-manufacturing-says-ib-minister-ashwini-vaishnaw/",
+        "published_date": "2026-10-07"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 5,
+      "direction": "down",
+      "answer": "IYER",
+      "clue": "___ climbs 18 spots to 7th in T20Is; Gill stays No.",
+      "topic": "sports",
+      "source": {
+        "title": "Iyer climbs 18 spots to 7th in T20Is; Gill stays No. 1 in ODIs",
+        "url": "https://www.siasat.com/iyer-climbs-18-spots-to-7th-in-t20is-gill-stays-no-1-in-odis-3553692/",
+        "published_date": "2026-10-07"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 7,
+      "direction": "down",
+      "answer": "MALVIKA",
+      "clue": "Unnati Hooda, Ashmita Chaliha and ___ Bansod also bowed out in the opening rounds.",
+      "topic": "sports",
+      "source": {
+        "title": "Badminton: Indian duo Krishna Prasad and Pruthvi move to 2nd round of Arctic Open Super",
+        "url": "https://newsonair.gov.in/badminton-indian-duo-krishna-prasad-and-pruthvi-move-to-2nd-round-of-arctic-open-super/",
+        "published_date": "2026-10-07"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "VIJAYPATH",
+      "clue": "They first came together with ___ in the 90s",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: Ajay Devgn & Tabu\u2019s Report Card \u2013 70% Success Ratio For 606 Crore Investment \u2013 Profits Breakdown Of All 10 Films Of The Drishyam Duo!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1310837",
+        "published_date": "2026-10-07"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 3,
+      "direction": "down",
+      "answer": "JULY",
+      "clue": "Their most recently reported visit came in ___ this year.",
+      "topic": "sports",
+      "source": {
+        "title": "Virat Kohli\u2019s team denies Rs 5 crore ashram payment claim",
+        "url": "https://www.siasat.com/virat-kohlis-team-denies-rs-5-crore-ashram-payment-claim-3553634/",
+        "published_date": "2026-10-07"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "answer": "CARLA",
+      "clue": "John Gallagher Jr., Benjamin Pajak, and ___ Gugino.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Exorcist: Martyrs North America Box Office: Will Scarlett Johansson\u2019s Casting Help It Beat The 1973 OG As The Franchise\u2019s Top Grosser?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1310840",
+        "published_date": "2026-10-07"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "MALVIKA"
+        },
+        {
+          "word": "1D",
+          "guess": "BHAVINA"
+        },
+        {
+          "word": "6D",
+          "guess": "JULY"
+        },
+        {
+          "word": "2D",
+          "guess": "ASHWINI"
+        },
+        {
+          "word": "3D",
+          "guess": "IYER"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BHAVINA"
+        },
+        {
+          "word": "5A",
+          "guess": "VIJAYPATH"
+        },
+        {
+          "word": "2D",
+          "guess": "ASHWINI"
+        },
+        {
+          "word": "7A",
+          "guess": "CARLA"
+        },
+        {
+          "word": "3D",
+          "guess": "IYER"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BHARAT"
+        },
+        {
+          "word": "1D",
+          "guess": "BHAVINA"
+        },
+        {
+          "word": "2D",
+          "guess": "ASHWINI"
+        },
+        {
+          "word": "3D",
+          "guess": "IYER"
+        },
+        {
+          "word": "6D",
+          "guess": "SAID"
+        },
+        {
+          "word": "7A",
+          "guess": "LATER"
+        },
+        {
+          "word": "4D",
+          "guess": "BHAVINA"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

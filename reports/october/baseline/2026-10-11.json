@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-10-11",
+  "news_date": "2026-10-11",
+  "grid": [
+    "###PISTOL",
+    "E##O#####",
+    "X##R####I",
+    "PATTINSON",
+    "E#####H#D",
+    "C#####A#I",
+    "TRUMP#R#A",
+    "######M#N",
+    "##GOALA#S"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 4,
+      "direction": "across",
+      "answer": "PISTOL",
+      "clue": "Udhayveer Sidhu Wins Gold in Men\u2019s 10m Air ___ at ISSF World Cup",
+      "topic": "sports",
+      "source": {
+        "title": "Udhayveer Sidhu Wins Gold in Men\u2019s 10m Air Pistol at ISSF World Cup",
+        "url": "https://newsonair.gov.in/udhayveer-sidhu-wins-gold-in-mens-10m-air-pistol-at-issf-world-cup/",
+        "published_date": "2026-10-11"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "PORT",
+      "clue": "Chidambaranar ___, and the development of railway stations under the Amrit Bharat Station Scheme.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi Launches Development Projects Worth \u20b913,000 Crore in Tamil Nadu",
+        "url": "https://newsonair.gov.in/pm-narendra-modi-to-inaugurate-projects-worth-%e2%82%b913000-crore-in-chennai-today/",
+        "published_date": "2026-10-11"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "EXPECT",
+      "clue": "Southern Charm Season 12: Premiere Date, Cast & Storylines To ___ From Bravo Reality Series",
+      "topic": "entertainment",
+      "source": {
+        "title": "Southern Charm Season 12: Premiere Date, Cast & Storylines To Expect From Bravo Reality Series",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1311687",
+        "published_date": "2026-10-11"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "answer": "INDIANS",
+      "clue": "11 ___ Injured in Riyadh Airport Attack; Indian Embassy Coordinates with Saudi Authorities",
+      "topic": "current_affairs",
+      "source": {
+        "title": "11 Indians Injured in Riyadh Airport Attack; Indian Embassy Coordinates with Saudi Authorities",
+        "url": "https://newsonair.gov.in/11-indians-injured-in-riyadh-airport-attack-indian-embassy-coordinates-with-saudi-authorities/",
+        "published_date": "2026-10-11"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "PATTINSON",
+      "clue": "the film is set to outgross the domestic total of Robert ___ starrer romance comedy",
+      "topic": "entertainment",
+      "source": {
+        "title": "Verity North America Box Office: Set To Beat The Drama\u2019s Domestic Total Within 15 Days",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1311670",
+        "published_date": "2026-10-11"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 7,
+      "direction": "down",
+      "answer": "SHARMA",
+      "clue": "Abhishek ___ played a superb 69 runs off 30 balls.",
+      "topic": "sports",
+      "source": {
+        "title": "India Set 224-Run Target for West Indies in 3rd T20I at Indore",
+        "url": "https://newsonair.gov.in/india-set-224-run-target-for-west-indies-in-3rd-t20i-at-indore/",
+        "published_date": "2026-10-11"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "TRUMP",
+      "clue": "___ Announces Russia-Ukraine Energy Ceasefire, Urges Both Sides to Honour Agreement",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump Announces Russia-Ukraine Energy Ceasefire, Urges Both Sides to Honour Agreement",
+        "url": "https://newsonair.gov.in/trump-announces-russia-ukraine-energy-ceasefire-urges-both-sides-to-honour-agreement/",
+        "published_date": "2026-10-11"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "answer": "GOALA",
+      "clue": "Meanwhile, India\u2019s Suraj ___ and Nicholas Raj finished runners-up at the Men\u2019s Doubles event.",
+      "topic": "sports",
+      "source": {
+        "title": "Anmol Kharb Wins Women\u2019s Singles Title at T\u00fcrkiye International Challenge",
+        "url": "https://newsonair.gov.in/anmol-kharb-wins-womens-singles-title-at-turkiye-international-challenge/",
+        "published_date": "2026-10-11"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "EXPECT"
+        },
+        {
+          "word": "7A",
+          "guess": "GOALA"
+        },
+        {
+          "word": "1A",
+          "guess": "PISTOL"
+        },
+        {
+          "word": "6A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "3D",
+          "guess": "INDIANS"
+        },
+        {
+          "word": "5D",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "EXPECT"
+        },
+        {
+          "word": "4A",
+          "guess": "PATTINSON"
+        },
+        {
+          "word": "1A",
+          "guess": "PISTOL"
+        },
+        {
+          "word": "3D",
+          "guess": "INDIANS"
+        },
+        {
+          "word": "6A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "7A",
+          "guess": "BUSES"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "EXPECT"
+        },
+        {
+          "word": "1A",
+          "guess": "PISTOL"
+        },
+        {
+          "word": "1D",
+          "guess": "PORT"
+        },
+        {
+          "word": "6A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "3D",
+          "guess": "INDIANS"
+        },
+        {
+          "word": "7A",
+          "guess": "ALERT"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

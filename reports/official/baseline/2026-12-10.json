@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-12-10",
+  "news_date": "2026-12-10",
+  "grid": [
+    "#T#ADAM#J",
+    "#E#L####O",
+    "#L#I##C#I",
+    "RAJASTHAN",
+    "#N####I#T",
+    "#G#LANKA#",
+    "#A####A##",
+    "#N####R##",
+    "#ALEX#A##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "answer": "TELANGANA",
+      "clue": "Sports Minister Mansukh Mandaviya and ___ CM to inaugurate Khelo India Youth Games in Hyderabad tomorrow",
+      "topic": "sports",
+      "source": {
+        "title": "Sports Minister Mansukh Mandaviya and Telangana CM to inaugurate Khelo India Youth Games in Hyderabad tomorrow",
+        "url": "https://newsonair.gov.in/sports-minister-mansukh-mandaviya-and-telangana-cm-to-inaugurate-khelo-india-youth-games-tomorrow/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 4,
+      "direction": "across",
+      "answer": "ADAM",
+      "clue": "For the uninitiated, The New Empire was released in 2024 and directed by ___ Wingard .",
+      "topic": "entertainment",
+      "source": {
+        "title": "Godzilla x Kong: Supernova Box Office: How High Must It Climb To Outperform The New Empire Worldwide?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1326309",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "ALIA",
+      "clue": "___ Bhatt & More Can Expect",
+      "topic": "entertainment",
+      "source": {
+        "title": "Exclusive: Bollywood 2027 Astrology Forecast: What Shah Rukh Khan, Ranbir Kapoor, Alia Bhatt & More Can Expect",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1325185",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "JOINT",
+      "clue": "India and Kenya co-chair 5th ___ Defence Cooperation Committee Meeting in New Delhi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India and Kenya co-chair 5th Joint Defence Cooperation Committee Meeting in New Delhi",
+        "url": "https://newsonair.gov.in/india-and-kenya-co-chair-5th-joint-defence-cooperation-committee-meeting-in-new-delhi/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 7,
+      "direction": "down",
+      "answer": "CHIKARA",
+      "clue": "Vivek ___ and Shyam Sunder Swami clinched the Compound Men\u2019s Doubles title.",
+      "topic": "sports",
+      "source": {
+        "title": "India win five gold and two silver medals at Fazza Dubai Para Archery World Series",
+        "url": "https://newsonair.gov.in/india-win-five-gold-and-two-silver-medals-at-fazza-dubai-para-archery-world-series/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "RAJASTHAN",
+      "clue": "The first match of the day saw ___ Rangers take on Gurgaon Grand Slammers.",
+      "topic": "sports",
+      "source": {
+        "title": "TPL: Gujarat Panthers make it three from three",
+        "url": "https://www.siasat.com/tpl-gujarat-panthers-make-it-three-from-three-beat-kolkata-thunder-blades-3598086/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 4,
+      "direction": "across",
+      "answer": "LANKA",
+      "clue": "along and off the Sri ___ coast",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Severe Cyclonic Storm Kaani moves westwards & lies over West Equatorial Indian Ocean & adjoining Southeast Arabian Sea",
+        "url": "https://newsonair.gov.in/severe-cyclonic-storm-kaani-moves-westwards-lies-over-west-equatorial-indian-ocean-adjoining-southeast-arabian-sea/",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "ALEX",
+      "clue": "6 ___ Lanier of France in his final group encounter.",
+      "topic": "sports",
+      "source": {
+        "title": "Lakshya Sen defeats world No. 3 Anders Antonsen to enter BWF World Tour Finals semifinals",
+        "url": "https://newsonair.gov.in/lakshya-sen-defeats-world-no-3-anders-antonsen-to-enter-bwf-world-tour-finals-semifinals/",
+        "published_date": "2026-12-10"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "JOINT"
+        },
+        {
+          "word": "5A",
+          "guess": "RAJASTHAN"
+        },
+        {
+          "word": "1D",
+          "guess": "TELANGANA"
+        },
+        {
+          "word": "4D",
+          "guess": "CHIKARA"
+        },
+        {
+          "word": "7A",
+          "guess": "ALEX"
+        },
+        {
+          "word": "2D",
+          "guess": "ALIA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "JOINT"
+        },
+        {
+          "word": "1D",
+          "guess": "TELANGANA"
+        },
+        {
+          "word": "2A",
+          "guess": "ADAM"
+        },
+        {
+          "word": "2D",
+          "guess": "ALIA"
+        },
+        {
+          "word": "4D",
+          "guess": "SUCCESS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "JOINT"
+        },
+        {
+          "word": "1D",
+          "guess": "TELANGANA"
+        },
+        {
+          "word": "6A",
+          "guess": "LANKA"
+        },
+        {
+          "word": "2D",
+          "guess": "ALIA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

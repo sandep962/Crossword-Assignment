@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-05",
+  "news_date": "2026-12-05",
+  "grid": [
+    "###NARANG",
+    "##K#####O",
+    "C#U##M##Y",
+    "E#MAHATMA",
+    "N#A##R##L",
+    "TIRUPATI#",
+    "R####T###",
+    "E####H###",
+    "#THANE###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 4,
+      "direction": "across",
+      "answer": "NARANG",
+      "clue": "Olympic medallist shooter Gagan ___ formally elected as Indian Olympic Association President",
+      "topic": "sports",
+      "source": {
+        "title": "Olympic medallist shooter Gagan Narang formally elected as Indian Olympic Association President",
+        "url": "https://newsonair.gov.in/olympic-medallist-shooter-gagan-narang-formally-elected-as-indian-olympic-association-president/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "GOYAL",
+      "clue": "Commerce Minister Piyush ___ holds talks with Canadian Trade Minister Maninder Sidhu in New Delhi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Commerce Minister Piyush Goyal holds talks with Canadian Trade Minister Maninder Sidhu in New Delhi",
+        "url": "https://newsonair.gov.in/commerce-minister-piyush-goyal-holds-talks-with-canadian-trade-minister-maninder-sidhu-in-new-delhi/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 3,
+      "direction": "down",
+      "answer": "KUMAR",
+      "clue": "Niraj ___ to lead India\u2019s challenge on Day 2 of ISSF World Cup Final",
+      "topic": "sports",
+      "source": {
+        "title": "Niraj Kumar to lead India\u2019s challenge on Day 2 of ISSF World Cup Final",
+        "url": "https://newsonair.gov.in/niraj-kumar-to-lead-indias-challenge-on-day-2-of-issf-world-cup-final/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 1,
+      "direction": "down",
+      "answer": "CENTRE",
+      "clue": "and threatened to target the Kingdom ___ Tower and Aramco headquarters in Riyadh",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Saudi-led coalition announces military response after Houthi attacks on Farasan Island",
+        "url": "https://newsonair.gov.in/saudi-led-coalition-announces-military-response-after-houthi-attacks-on-farasan-island/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 6,
+      "direction": "down",
+      "answer": "MARATHE",
+      "clue": "Mahesh Limaye and Aniket ___, under the banners of Panorama Studios, 3H Enterprises and Lee Pictures.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Aadi Anant Box Office Collection Day 23: To Finish Its Run As 7th Highest-Grossing Marathi Film Of 2026",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1325508",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "MAHATMA",
+      "clue": "It also includes students from junior colleges, among them ___ Jyotiba Phule (MJP) institutions",
+      "topic": "sports",
+      "source": {
+        "title": "Telangana U-19 air rifle championship under way in Hyderabad",
+        "url": "https://www.siasat.com/telangana-u-19-air-rifle-championship-under-way-in-hyderabad-3594097/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 1,
+      "direction": "across",
+      "answer": "TIRUPATI",
+      "clue": "PM Modi participates in All India Conference of DGP and IGP in ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi participates in All India Conference of DGP and IGP in Tirupati; Focus on internal and external security",
+        "url": "https://newsonair.gov.in/pm-modi-participates-in-all-india-conference-of-dgp-and-igp-in-tirupati-focus-on-internal-and-external-security/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "THANE",
+      "clue": "Vinod Kambli\u2019s health deteriorates, admitted to ___ hospital",
+      "topic": "sports",
+      "source": {
+        "title": "Vinod Kambli\u2019s health deteriorates, admitted to Thane hospital",
+        "url": "https://www.siasat.com/vinod-kamblis-health-deteriorates-admitted-to-thane-hospital-3594260/",
+        "published_date": "2026-12-05"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "NARANG"
+        },
+        {
+          "word": "6A",
+          "guess": "MAHATMA"
+        },
+        {
+          "word": "2D",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "8A",
+          "guess": "THANE"
+        },
+        {
+          "word": "3D",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "7A",
+          "guess": "TIRUPATI"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "NARANG"
+        },
+        {
+          "word": "5D",
+          "guess": "MARATHE"
+        },
+        {
+          "word": "2D",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "8A",
+          "guess": "THANE"
+        },
+        {
+          "word": "3D",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "7A",
+          "guess": "TIRUPATI"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "CENTRE"
+        },
+        {
+          "word": "1A",
+          "guess": "NARANG"
+        },
+        {
+          "word": "2D",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "8A",
+          "guess": "THANE"
+        },
+        {
+          "word": "3D",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "7A",
+          "guess": "TIRUPATI"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

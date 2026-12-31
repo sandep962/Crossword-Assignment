@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline/2026-10-26",
+  "news_date": "2026-10-26",
+  "grid": [
+    "#P#######",
+    "PALLADIUM",
+    "#T###I###",
+    "#I#SHAKIB",
+    "#A###L###",
+    "#L#F#O##S",
+    "#A#AUGUST",
+    "###Y#U##A",
+    "#LEADER#N"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "answer": "PATIALA",
+      "clue": "handloom products from ___ and a range of products made from Bihar\u2019s makhana",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BRICS Parliamentary Forum exhibition showcases India\u2019s traditional handicrafts and handlooms",
+        "url": "https://newsonair.gov.in/brics-parliamentary-forum-exhibition-showcases-indias-traditional-handicrafts-and-handlooms/",
+        "published_date": "2026-10-26"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "PALLADIUM",
+      "clue": "The ceremony will be staged at the London ___ on Monday at 8pm GMT.",
+      "topic": "sports",
+      "source": {
+        "title": "Yamal, Mbapp\u00e9, Kane, Messi in contention to win Ballon d\u2019Or",
+        "url": "https://www.siasat.com/yamal-mbappe-kane-messi-in-contention-to-win-ballon-dor-3564790/",
+        "published_date": "2026-10-26"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 6,
+      "direction": "down",
+      "answer": "DIALOGUE",
+      "clue": "India and Canada launch inaugural Migration and Mobility ___ in New Delhi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India and Canada launch inaugural Migration and Mobility Dialogue in New Delhi",
+        "url": "https://newsonair.gov.in/india-and-canada-launch-inaugural-migration-and-mobility-dialogue-in-new-delhi/",
+        "published_date": "2026-10-26"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 4,
+      "direction": "across",
+      "answer": "SHAKIB",
+      "clue": "South African batter David Miller and Bangladesh all-rounder ___ Al Hasan.",
+      "topic": "sports",
+      "source": {
+        "title": "Nepal: Premier franchise-based T20 cricket tournament begins with eight franchises competing for title",
+        "url": "https://newsonair.gov.in/nepal-premier-franchise-based-t20-cricket-tournament-begins-with-eight-franchises-competing-for-title/",
+        "published_date": "2026-10-26"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 6,
+      "col": 4,
+      "direction": "down",
+      "answer": "FAYA",
+      "clue": "some listeners have drawn comparisons between Mangal Rang and Rahman\u2019s Kun ___ Kun.",
+      "topic": "entertainment",
+      "source": {
+        "title": "AR Rahman faces backlash over \u2018qawwali-coded\u2019 song in Ramayana",
+        "url": "https://www.siasat.com/ar-rahman-faces-backlash-over-qawwali-coded-song-in-ramayana-3564933/",
+        "published_date": "2026-10-26"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 6,
+      "col": 9,
+      "direction": "down",
+      "answer": "STAN",
+      "clue": "MC ___ says he now follows God\u2019s path: No bad talks, quit drugs",
+      "topic": "entertainment",
+      "source": {
+        "title": "MC Stan says he now follows God\u2019s path: No bad talks, quit drugs",
+        "url": "https://www.siasat.com/mc-stan-says-he-now-follows-gods-path-no-bad-talks-quit-drugs-3564792/",
+        "published_date": "2026-10-26"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 4,
+      "direction": "across",
+      "answer": "AUGUST",
+      "clue": "Khan was briefly detained during the protest at Mumbai\u2019s historic ___ Kranti Maidan on October 10",
+      "topic": "entertainment",
+      "source": {
+        "title": "Imran Khan\u2019s India exit deadline nears, HC to hear his plea",
+        "url": "https://www.siasat.com/imran-khans-india-exit-deadline-nears-hc-to-hear-his-plea-3564848/",
+        "published_date": "2026-10-26"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "LEADER",
+      "clue": "They demanded an apology from Kharge and the ___ of Opposition in Lok Sabha, Rahul Gandhi.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Delhi BJP protests over Congress president Mallikarjun Kharge\u2019s alleged remarks on PM Modi",
+        "url": "https://newsonair.gov.in/delhi-bjp-protests-over-congress-president-mallikarjun-kharges-alleged-remarks-on-pm-modi/",
+        "published_date": "2026-10-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "DIALOGUE"
+        },
+        {
+          "word": "2A",
+          "guess": "PALLADIUM"
+        },
+        {
+          "word": "4A",
+          "guess": "SHAKIB"
+        },
+        {
+          "word": "6D",
+          "guess": "STAN"
+        },
+        {
+          "word": "8A",
+          "guess": "NUMBER"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "AUGUST"
+        },
+        {
+          "word": "3D",
+          "guess": "DIALOGUE"
+        },
+        {
+          "word": "5D",
+          "guess": "FAYA"
+        },
+        {
+          "word": "6D",
+          "guess": "STAN"
+        },
+        {
+          "word": "8A",
+          "guess": "PHASES"
+        },
+        {
+          "word": "1D",
+          "guess": "MRIDANG"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "LEADER"
+        },
+        {
+          "word": "3D",
+          "guess": "DIALOGUE"
+        },
+        {
+          "word": "1D",
+          "guess": "PATIALA"
+        },
+        {
+          "word": "6D",
+          "guess": "STAN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

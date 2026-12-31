@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-23",
+  "news_date": "2026-10-23",
+  "grid": [
+    "#########",
+    "BOSS####B",
+    "##I##A##A",
+    "SINDHU##S",
+    "O#G##R##T",
+    "U#H#LANKA",
+    "T#######R",
+    "HAMILTON#",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "BOSS",
+      "clue": "Bigg ___ 20: Aasif Khan\u2019s wife breaks silence amid controversy",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20: Aasif Khan\u2019s wife breaks silence amid controversy",
+        "url": "https://www.siasat.com/bigg-boss-20-aasif-khans-wife-breaks-silence-amid-controversy-3562744/",
+        "published_date": "2026-10-23"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 3,
+      "direction": "down",
+      "answer": "SINGH",
+      "clue": "Navdeep ___ (men\u2019s Javelin Throw F40/F41)",
+      "topic": "sports",
+      "source": {
+        "title": "Asian Para Games: India records best haul of 65 medals",
+        "url": "https://www.siasat.com/asian-para-games-india-records-best-haul-of-65-medals-3563329/",
+        "published_date": "2026-10-23"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "BASTAR",
+      "clue": "Addressing the \u2018___ Dussehra Festival 2026\u2019 event at Lalbag Maidan in Jagdalpur",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Chhattisgarh freed from Naxalism with combined efforts of central & state govts: President Murmu",
+        "url": "https://newsonair.gov.in/chhattisgarh-freed-from-naxalism-with-combined-efforts-of-central-state-govts-president-murmu/",
+        "published_date": "2026-10-23"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 6,
+      "direction": "down",
+      "answer": "AURA",
+      "clue": "Mumbai: Singer-actor Diljit Dosanjh\u2019s ___ India Tour concert in Delhi",
+      "topic": "entertainment",
+      "source": {
+        "title": "Diljit Dosanjh\u2019s Delhi concert not cancelled, gets police nod",
+        "url": "https://www.siasat.com/diljit-dosanjhs-delhi-concert-not-cancelled-gets-police-nod-3563112/",
+        "published_date": "2026-10-23"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "SINDHU",
+      "clue": "French Open Badminton: PV ___ enters women\u2019s singles semi-finals",
+      "topic": "sports",
+      "source": {
+        "title": "French Open Badminton: PV Sindhu enters women\u2019s singles semi-finals",
+        "url": "https://newsonair.gov.in/french-open-badminton-p-v-sindhu-ashmita-chaliha-enter-quarter-finals/",
+        "published_date": "2026-10-23"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 1,
+      "direction": "down",
+      "answer": "SOUTH",
+      "clue": "Rashmika, Vijay called \u2018Ranbir-Alia of ___\u2019 after KWK episode",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rashmika, Vijay called \u2018Ranbir-Alia of South\u2019 after KWK episode",
+        "url": "https://www.siasat.com/rashmika-vijay-called-ranbir-alia-of-south-after-kwk-episode-3562747/",
+        "published_date": "2026-10-23"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 5,
+      "direction": "across",
+      "answer": "LANKA",
+      "clue": "India and Sri ___ strengthen cultural ties through shared Buddhist heritage",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India and Sri Lanka strengthen cultural ties through shared Buddhist heritage",
+        "url": "https://newsonair.gov.in/india-and-sri-lanka-strengthen-cultural-ties-through-shared-buddhist-heritage/",
+        "published_date": "2026-10-23"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 1,
+      "direction": "across",
+      "answer": "HAMILTON",
+      "clue": "Lewis ___ calls for freedom for Palestine ahead of US GP",
+      "topic": "sports",
+      "source": {
+        "title": "Lewis Hamilton calls for freedom for Palestine ahead of US GP",
+        "url": "https://www.siasat.com/lewis-hamilton-calls-for-freedom-for-palestine-ahead-of-us-gp-3563243/",
+        "published_date": "2026-10-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SINDHU"
+        },
+        {
+          "word": "6A",
+          "guess": "LANKA"
+        },
+        {
+          "word": "5D",
+          "guess": "SOUTH"
+        },
+        {
+          "word": "7A",
+          "guess": "HAMILTON"
+        },
+        {
+          "word": "1A",
+          "guess": "BOSS"
+        },
+        {
+          "word": "2D",
+          "guess": "SINGH"
+        },
+        {
+          "word": "3D",
+          "guess": "INDIAN"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "AURA"
+        },
+        {
+          "word": "5A",
+          "guess": "SINDHU"
+        },
+        {
+          "word": "6A",
+          "guess": "LANKA"
+        },
+        {
+          "word": "5D",
+          "guess": "SOUTH"
+        },
+        {
+          "word": "7A",
+          "guess": "HAMILTON"
+        },
+        {
+          "word": "1A",
+          "guess": "BOSS"
+        },
+        {
+          "word": "3D",
+          "guess": "MUMBAI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SINDHU"
+        },
+        {
+          "word": "6A",
+          "guess": "LANKA"
+        },
+        {
+          "word": "5D",
+          "guess": "SOUTH"
+        },
+        {
+          "word": "3D",
+          "guess": "BASTAR"
+        },
+        {
+          "word": "7A",
+          "guess": "HAMILTON"
+        },
+        {
+          "word": "1A",
+          "guess": "BOSS"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

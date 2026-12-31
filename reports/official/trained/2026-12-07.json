@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-07",
+  "news_date": "2026-12-07",
+  "grid": [
+    "#####G###",
+    "T####A#N#",
+    "R####M#I#",
+    "AVENGERS#",
+    "D######H#",
+    "E##BOMBAY",
+    "###E#O#D#",
+    "###L#D###",
+    "BUILDING#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "GAME",
+      "clue": "Uzbekistan\u2019s Javokhir Sindarov leads D Gukesh 6-4 in ___ 10",
+      "topic": "sports",
+      "source": {
+        "title": "World Chess Championship: Match ends in a draw, Uzbekistan\u2019s Javokhir Sindarov leads D Gukesh 6-4 in Game 10",
+        "url": "https://newsonair.gov.in/world-chess-championship-match-ends-in-a-draw-uzbekistans-javokhir-sindarov-leads-d-gukesh-6-4-in-game-10/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "TRADE",
+      "clue": "Addressing the 59th Convocation of the Indian Institute of Foreign ___ (IIFT) in New Delhi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "FTAs with 38 countries to provide Indian exporters access to $60 trillion markets:\u00a0Piyush Goyal",
+        "url": "https://newsonair.gov.in/ftas-with-38-countries-to-provide-indian-exporters-access-to-60-trillion-markets-piyush-goyal/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 8,
+      "direction": "down",
+      "answer": "NISHAD",
+      "clue": "Rajan and Pratik ___ won silver with a timing of six minutes and 11.09 seconds.",
+      "topic": "sports",
+      "source": {
+        "title": "Indian rowers win 5 silver, 2 bronze medals on concluding day of Asian Championship",
+        "url": "https://newsonair.gov.in/india-clinch-five-silver-and-two-bronze-medals-on-final-day-of-asian-rowing-championship/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "AVENGERS",
+      "clue": "___: Doomsday: The Difference Between Infinity Vision and IMAX, Explained \u2013 Which One To Choose?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday: The Difference Between Infinity Vision and IMAX, Explained \u2013 Which One To Choose?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1326040",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 6,
+      "col": 4,
+      "direction": "across",
+      "answer": "BOMBAY",
+      "clue": "___ HC extends interim relief to actor Imran Khan in \u2018Leave India\u2019 notice case",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bombay HC extends interim relief to actor Imran Khan in \u2018Leave India\u2019 notice case",
+        "url": "https://newsonair.gov.in/bombay-hc-extends-interim-relief-to-actor-imran-khan-in-leave-india-notice-case/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 6,
+      "col": 4,
+      "direction": "down",
+      "answer": "BELL",
+      "clue": "The David Harbour film stars Kristen ___ as Mrs.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Violent Night 2 Box Office: David Harbour\u2019s Sequel Earns 44% Lower Than The First Film\u2019s Opening Weekend!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1326010",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 6,
+      "col": 6,
+      "direction": "down",
+      "answer": "MODI",
+      "clue": "PM ___ says, India\u2019s soft power making global impact",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi says, India\u2019s soft power making global impact",
+        "url": "https://newsonair.gov.in/pm-modi-says-indias-soft-power-influence-growing-worldwide-at-india-biennale26/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "BUILDING",
+      "clue": "Latest OTT Releases This Week (December 7-December 13): Dr Hassan, Only Murders In The ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Latest OTT Releases This Week (December 7-December 13): Dr Hassan, Only Murders In The Building, Bad Day & More To Stream Online",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1326039",
+        "published_date": "2026-12-07"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "NISHAD"
+        },
+        {
+          "word": "4A",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "6D",
+          "guess": "MODI"
+        },
+        {
+          "word": "5A",
+          "guess": "BOMBAY"
+        },
+        {
+          "word": "7A",
+          "guess": "BUILDING"
+        },
+        {
+          "word": "1D",
+          "guess": "GAME"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "BELL"
+        },
+        {
+          "word": "4A",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "6D",
+          "guess": "MODI"
+        },
+        {
+          "word": "5A",
+          "guess": "BOMBAY"
+        },
+        {
+          "word": "7A",
+          "guess": "BUILDING"
+        },
+        {
+          "word": "1D",
+          "guess": "GAME"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "TRADE"
+        },
+        {
+          "word": "4A",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "6D",
+          "guess": "MODI"
+        },
+        {
+          "word": "5A",
+          "guess": "BOMBAY"
+        },
+        {
+          "word": "1D",
+          "guess": "GAME"
+        },
+        {
+          "word": "7A",
+          "guess": "BUILDING"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

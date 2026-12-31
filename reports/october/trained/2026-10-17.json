@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-17",
+  "news_date": "2026-10-17",
+  "grid": [
+    "#IYER#R##",
+    "####U#A#G",
+    "VEGAS#J#U",
+    "####SAMOA",
+    "##K#I#A#R",
+    "#PARA#T#D",
+    "##S###A##",
+    "##A######",
+    "##B######"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 2,
+      "direction": "across",
+      "answer": "IYER",
+      "clue": "Led by Shreyas ___, India have added veteran pacer Bhuvneshwar Kumar to their squad",
+      "topic": "sports",
+      "source": {
+        "title": "India, West Indies level 2-2 ahead of series-deciding fifth T20I",
+        "url": "https://newsonair.gov.in/india-west-indies-level-2-2-ahead-of-series-deciding-fifth-t20i/",
+        "published_date": "2026-10-17"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "RUSSIA",
+      "clue": "Afghanistan\u2019s Ambassador to ___ accuses Pakistan of threatening regional stability",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Afghanistan\u2019s Ambassador to Russia accuses Pakistan of threatening regional stability",
+        "url": "https://newsonair.gov.in/afghanistans-ambassador-to-russia-accuses-pakistan-of-threatening-regional-stability/",
+        "published_date": "2026-10-17"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "RAJMATA",
+      "clue": "PM Modi expresses grief over demise of Morbi\u2019s ___ Vijaykunwarba",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi expresses grief over demise of Morbi\u2019s Rajmata Vijaykunwarba",
+        "url": "https://newsonair.gov.in/pm-modi-expresses-grief-over-demise-of-morbis-rajmata-vijaykunwarba/",
+        "published_date": "2026-10-17"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "GUARD",
+      "clue": "These ships, including INS Tir, INS Sujata, and the Indian Coast ___ Ship Sarathi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Defence Ministry says three Indian Navy training squadron ships depart Seychelles after port call",
+        "url": "https://newsonair.gov.in/defence-ministry-says-three-indian-navy-training-squadron-ships-depart-seychelles-after-port-call/",
+        "published_date": "2026-10-17"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 3,
+      "col": 1,
+      "direction": "across",
+      "answer": "VEGAS",
+      "clue": "India\u2019s Amruta Pujari wins silver at under-23 World Wrestling Championships in Las ___",
+      "topic": "sports",
+      "source": {
+        "title": "India\u2019s Amruta Pujari wins silver at under-23 World Wrestling Championships in Las Vegas",
+        "url": "https://newsonair.gov.in/indias-amruta-pujari-wins-silver-at-under-23-world-wrestling-championships-in-las-vegas/",
+        "published_date": "2026-10-17"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 5,
+      "direction": "across",
+      "answer": "SAMOA",
+      "clue": "MoS for External Affairs, Pabitra Margherita, interacts with members of Indian community in Apia, ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MoS for External Affairs, Pabitra Margherita, interacts with members of Indian community in Apia, Samoa",
+        "url": "https://newsonair.gov.in/mos-for-external-affairs-pabitra-margherita-interacts-with-members-of-indian-community-in-apia-samoa/",
+        "published_date": "2026-10-17"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 5,
+      "col": 3,
+      "direction": "down",
+      "answer": "KASAB",
+      "clue": "the public prosecutor who made sure Ajmal ___ was hanged till death!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Prahaar Box Office Day 1: Surpasses Entire Opening Weekend Of Rajkummar Rao\u2019s 1st Courtroom Drama Which Arrived Exactly 13 Years Ago!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1312554",
+        "published_date": "2026-10-17"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 6,
+      "col": 2,
+      "direction": "across",
+      "answer": "PARA",
+      "clue": "Arunachal Pradesh\u2019s Marbom Boje represents India at Asian ___ Games 2026",
+      "topic": "sports",
+      "source": {
+        "title": "Arunachal Pradesh\u2019s Marbom Boje represents India at Asian Para Games 2026",
+        "url": "https://newsonair.gov.in/arunachal-pradeshs-marbom-boje-represents-india-at-asian-para-games-2026/",
+        "published_date": "2026-10-17"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RUSSIA"
+        },
+        {
+          "word": "1A",
+          "guess": "IYER"
+        },
+        {
+          "word": "8A",
+          "guess": "PARA"
+        },
+        {
+          "word": "3D",
+          "guess": "RAJMATA"
+        },
+        {
+          "word": "6A",
+          "guess": "SAMOA"
+        },
+        {
+          "word": "5A",
+          "guess": "VEGAS"
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RUSSIA"
+        },
+        {
+          "word": "7D",
+          "guess": "KASAB"
+        },
+        {
+          "word": "8A",
+          "guess": "PARA"
+        },
+        {
+          "word": "3D",
+          "guess": "RAJMATA"
+        },
+        {
+          "word": "6A",
+          "guess": "SAMOA"
+        },
+        {
+          "word": "5A",
+          "guess": "VEGAS"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RUSSIA"
+        },
+        {
+          "word": "8A",
+          "guess": "PARA"
+        },
+        {
+          "word": "4D",
+          "guess": "GUARD"
+        },
+        {
+          "word": "3D",
+          "guess": "RAJMATA"
+        },
+        {
+          "word": "6A",
+          "guess": "SAMOA"
+        },
+        {
+          "word": "5A",
+          "guess": "VEGAS"
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

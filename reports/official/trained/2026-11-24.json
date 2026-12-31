@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-24",
+  "news_date": "2026-11-24",
+  "grid": [
+    "####DELHI",
+    "N###I####",
+    "E###Y##C#",
+    "PRIYANSH#",
+    "A####A#A#",
+    "LIST#R#D#",
+    "#####A###",
+    "#####N###",
+    "#####GURU"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 5,
+      "direction": "across",
+      "answer": "DELHI",
+      "clue": "Maldives Foreign Minister Iruthisham Adam arrives in ___ for 25th IORA meeting",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Maldives Foreign Minister Iruthisham Adam arrives in Delhi for 25th IORA meeting",
+        "url": "https://newsonair.gov.in/maldives-foreign-minister-iruthisham-adam-arrives-in-delhi-for-25th-iora-meeting/",
+        "published_date": "2026-11-24"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "DIYA",
+      "clue": "The duo last worked together on Dil ___ Hai in 2006.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Gunmaaster G9 Box Office Day 1 Advance Booking: Emraan Hashmi Starrer Sells Close To 14K Tickets Nationwide",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1322568",
+        "published_date": "2026-11-24"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "NEPAL",
+      "clue": "India\u2019s Deputy Chief of Mission and Charg\u00e9 d\u2019Affaires in ___, Dr.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sarayu-Kamala Express receives warm welcome in Janakpur Dham",
+        "url": "https://newsonair.gov.in/sarayu-kamala-express-receives-warm-welcome-in-janakpur-dham/",
+        "published_date": "2026-11-24"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 8,
+      "direction": "down",
+      "answer": "CHAD",
+      "clue": "Sooryavanshi surpassed the record held by ___ Bowes",
+      "topic": "sports",
+      "source": {
+        "title": "Sooryavanshi shatters record for fastest List A double century",
+        "url": "https://www.siasat.com/sooryavanshi-shatters-record-for-fastest-list-a-double-century-3585732/",
+        "published_date": "2026-11-24"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "PRIYANSH",
+      "clue": "19 sixes, 181 runs: ___ Arya rewrites Indian T20 record",
+      "topic": "sports",
+      "source": {
+        "title": "19 sixes, 181 runs: Priyansh Arya rewrites Indian T20 record",
+        "url": "https://www.siasat.com/19-sixes-181-runs-priyansh-arya-rewrites-indian-t20-record-3585373/",
+        "published_date": "2026-11-24"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 6,
+      "direction": "down",
+      "answer": "NARANG",
+      "clue": "PT Usha exits IOA chief race; ___, Sachdeva, Mehta in fray",
+      "topic": "sports",
+      "source": {
+        "title": "PT Usha exits IOA chief race; Narang, Sachdeva, Mehta in fray",
+        "url": "https://www.siasat.com/pt-usha-exits-ioa-chief-race-narang-sachdeva-mehta-in-fray-3585937/",
+        "published_date": "2026-11-24"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 1,
+      "direction": "across",
+      "answer": "LIST",
+      "clue": "Vaibhav Sooryavanshi scripts history with fastest ___ A century and double century in Doha",
+      "topic": "sports",
+      "source": {
+        "title": "Vaibhav Sooryavanshi scripts history with fastest List A century and double century in Doha",
+        "url": "https://newsonair.gov.in/vaibhav-sooryavanshi-scripts-history-with-fastest-list-a-century-and-double-century-in-doha/",
+        "published_date": "2026-11-24"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 6,
+      "direction": "across",
+      "answer": "GURU",
+      "clue": "___ Nanak Jayanti celebrated with devotion at Dhaka\u2019s Gurdwara Nanak Shahi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Guru Nanak Jayanti celebrated with devotion at Dhaka\u2019s Gurdwara Nanak Shahi",
+        "url": "https://newsonair.gov.in/guru-nanak-jayanti-celebrated-with-devotion-at-dhakas-gurdwara-nanak-shahi/",
+        "published_date": "2026-11-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "LIST"
+        },
+        {
+          "word": "1A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "5D",
+          "guess": "NARANG"
+        },
+        {
+          "word": "4A",
+          "guess": "PRIYANSH"
+        },
+        {
+          "word": "3D",
+          "guess": "CHAD"
+        },
+        {
+          "word": "7A",
+          "guess": "GURU"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "LIST"
+        },
+        {
+          "word": "1A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "5D",
+          "guess": "NARANG"
+        },
+        {
+          "word": "4A",
+          "guess": "PRIYANSH"
+        },
+        {
+          "word": "1D",
+          "guess": "DIYA"
+        },
+        {
+          "word": "7A",
+          "guess": "GURU"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "LIST"
+        },
+        {
+          "word": "1A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "5D",
+          "guess": "NARANG"
+        },
+        {
+          "word": "4A",
+          "guess": "PRIYANSH"
+        },
+        {
+          "word": "2D",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "7A",
+          "guess": "GURU"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

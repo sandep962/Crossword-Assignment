@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-20",
+  "news_date": "2026-11-20",
+  "grid": [
+    "N########",
+    "ARGENTINE",
+    "V#A######",
+    "Y#JASPRIT",
+    "##E##H###",
+    "HONG#I###",
+    "##D#BLIND",
+    "##R######",
+    "#MANSUKH#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "NAVY",
+      "clue": "Indian ___ gets vessel with state-of-the-art diving equipment and improved sea-keeping characteristics",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian Navy gets vessel with\u00a0 state-of-the-art diving equipment and improved sea-keeping\u00a0 characteristics",
+        "url": "https://newsonair.gov.in/indian-navy-gets-vessel-with-state-of-the-art-diving-equipment-and-improved-sea-keeping-characteristics/",
+        "published_date": "2026-11-20"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "ARGENTINE",
+      "clue": "___ football body eyes Centre of Excellence in Navi Mumbai",
+      "topic": "sports",
+      "source": {
+        "title": "Argentine football body eyes Centre of Excellence in Navi Mumbai",
+        "url": "https://www.siasat.com/argentine-football-body-eyes-centre-of-excellence-in-navi-mumbai-3582063/",
+        "published_date": "2026-11-20"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 3,
+      "direction": "down",
+      "answer": "GAJENDRA",
+      "clue": "___ Singh Shekhawat said that over the past twenty-five years of its journey",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi calls on SCO Nations to utilise digital opportunities for cultural collaboration",
+        "url": "https://newsonair.gov.in/pm-modi-says-sco-creates-fresh-opportunities-for-cultural-cooperation-to-bring-world-together/",
+        "published_date": "2026-11-20"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "JASPRIT",
+      "clue": "alongside key players like Rishabh Pant, ___ Bumrah, and Ravindra Jadeja.",
+      "topic": "sports",
+      "source": {
+        "title": "1st Test match, Wellington: India reaches 159/1 at stumps\u00a0in reply to New Zealand\u2019s 1st innings of 368",
+        "url": "https://newsonair.gov.in/1st-test-match-between-india-and-new-zealand-underway-at-wellington/",
+        "published_date": "2026-11-20"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 6,
+      "direction": "down",
+      "answer": "PHIL",
+      "clue": "The ___ Lord and Christopher Miller-helmed movie is returning to theaters",
+      "topic": "entertainment",
+      "source": {
+        "title": "Project Hail Mary Box Office: How Much Does Ryan Gosling\u2019s Film Need From Its December Re-Release To Cross $700M Worldwide?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1321256",
+        "published_date": "2026-11-20"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 1,
+      "direction": "across",
+      "answer": "HONG",
+      "clue": "Badminton: Lakshya Sen enters Men\u2019s Singles Semifinals of ___ Kong Open",
+      "topic": "sports",
+      "source": {
+        "title": "Badminton: Lakshya Sen enters Men\u2019s Singles Semifinals of Hong Kong Open",
+        "url": "https://newsonair.gov.in/badminton-lakshya-sen-enters-mens-singles-semifinals-of-hong-kong-open/",
+        "published_date": "2026-11-20"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 5,
+      "direction": "across",
+      "answer": "BLIND",
+      "clue": "Pakistan win ___ Cricket Asia Cup without playing, India object",
+      "topic": "sports",
+      "source": {
+        "title": "Pakistan win Blind Cricket Asia Cup without playing, India object",
+        "url": "https://www.siasat.com/pakistan-wins-blind-cricket-asia-cup-without-playing-india-objects-3582502/",
+        "published_date": "2026-11-20"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "MANSUKH",
+      "clue": "Sports Minister ___ Mandaviya highlights India\u2019s sporting ecosystem over past 12 years",
+      "topic": "sports",
+      "source": {
+        "title": "Sports Minister Mansukh Mandaviya highlights India\u2019s sporting ecosystem over past 12 years",
+        "url": "https://newsonair.gov.in/sports-minister-mansukh-mandaviya-highlights-indias-sporting-ecosystem-over-past-12-years/",
+        "published_date": "2026-11-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "JASPRIT"
+        },
+        {
+          "word": "8A",
+          "guess": "MANSUKH"
+        },
+        {
+          "word": "7A",
+          "guess": "BLIND"
+        },
+        {
+          "word": "6A",
+          "guess": "HONG"
+        },
+        {
+          "word": "1D",
+          "guess": "NAVY"
+        },
+        {
+          "word": "2A",
+          "guess": "ARGENTINE"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "MANSUKH"
+        },
+        {
+          "word": "7A",
+          "guess": "BLIND"
+        },
+        {
+          "word": "5D",
+          "guess": "PHIL"
+        },
+        {
+          "word": "6A",
+          "guess": "HONG"
+        },
+        {
+          "word": "2A",
+          "guess": "ARGENTINE"
+        },
+        {
+          "word": "1D",
+          "guess": "NAVY"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "MANSUKH"
+        },
+        {
+          "word": "7A",
+          "guess": "BLIND"
+        },
+        {
+          "word": "6A",
+          "guess": "HONG"
+        },
+        {
+          "word": "1D",
+          "guess": "NAVY"
+        },
+        {
+          "word": "2A",
+          "guess": "ARGENTINE"
+        },
+        {
+          "word": "3D",
+          "guess": "GAJENDRA"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

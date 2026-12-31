@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "rounds/2026-10-04",
+  "news_date": "2026-10-04",
+  "grid": [
+    "##A#M####",
+    "MISSION##",
+    "##S#Z####",
+    "#SAKURA##",
+    "P#M#H#S##",
+    "E##MODI##",
+    "T#####A##",
+    "EMERGING#",
+    "R########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "ASSAM",
+      "clue": "and one Lok Sabha constituency in ___, ends today.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bye-Election Campaigning for Six Seats Ends Today, Polling on Tuesday",
+        "url": "https://newsonair.gov.in/bye-election-campaigning-for-six-seats-ends-today-polling-on-tuesday/",
+        "published_date": "2026-10-04"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "MIZUHO",
+      "clue": "The closing ceremony of the games will be held at Paloma ___ Stadium in Nagoya, Japan.",
+      "topic": "sports",
+      "source": {
+        "title": "Aichi-Nagoya Asian Games 2026 to conclude today with closing ceremony",
+        "url": "https://newsonair.gov.in/aichi-nagoya-asian-games-2026-to-conclude-today-with-closing-ceremony/",
+        "published_date": "2026-10-04"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "MISSION",
+      "clue": "National Supercomputing ___ Strengthens India\u2019s Indigenous Supercomputing Ecosystem",
+      "topic": "current_affairs",
+      "source": {
+        "title": "National Supercomputing Mission Strengthens India\u2019s Indigenous Supercomputing Ecosystem",
+        "url": "https://newsonair.gov.in/national-supercomputing-mission-strengthens-indias-indigenous-supercomputing-ecosystem/",
+        "published_date": "2026-10-04"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "SAKURA",
+      "clue": "It features Ryunosuke Kamiki, Minami Hamabe, Yuki Yamada, Kuranosuke Sasaki, Miou Tanaka, ___ Ando",
+      "topic": "entertainment",
+      "source": {
+        "title": "Godzilla Minus Zero North America Box Office: Sequel Tracking For $25 Million Opening, More Than 2X Godzilla Minus One!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1310267",
+        "published_date": "2026-10-04"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 7,
+      "direction": "down",
+      "answer": "ASIAN",
+      "clue": "Indian boxing contingent returns to New Delhi after winning multiple gold medals at ___ Games",
+      "topic": "sports",
+      "source": {
+        "title": "Indian boxing contingent returns to New Delhi after winning multiple gold medals at Asian Games",
+        "url": "https://newsonair.gov.in/indian-boxing-contingent-returns-to-new-delhi-after-winning-multiple-gold-medals-at-asian-games/",
+        "published_date": "2026-10-04"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 5,
+      "col": 1,
+      "direction": "down",
+      "answer": "PETER",
+      "clue": "The DCU is now headed by James Gunn and ___ Safran.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Clayface Worldwide Box Office: How Much Does James Watkins\u2019 DCU Horror Flick Need To Beat Superman, The Franchise\u2019s Top-Grossing Hit?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1310275",
+        "published_date": "2026-10-04"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 4,
+      "direction": "across",
+      "answer": "MODI",
+      "clue": "PM ___ congratulates Antim Panghal on winning silver medal in women\u2019s 53kg wrestling",
+      "topic": "sports",
+      "source": {
+        "title": "PM Modi congratulates Antim Panghal on winning silver medal in women\u2019s 53kg wrestling",
+        "url": "https://newsonair.gov.in/pm-modi-congratulates-antim-panghal-on-winning-silver-medal-in-womens-53kg-wrestling/",
+        "published_date": "2026-10-04"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 1,
+      "direction": "across",
+      "answer": "EMERGING",
+      "clue": "Changing global landscape opens new avenues for cooperation among ___ and Middle Powers: EAM Jaishankar",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Changing global landscape opens new avenues for cooperation among Emerging and Middle Powers: EAM Jaishankar",
+        "url": "https://newsonair.gov.in/eam-jaishankar-stresses-cooperation-among-emerging-and-middle-powers/",
+        "published_date": "2026-10-04"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "EMERGING"
+        },
+        {
+          "word": "3A",
+          "guess": "MISSION"
+        },
+        {
+          "word": "2D",
+          "guess": "MIZUHO"
+        },
+        {
+          "word": "7A",
+          "guess": "MODI"
+        },
+        {
+          "word": "5D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "6D",
+          "guess": "CITED"
+        },
+        {
+          "word": "1D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "EMERGING"
+        },
+        {
+          "word": "3A",
+          "guess": "MISSION"
+        },
+        {
+          "word": "7A",
+          "guess": "MODI"
+        },
+        {
+          "word": "5D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "4A",
+          "guess": "SAKURA"
+        },
+        {
+          "word": "6D",
+          "guess": "PETER"
+        },
+        {
+          "word": "1D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "EMERGING"
+        },
+        {
+          "word": "3A",
+          "guess": "MISSION"
+        },
+        {
+          "word": "1D",
+          "guess": "ASSAM"
+        },
+        {
+          "word": "7A",
+          "guess": "MODI"
+        },
+        {
+          "word": "5D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

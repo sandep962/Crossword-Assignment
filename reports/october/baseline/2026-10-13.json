@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline/2026-10-13",
+  "news_date": "2026-10-13",
+  "grid": [
+    "H###OPEN#",
+    "O####L##G",
+    "U#C##AYER",
+    "TROPHY##E",
+    "H#U##E##E",
+    "I#N##R##K",
+    "S#C######",
+    "##I######",
+    "GILCHRIST"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "HOUTHIS",
+      "clue": "the ___ reportedly warned Saudi Arabia of a tough response if they hit Sana\u2019a.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Saudi-led Coalition asks civilians to evacuate designated site ahead of planned operation",
+        "url": "https://newsonair.gov.in/saudi-led-coalition-asks-civilians-to-evacuate-designated-site-ahead-of-planned-operation/",
+        "published_date": "2026-10-13"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 5,
+      "direction": "across",
+      "answer": "OPEN",
+      "clue": "Denmark ___ Badminton Tournament begins in Odense today",
+      "topic": "sports",
+      "source": {
+        "title": "Denmark Open Badminton Tournament begins in Odense today",
+        "url": "https://newsonair.gov.in/denmark-open-badminton-tournament-begins-in-odense-today/",
+        "published_date": "2026-10-13"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "PLAYER",
+      "clue": "Shafali Verma, Shubman Gill named ICC Women\u2019s and Men\u2019s ___ of Month for September 2026",
+      "topic": "sports",
+      "source": {
+        "title": "Shafali Verma, Shubman Gill named ICC Women\u2019s and Men\u2019s Player of Month for September 2026",
+        "url": "https://newsonair.gov.in/shafali-verma-shubman-gill-named-icc-womens-and-mens-player-of-month-for-september-2026/",
+        "published_date": "2026-10-13"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "GREEK",
+      "clue": "It is an adaptation of Homer\u2019s ancient ___ epic poem of the same name.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: Christopher Nolan Becomes 3rd Highest-Grossing Director With The Odyssey, Knocking Russo Brothers Out Of Top 3",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1311974",
+        "published_date": "2026-10-13"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 3,
+      "direction": "down",
+      "answer": "COUNCIL",
+      "clue": "Dr Murugan said that during these five years in the ___ of Ministers",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Dr L. Murugan resigns as Minister of State, Rajya Sabha member",
+        "url": "https://newsonair.gov.in/dr-l-murugan-resigns-as-minister-of-state-rajya-sabha-member/",
+        "published_date": "2026-10-13"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 3,
+      "col": 6,
+      "direction": "across",
+      "answer": "AYER",
+      "clue": "The movie is a survival thriller directed by David ___, featuring Brad in the lead role.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Heart Of The Beast Worldwide Box Office: Brad Pitt-Led Survival Thriller Is Set To Beat Avengers: Endgame Encore",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1311948",
+        "published_date": "2026-10-13"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "TROPHY",
+      "clue": "Ranji ___: Hyderabad drub Tripura by innings, 40 runs",
+      "topic": "sports",
+      "source": {
+        "title": "Ranji Trophy: Hyderabad drub Tripura by innings, 40 runs",
+        "url": "https://www.siasat.com/ranji-trophy-hyderabad-drub-tripura-by-innings-40-runs-3557434/",
+        "published_date": "2026-10-13"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "GILCHRIST",
+      "clue": "Roy ___: Caribbean pacer who led Hyderabad\u2019s Ranji attack",
+      "topic": "sports",
+      "source": {
+        "title": "Roy Gilchrist: Caribbean pacer who led Hyderabad\u2019s Ranji attack",
+        "url": "https://www.siasat.com/roy-gilchrist-caribbean-pacer-who-led-hyderabads-ranji-attack-3557454/",
+        "published_date": "2026-10-13"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "PLAYER"
+        },
+        {
+          "word": "2A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "7A",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "8A",
+          "guess": "GILCHRIST"
+        },
+        {
+          "word": "1D",
+          "guess": "MONTHLY"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "AYER"
+        },
+        {
+          "word": "4D",
+          "guess": "GREEK"
+        },
+        {
+          "word": "3D",
+          "guess": "PLAYER"
+        },
+        {
+          "word": "2A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "7A",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "8A",
+          "guess": "GILCHRIST"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "PLAYER"
+        },
+        {
+          "word": "2A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "7A",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "1D",
+          "guess": "HOUTHIS"
+        },
+        {
+          "word": "5D",
+          "guess": "COUNCIL"
+        },
+        {
+          "word": "8A",
+          "guess": "GILCHRIST"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

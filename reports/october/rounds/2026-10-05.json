@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "rounds/2026-10-05",
+  "news_date": "2026-10-05",
+  "grid": [
+    "####SURYA",
+    "########S",
+    "###A####I",
+    "###SATYAA",
+    "#H#S#R##N",
+    "#U#ATANU#",
+    "#K#M#V###",
+    "#U###E###",
+    "#MOBILITY"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 5,
+      "direction": "across",
+      "answer": "SURYA",
+      "clue": "CJI ___ Kant stresses compassion and accessibility in judicial process",
+      "topic": "current_affairs",
+      "source": {
+        "title": "CJI Surya Kant stresses compassion and accessibility in judicial process",
+        "url": "https://newsonair.gov.in/cji-surya-kant-stresses-compassion-and-accessibility-in-judicial-process/",
+        "published_date": "2026-10-05"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "ASIAN",
+      "clue": "___ Games 2026: India\u2019s next-gen stars announce arrival",
+      "topic": "sports",
+      "source": {
+        "title": "Asian Games 2026: India\u2019s next-gen stars announce arrival",
+        "url": "https://www.siasat.com/asian-games-2026-indias-next-gen-stars-announce-arrival-3552958/",
+        "published_date": "2026-10-05"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 4,
+      "direction": "down",
+      "answer": "ASSAM",
+      "clue": "Union Minister Sarbananda Sonowal flags off first international cargo vessel from ___ to Bangladesh",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Union Minister Sarbananda Sonowal flags off first international cargo vessel from Assam to Bangladesh",
+        "url": "https://newsonair.gov.in/union-minister-sarbananda-sonowal-flags-off-first-international-cargo-vessel-from-assam-to-bangladesh/",
+        "published_date": "2026-10-05"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 4,
+      "direction": "across",
+      "answer": "SATYAA",
+      "clue": "It stars Shobhinaw ___, Chandan Anand, Purnima Tiwari, and Vihaan Shedge in key roles.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Hanuman Ansh Worldwide Box Office Day 59: Beats Kartik Aaryan\u2019s Highest-Grossing Film & Chennai Express!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1310490",
+        "published_date": "2026-10-05"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 6,
+      "direction": "down",
+      "answer": "TRAVEL",
+      "clue": "NSO conducts India\u2019s first-ever Household ___ Survey",
+      "topic": "current_affairs",
+      "source": {
+        "title": "NSO conducts India\u2019s first-ever Household Travel Survey",
+        "url": "https://newsonair.gov.in/nso-conducts-indias-first-ever-household-travel-survey/",
+        "published_date": "2026-10-05"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 5,
+      "col": 2,
+      "direction": "down",
+      "answer": "HUKUM",
+      "clue": "Jailer 2 Trailer Review: Tiger Ka ___ Returns!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jailer 2 Trailer Review: Tiger Ka Hukum Returns! Rajinikanth Promises Bigger Villains, Bigger Action & A Box Office Storm",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1310466",
+        "published_date": "2026-10-05"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 4,
+      "direction": "across",
+      "answer": "ATANU",
+      "clue": "with Danish star Mathias Fullerton and two-time Olympian ___ Das adding international and Indian experience.",
+      "topic": "sports",
+      "source": {
+        "title": "After Asian Games, Indian archers turn to Archery Premier League",
+        "url": "https://www.siasat.com/after-asian-games-indian-archers-turn-to-archery-premier-league-3553016/",
+        "published_date": "2026-10-05"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "MOBILITY",
+      "clue": "These agreements are on Migration and ___ Partnership",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi, Swiss President Guy Parmelin hold talks, India and Switzerland sign five agreements",
+        "url": "https://newsonair.gov.in/pm-modi-to-hold-talks-with-swiss-president-guy-parmelin-in-new-delhi-today/",
+        "published_date": "2026-10-05"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ATANU"
+        },
+        {
+          "word": "3D",
+          "guess": "ASSAM"
+        },
+        {
+          "word": "5D",
+          "guess": "TRAVEL"
+        },
+        {
+          "word": "1A",
+          "guess": "SURYA"
+        },
+        {
+          "word": "6D",
+          "guess": "HUKUM"
+        },
+        {
+          "word": "2D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "SATYAA"
+        },
+        {
+          "word": "3D",
+          "guess": "ASSAM"
+        },
+        {
+          "word": "5D",
+          "guess": "TRAVEL"
+        },
+        {
+          "word": "1A",
+          "guess": "SURYA"
+        },
+        {
+          "word": "6D",
+          "guess": "HUKUM"
+        },
+        {
+          "word": "2D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ASSAM"
+        },
+        {
+          "word": "1A",
+          "guess": "SURYA"
+        },
+        {
+          "word": "5D",
+          "guess": "TRAVEL"
+        },
+        {
+          "word": "8A",
+          "guess": "MOBILITY"
+        },
+        {
+          "word": "6D",
+          "guess": "HUKUM"
+        },
+        {
+          "word": "2D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

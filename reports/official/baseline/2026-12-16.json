@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-12-16",
+  "news_date": "2026-12-16",
+  "grid": [
+    "SUPREME##",
+    "A####A###",
+    "U####L###",
+    "DOOMSDAY#",
+    "I##A#I##W",
+    "#NARAVANE",
+    "###V#E##V",
+    "###E#S##E",
+    "KHELO###R"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "SUPREME",
+      "clue": "___ Court says ad hoc appointments must have prior formal administrative sanction",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Supreme Court says ad hoc appointments must have prior formal administrative sanction",
+        "url": "https://newsonair.gov.in/supreme-court-says-ad-hoc-appointments-must-have-prior-formal-administrative-sanction/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "SAUDI",
+      "clue": "___ Arabia intercepts cruise missile fired towards capital Riyadh by Houthi rebels",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Saudi Arabia intercepts cruise missile fired towards capital Riyadh by Houthi rebels",
+        "url": "https://newsonair.gov.in/saudi-arabia-intercepts-cruise-missile-fired-towards-capital-riyadh-by-houthi-rebels/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "MALDIVES",
+      "clue": "including four countries (___, Sri Lanka, Timor-Leste and Bhutan) in WHO\u2019s South-East Asia Region.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "WHO certifies Bhutan as malaria-free after six decades of sustained commitment",
+        "url": "https://newsonair.gov.in/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-commitment/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "DOOMSDAY",
+      "clue": "and the negative reactions to ___ will attract more audience for the former.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dune 3 North America Box Office: Set To Outgross Dune\u2019s Entire Domestic Run In Less Than 5 Days?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1328495",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 4,
+      "col": 4,
+      "direction": "down",
+      "answer": "MARVEL",
+      "clue": "Unlike The Odyssey, Tom is the leading man in this ___ blockbuster.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tom Holland Box Office Report Card 2026: Delivers The Year\u2019s Two Biggest Hits & Walks Away With A Perfect Score",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1328541",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 5,
+      "col": 9,
+      "direction": "down",
+      "answer": "WEVER",
+      "clue": "PM Modi holds delegation-level talks with his Belgian counterpart Bart De ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi holds delegation-level talks with his Belgian counterpart Bart De Wever; Says, this visit is going to give strong impetus to India-EU ties across sectors",
+        "url": "https://newsonair.gov.in/pm-modi-holds-delegation-level-talks-with-his-belgian-counterpart-bart-de-wever-says-this-visit-is-going-to-give-strong-impetus-to-india-eu-ties-across-sectors/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 2,
+      "direction": "across",
+      "answer": "NARAVANE",
+      "clue": "Maharashtra\u2019s Nishad ___ won three gold medals in gymnastics",
+      "topic": "sports",
+      "source": {
+        "title": "Maharashtra retains top position in Khelo India Youth Games medal tally with 38 gold medals",
+        "url": "https://newsonair.gov.in/maharashtra-retains-top-position-in-khelo-india-youth-games-medal-tally-with-38-gold-medals/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "KHELO",
+      "clue": "Telangana celebrates landmark moment on Day 6 of 8th ___ India Youth Games 2026",
+      "topic": "sports",
+      "source": {
+        "title": "Telangana celebrates landmark moment on Day 6 of 8th Khelo India Youth Games 2026",
+        "url": "https://newsonair.gov.in/telangana-celebrates-landmark-moment-on-day-6-of-8th-khelo-india-youth-games-2026/",
+        "published_date": "2026-12-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "NARAVANE"
+        },
+        {
+          "word": "7A",
+          "guess": "KHELO"
+        },
+        {
+          "word": "1D",
+          "guess": "SAUDI"
+        },
+        {
+          "word": "5D",
+          "guess": "WEVER"
+        },
+        {
+          "word": "1A",
+          "guess": "SUPREME"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "7A",
+          "guess": "KHELO"
+        },
+        {
+          "word": "4D",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "1D",
+          "guess": "SAUDI"
+        },
+        {
+          "word": "1A",
+          "guess": "SUPREME"
+        },
+        {
+          "word": "5D",
+          "guess": "WEVER"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MALDIVES"
+        },
+        {
+          "word": "7A",
+          "guess": "KHELO"
+        },
+        {
+          "word": "1D",
+          "guess": "SAUDI"
+        },
+        {
+          "word": "1A",
+          "guess": "SUPREME"
+        },
+        {
+          "word": "5D",
+          "guess": "WEVER"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

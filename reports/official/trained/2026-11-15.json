@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-15",
+  "news_date": "2026-11-15",
+  "grid": [
+    "Y#ISLANDS",
+    "O##I#####",
+    "U##R#####",
+    "TELANGANA",
+    "H##J##R#R",
+    "######G#M",
+    "##LAKSHYA",
+    "######Y#S",
+    "#BOSEMAN#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "YOUTH",
+      "clue": "Logo and mascot for 8th edition of Khelo India ___ Games unveiled",
+      "topic": "sports",
+      "source": {
+        "title": "Logo and mascot for 8th edition of Khelo India Youth Games unveiled",
+        "url": "https://newsonair.gov.in/logo-and-mascot-for-8th-edition-of-khelo-india-youth-games-unveiled/",
+        "published_date": "2026-11-15"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 3,
+      "direction": "across",
+      "answer": "ISLANDS",
+      "clue": "thunderstorms accompanied by lightning and gusty winds over the Andaman and Nicobar ___ until tomorrow.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Depression over Bay of Bengal likely to intensify into severe cyclonic storm tomorrow, says IMD",
+        "url": "https://newsonair.gov.in/low-pressure-area-over-bay-of-bengal-likely-to-intensify-into-cyclonic-storm/",
+        "published_date": "2026-11-15"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "SIRAJ",
+      "clue": "Mount Maunganui: Pacers Mohammad ___ and Arshdeep Singh damaged New Zealand top-order \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "India Beat NZ by 22 runs in fifth ODI, clinch series 3-1",
+        "url": "https://www.siasat.com/india-beat-nz-by-22-runs-in-fifth-odi-clinch-series-3-1-3578263/",
+        "published_date": "2026-11-15"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "TELANGANA",
+      "clue": "73-yr-old ___ powerlifter adds two intl medals to tally",
+      "topic": "sports",
+      "source": {
+        "title": "73-yr-old Telangana powerlifter adds two intl medals to tally",
+        "url": "https://www.siasat.com/73-yr-old-telangana-powerlifter-adds-two-intl-medals-to-tally-3578301/",
+        "published_date": "2026-11-15"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 7,
+      "direction": "down",
+      "answer": "ARGHYA",
+      "clue": "Nepal: Sandhya ___ performed with religious fervour and devotion",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nepal: Sandhya Arghya performed with religious fervour and devotion",
+        "url": "https://newsonair.gov.in/nepal-sandhya-arghya-performed-with-religious-fervour-and-devotion/",
+        "published_date": "2026-11-15"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "answer": "ARMAS",
+      "clue": "Ana de ___\u2019 High-Profile Splits From Tom Cruise & Ben Affleck Have \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ana de Armas\u2019 High-Profile Splits From Tom Cruise & Ben Affleck Have One Uncomfortable Thing In Common \u2013 It\u2019s Not Age-Gap!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1319985",
+        "published_date": "2026-11-15"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 3,
+      "direction": "across",
+      "answer": "LAKSHYA",
+      "clue": "___ Sen clinches Kumamoto Masters Japan men\u2019s singles title",
+      "topic": "sports",
+      "source": {
+        "title": "Lakshya Sen clinches Kumamoto Masters Japan men\u2019s singles title",
+        "url": "https://newsonair.gov.in/lakshya-sen-clinches-kumamoto-masters-japan-mens-singles-title/",
+        "published_date": "2026-11-15"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "BOSEMAN",
+      "clue": "was released in 2022 after the death of Chadwick ___ .",
+      "topic": "entertainment",
+      "source": {
+        "title": "Doctor Strange vs Black Panther At Worldwide Box Office: Which MCU Franchise Has Collected More Across Its Two Movies?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1319937",
+        "published_date": "2026-11-15"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "5D",
+          "guess": "ARGHYA"
+        },
+        {
+          "word": "4A",
+          "guess": "TELANGANA"
+        },
+        {
+          "word": "1D",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "6D",
+          "guess": "ARMAS"
+        },
+        {
+          "word": "7A",
+          "guess": "LAKSHYA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "ARGHYA"
+        },
+        {
+          "word": "4A",
+          "guess": "TELANGANA"
+        },
+        {
+          "word": "1D",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "6D",
+          "guess": "ARMAS"
+        },
+        {
+          "word": "7A",
+          "guess": "LAKSHYA"
+        },
+        {
+          "word": "8A",
+          "guess": "BOSEMAN"
+        },
+        {
+          "word": "3D",
+          "guess": "ARMAS"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "ARGHYA"
+        },
+        {
+          "word": "4A",
+          "guess": "TELANGANA"
+        },
+        {
+          "word": "1D",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "2A",
+          "guess": "ISLANDS"
+        },
+        {
+          "word": "6D",
+          "guess": "ARMAS"
+        },
+        {
+          "word": "7A",
+          "guess": "LAKSHYA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

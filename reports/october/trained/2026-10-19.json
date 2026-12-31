@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-19",
+  "news_date": "2026-10-19",
+  "grid": [
+    "A####E#S#",
+    "RITVIK#E#",
+    "S####T#M#",
+    "H#A#RAVI#",
+    "I#R#A##N#",
+    "##AGARWAL",
+    "##B#T##R#",
+    "##I######",
+    "##A######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "ARSHI",
+      "clue": "Faridabad\u2019s ___ Gupta wins Mini Max title at FMSCI RMC India National Karting Championship 2026",
+      "topic": "sports",
+      "source": {
+        "title": "Faridabad\u2019s Arshi Gupta wins Mini Max title at FMSCI RMC India National Karting Championship 2026",
+        "url": "https://newsonair.gov.in/faridabads-arshi-gupta-wins-mini-max-title-at-fmsci-rmc-india-national-karting-championship-2026/",
+        "published_date": "2026-10-19"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "EKTA",
+      "clue": "___ Vishnoi wins 3 Gold medals at World Masters Classic & Equipped Powerlifting Championships in USA",
+      "topic": "sports",
+      "source": {
+        "title": "Ekta Vishnoi wins 3 Gold medals at World Masters Classic & Equipped Powerlifting Championships in USA",
+        "url": "https://newsonair.gov.in/ekta-vishnoi-wins-3-gold-medals-at-world-masters-classic-equipped-powerlifting-championships-in-usa/",
+        "published_date": "2026-10-19"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 8,
+      "direction": "down",
+      "answer": "SEMINAR",
+      "clue": "\u2026 Navy\u2019s flagship Naval Innovation and Indigenisation ___, Swavlamban 2026 in New Delhi.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Vice Chief of Naval Staff stresses indigenous technologies for combat readiness",
+        "url": "https://newsonair.gov.in/vice-chief-of-naval-staff-stresses-indigenous-technologies-for-combat-readiness/",
+        "published_date": "2026-10-19"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "RITVIK",
+      "clue": "and ___ Sahore in key roles.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Prahaar Box Office Collection Day 3: Beats Opening Weekend Of Badhaai Do & 2 More Rajkummar Rao\u2019s Post-COVID Releases!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1313043",
+        "published_date": "2026-10-19"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 3,
+      "direction": "down",
+      "answer": "ARABIA",
+      "clue": "India and Saudi ___ review progress of proposed electricity interconnection initiative",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India and Saudi Arabia review progress of proposed electricity interconnection initiative",
+        "url": "https://newsonair.gov.in/india-and-saudi-arabia-review-progress-of-proposed-electricity-interconnection-initiative/",
+        "published_date": "2026-10-19"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 5,
+      "direction": "across",
+      "answer": "RAVI",
+      "clue": "In para Swimming, ___ Karthik won silver medal in men\u2019s 100 m Freestyle S13 event.",
+      "topic": "sports",
+      "source": {
+        "title": "India wins 11 medals, including four gold, on day one of Asian Para Games 2026",
+        "url": "https://newsonair.gov.in/india-wins-11-medals-including-four-gold-on-day-one-of-asian-para-games-2026/",
+        "published_date": "2026-10-19"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 5,
+      "direction": "down",
+      "answer": "RAAT",
+      "clue": "Latest OTT Releases This Week (October 19- October 25): Gajab ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Latest OTT Releases This Week (October 19- October 25): Gajab Raat, Dorothy, Nobody Wants This 3 & More To Stream Online",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1312866",
+        "published_date": "2026-10-19"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 3,
+      "direction": "across",
+      "answer": "AGARWAL",
+      "clue": "PM Modi congratulates Indian shooter Mona ___ on winning Gold at Asian Para Games 2026",
+      "topic": "sports",
+      "source": {
+        "title": "PM Modi congratulates Indian shooter Mona Agarwal on winning Gold at Asian Para Games 2026",
+        "url": "https://newsonair.gov.in/pm-modi-congratulates-indian-shooter-mona-agarwal-on-winning-gold-at-asian-para-games-2026/",
+        "published_date": "2026-10-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "AGARWAL"
+        },
+        {
+          "word": "5D",
+          "guess": "ARABIA"
+        },
+        {
+          "word": "6A",
+          "guess": "RAVI"
+        },
+        {
+          "word": "1D",
+          "guess": "ARSHI"
+        },
+        {
+          "word": "6D",
+          "guess": "RAAT"
+        },
+        {
+          "word": "2D",
+          "guess": "EKTA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "AGARWAL"
+        },
+        {
+          "word": "5D",
+          "guess": "ARABIA"
+        },
+        {
+          "word": "1D",
+          "guess": "ARSHI"
+        },
+        {
+          "word": "6D",
+          "guess": "RAAT"
+        },
+        {
+          "word": "2D",
+          "guess": "EKTA"
+        },
+        {
+          "word": "4A",
+          "guess": "RITVIK"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SEMINAR"
+        },
+        {
+          "word": "7A",
+          "guess": "AGARWAL"
+        },
+        {
+          "word": "5D",
+          "guess": "ARABIA"
+        },
+        {
+          "word": "1D",
+          "guess": "ARSHI"
+        },
+        {
+          "word": "6D",
+          "guess": "RAAT"
+        },
+        {
+          "word": "2D",
+          "guess": "EKTA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

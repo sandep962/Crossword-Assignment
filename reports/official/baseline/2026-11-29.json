@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-11-29",
+  "news_date": "2026-11-29",
+  "grid": [
+    "####S####",
+    "N###ASIAN",
+    "A###N###I",
+    "RUSSIAN#K",
+    "N#U#A###I",
+    "I#R#####T",
+    "A#JOLLY#A",
+    "##I######",
+    "#STANDARD"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "SANIA",
+      "clue": "___ Mirza to join Telangana Global Investment Summit",
+      "topic": "sports",
+      "source": {
+        "title": "Sania Mirza to join Telangana Global Investment Summit",
+        "url": "https://www.siasat.com/sania-mirza-to-join-telangana-global-investment-summit-3589887/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "NARNIA",
+      "clue": "___: Why Was It Always Winter But Never Christmas?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Narnia: Why Was It Always Winter But Never Christmas? The White Witch\u2019s Curse, Explained",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1323770",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 5,
+      "direction": "across",
+      "answer": "ASIAN",
+      "clue": "India defeat China 3-1 to win Women\u2019s ___ Champions Trophy for fourth time",
+      "topic": "sports",
+      "source": {
+        "title": "India defeat China 3-1 to win Women\u2019s Asian Champions Trophy for fourth time",
+        "url": "https://newsonair.gov.in/india-defeat-china-3-1-to-win-womens-asian-champions-trophy-for-fourth-time/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "NIKITA",
+      "clue": "Octopus Ending Explained: Where Did ___ Disappear & Who Killed Shalini?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Octopus Ending Explained: Where Did Nikita Disappear & Who Killed Shalini?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1323866",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "RUSSIAN",
+      "clue": "___ strikes kill three, injure over dozen across Ukraine",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Russian strikes kill three, injure over dozen across Ukraine",
+        "url": "https://newsonair.gov.in/russian-strikes-kill-three-injure-over-dozen-across-ukraine/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 3,
+      "direction": "down",
+      "answer": "SURJIT",
+      "clue": "Punjab Police clinch 43rd Indian Oil Servo ___ Hockey Tournament title",
+      "topic": "sports",
+      "source": {
+        "title": "Punjab Police clinch 43rd Indian Oil Servo Surjit Hockey Tournament title",
+        "url": "https://newsonair.gov.in/punjab-police-clinch-43rd-indian-oil-servo-surjit-hockey-tournament-title/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 3,
+      "direction": "across",
+      "answer": "JOLLY",
+      "clue": "and the doubles duo Treesa ___ and Gayatri Gopichand",
+      "topic": "sports",
+      "source": {
+        "title": "Badminton: India\u2019s Tanvi Sharma, Treesa-Gayatri end campaign as runners-up in Lucknow",
+        "url": "https://newsonair.gov.in/badminton-indias-tanvi-sharma-treesa-gayatri-end-campaign-as-runners-up-in-lucknow/",
+        "published_date": "2026-11-29"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "STANDARD",
+      "clue": "Voting will continue until 12:30 AM Indian ___ Time.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Voting underway in Spain for General Election; Affordable housing, rising living cost and immigration main issues",
+        "url": "https://newsonair.gov.in/polling-underway-in-spain-for-general-election/",
+        "published_date": "2026-11-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "NIKITA"
+        },
+        {
+          "word": "3A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "6D",
+          "guess": "SURJIT"
+        },
+        {
+          "word": "7A",
+          "guess": "JOLLY"
+        },
+        {
+          "word": "1D",
+          "guess": "SANIA"
+        },
+        {
+          "word": "5A",
+          "guess": "RUSSIAN"
+        },
+        {
+          "word": "2D",
+          "guess": "NARNIA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "NIKITA"
+        },
+        {
+          "word": "3A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "6D",
+          "guess": "SURJIT"
+        },
+        {
+          "word": "1D",
+          "guess": "SANIA"
+        },
+        {
+          "word": "5A",
+          "guess": "RUSSIAN"
+        },
+        {
+          "word": "2D",
+          "guess": "NARNIA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "NIKITA"
+        },
+        {
+          "word": "3A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "6D",
+          "guess": "SURJIT"
+        },
+        {
+          "word": "8A",
+          "guess": "STANDARD"
+        },
+        {
+          "word": "1D",
+          "guess": "SANIA"
+        },
+        {
+          "word": "5A",
+          "guess": "RUSSIAN"
+        },
+        {
+          "word": "2D",
+          "guess": "NARNIA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    }
+  ]
+}

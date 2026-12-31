@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-18",
+  "news_date": "2026-11-18",
+  "grid": [
+    "########P",
+    "#B#ARABIA",
+    "#O#N##A#L",
+    "COUNCIL#E",
+    "#N#A##E#S",
+    "######N#T",
+    "###SOOD#I",
+    "######R#N",
+    "LAKSHYA#E"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "PALESTINE",
+      "clue": "India complains to AFC over racist gesture by ___ player",
+      "topic": "sports",
+      "source": {
+        "title": "India complains to AFC over racist gesture by Palestine player",
+        "url": "https://www.siasat.com/india-complains-to-afc-over-racist-gesture-by-palestine-player-3580178/",
+        "published_date": "2026-11-18"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 2,
+      "direction": "down",
+      "answer": "BOON",
+      "clue": "Greenberg and ___ said participation in the forum would be voluntary for \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "Warner calls for open public enquiry into Sandpapergate",
+        "url": "https://www.siasat.com/warner-calls-for-open-public-enquiry-into-sandpapergate-3580031/",
+        "published_date": "2026-11-18"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 4,
+      "direction": "across",
+      "answer": "ARABIA",
+      "clue": "Saudi ___ begins 15 pc Saudisation quota for 12 sports professions",
+      "topic": "sports",
+      "source": {
+        "title": "Saudi Arabia begins 15 pc Saudisation quota for 12 sports professions",
+        "url": "https://www.siasat.com/saudi-begins-15-pc-saudisation-quota-for-12-sports-professions-3580844/",
+        "published_date": "2026-11-18"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 4,
+      "direction": "down",
+      "answer": "ANNA",
+      "clue": "Simmons and ___ Lambe also appear in key roles in the survival thriller.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Heart Of The Beast Worldwide Box Office: Surpasses Lifetime Total Of Denzel Washington\u2019s 2023 Action-Thriller",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1320779",
+        "published_date": "2026-11-18"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 7,
+      "direction": "down",
+      "answer": "BALENDRA",
+      "clue": "Nepal: Indian Ambassador discusses forthcoming high-level visit with PM ___ Shah",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nepal: Indian Ambassador discusses forthcoming high-level visit with PM Balendra Shah",
+        "url": "https://newsonair.gov.in/nepal-indian-ambassador-discusses-forthcoming-high-level-visit-with-pm-balendra-shah/",
+        "published_date": "2026-11-18"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "COUNCIL",
+      "clue": "PM Modi chairs ___ of Ministers\u2019 meeting to review good governance initiatives",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi chairs Council of Ministers\u2019 meeting to review good governance initiatives",
+        "url": "https://newsonair.gov.in/pm-modi-chairs-council-of-ministers-meeting-to-review-good-governance-initiatives/",
+        "published_date": "2026-11-18"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 4,
+      "direction": "across",
+      "answer": "SOOD",
+      "clue": "Ajay Kumar ___, Secretary, Department of Biotechnology, Dr Rajesh S.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Science and Technology Minister\u00a0 calls for taking science beyond labs to empower youth and startups",
+        "url": "https://newsonair.gov.in/science-and-technology-minister-calls-for-taking-science-beyond-labs-to-empower-youth-and-startups/",
+        "published_date": "2026-11-18"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "LAKSHYA",
+      "clue": "___ Sen and K Srikanth advance to Men\u2019s Singles second round of Hong Kong Super 500",
+      "topic": "sports",
+      "source": {
+        "title": "Badminton: Lakshya Sen and K Srikanth advance to Men\u2019s Singles second round of Hong Kong Super 500",
+        "url": "https://newsonair.gov.in/badminton-indian-shuttler-lakshya-sen-advances-to-second-round-of-mens-singles-of-hong-kong-super/",
+        "published_date": "2026-11-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "COUNCIL"
+        },
+        {
+          "word": "2D",
+          "guess": "BOON"
+        },
+        {
+          "word": "4D",
+          "guess": "BALENDRA"
+        },
+        {
+          "word": "3A",
+          "guess": "ARABIA"
+        },
+        {
+          "word": "1D",
+          "guess": "PALESTINE"
+        },
+        {
+          "word": "7A",
+          "guess": "LAKSHYA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "COUNCIL"
+        },
+        {
+          "word": "3D",
+          "guess": "ANNA"
+        },
+        {
+          "word": "4D",
+          "guess": "BALENDRA"
+        },
+        {
+          "word": "3A",
+          "guess": "ARABIA"
+        },
+        {
+          "word": "1D",
+          "guess": "PALESTINE"
+        },
+        {
+          "word": "7A",
+          "guess": "LAKSHYA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SOOD"
+        },
+        {
+          "word": "5A",
+          "guess": "COUNCIL"
+        },
+        {
+          "word": "4D",
+          "guess": "BALENDRA"
+        },
+        {
+          "word": "3A",
+          "guess": "ARABIA"
+        },
+        {
+          "word": "1D",
+          "guess": "PALESTINE"
+        },
+        {
+          "word": "7A",
+          "guess": "LAKSHYA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

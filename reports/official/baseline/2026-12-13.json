@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-12-13",
+  "news_date": "2026-12-13",
+  "grid": [
+    "S##FORCE#",
+    "U#####A#V",
+    "P###G#P#I",
+    "E##ROTTEN",
+    "R###E#A#E",
+    "GOYAL#I#S",
+    "I#####N#H",
+    "R###WEST#",
+    "L########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "SUPERGIRL",
+      "clue": "It was followed by ___, which is the lowest-grossing movie in the new DCU.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday Box Office Projection: Could Outgross James Gunn\u2019s New DCU\u2019s Combined Worldwide Haul In Its Opening Weekend",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1325798",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 4,
+      "direction": "across",
+      "answer": "FORCE",
+      "clue": "Overhauled AN-32 transport aircraft handed over to Indian Air ___ in Kanpur",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Overhauled AN-32 transport aircraft handed over to Indian Air Force in Kanpur",
+        "url": "https://newsonair.gov.in/overhauled-an-32-transport-aircraft-handed-over-to-indian-air-force-in-kanpur/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "CAPTAINS",
+      "clue": "During his interaction with media, Gambhir made pointed remarks about former India ___ and a Commentator.",
+      "topic": "sports",
+      "source": {
+        "title": "BCCI issues 15-point advisory to players, support staff on media interactions",
+        "url": "https://newsonair.gov.in/bcci-issues-15-point-advisory-to-players-support-staff-on-media-interactions/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "VINESH",
+      "clue": "Delhi High Court allows ___ Phogat to participate in Haryana wrestling trials",
+      "topic": "sports",
+      "source": {
+        "title": "Delhi High Court allows Vinesh Phogat to participate in Haryana wrestling trials",
+        "url": "https://newsonair.gov.in/delhi-high-court-allows-vinesh-phogat-to-participate-in-haryana-wrestling-trials/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 5,
+      "direction": "down",
+      "answer": "GOEL",
+      "clue": "Co-starring Laapataa Ladies actress Nitanshi ___ as the female lead",
+      "topic": "entertainment",
+      "source": {
+        "title": "Hero Ki Horrorine Box Office: Govinda\u2019s Son Yashvardhan Ahuja Needs Only 1.8 Crore Opening To Enter The Top 10 Male Debuts Since 2010!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1327116",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 4,
+      "direction": "across",
+      "answer": "ROTTEN",
+      "clue": "Project Hail Mary received strong ratings from the critics and audience on ___ Tomatoes.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ryan Gosling Box Office Report Card 2026: How Project Hail Mary Turned His Lone Release Into A Winning Year",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1327702",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 1,
+      "direction": "across",
+      "answer": "GOYAL",
+      "clue": "India-Canada CEPA to boost investments, generate jobs in India: Piyush ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India-Canada CEPA to boost investments, generate jobs in India: Piyush Goyal",
+        "url": "https://newsonair.gov.in/india-canada-cepa-to-boost-investments-generate-jobs-in-india-piyush-goyal/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 5,
+      "direction": "across",
+      "answer": "WEST",
+      "clue": "Khelo Tripura Para Games conclude in Agartala; ___ District emerges champion",
+      "topic": "sports",
+      "source": {
+        "title": "Khelo Tripura Para Games conclude in Agartala; West District emerges champion",
+        "url": "https://newsonair.gov.in/khelo-tripura-para-games-conclude-in-agartala-west-district-emerges-champion/",
+        "published_date": "2026-12-13"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "VINESH"
+        },
+        {
+          "word": "8A",
+          "guess": "WEST"
+        },
+        {
+          "word": "3D",
+          "guess": "CAPTAINS"
+        },
+        {
+          "word": "2A",
+          "guess": "FORCE"
+        },
+        {
+          "word": "7A",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "VINESH"
+        },
+        {
+          "word": "8A",
+          "guess": "WEST"
+        },
+        {
+          "word": "5D",
+          "guess": "GOEL"
+        },
+        {
+          "word": "1D",
+          "guess": "SUPERGIRL"
+        },
+        {
+          "word": "6A",
+          "guess": "ROTTEN"
+        },
+        {
+          "word": "2A",
+          "guess": "FORCE"
+        },
+        {
+          "word": "7A",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "VINESH"
+        },
+        {
+          "word": "8A",
+          "guess": "WEST"
+        },
+        {
+          "word": "2A",
+          "guess": "FORCE"
+        },
+        {
+          "word": "7A",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "6A",
+          "guess": "CARBON"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

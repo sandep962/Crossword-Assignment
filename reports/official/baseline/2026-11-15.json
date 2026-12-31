@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-11-15",
+  "news_date": "2026-11-15",
+  "grid": [
+    "JULY#####",
+    "#L##S####",
+    "#V##A#P#S",
+    "PARAN#I#A",
+    "E###D#C#A",
+    "O###H#T#T",
+    "P###YOUTH",
+    "L###A#R##",
+    "E#####E##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "JULY",
+      "clue": "who served as an officer in the State Bank of India, retired in ___ 2013.",
+      "topic": "sports",
+      "source": {
+        "title": "73-yr-old Telangana powerlifter adds two intl medals to tally",
+        "url": "https://www.siasat.com/73-yr-old-telangana-powerlifter-adds-two-intl-medals-to-tally-3578301/",
+        "published_date": "2026-11-15"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "answer": "ULVA",
+      "clue": "Mohit ___ struck a boundary to seal India\u2019s record-extending ninth title.",
+      "topic": "sports",
+      "source": {
+        "title": "India win Under-19 Asia Cup in thrilling last-ball finish; PM Modi congratulates team",
+        "url": "https://newsonair.gov.in/india-win-under-19-asia-cup-in-thrilling-last-ball-finish/",
+        "published_date": "2026-11-15"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 5,
+      "direction": "down",
+      "answer": "SANDHYA",
+      "clue": "Nepal: ___ Arghya performed with religious fervour and devotion",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nepal: Sandhya Arghya performed with religious fervour and devotion",
+        "url": "https://newsonair.gov.in/nepal-sandhya-arghya-performed-with-religious-fervour-and-devotion/",
+        "published_date": "2026-11-15"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 7,
+      "direction": "down",
+      "answer": "PICTURE",
+      "clue": "It won several accolades, including the Best ___ nomination at the 91st Academy Awards.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Doctor Strange vs Black Panther At Worldwide Box Office: Which MCU Franchise Has Collected More Across Its Two Movies?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1319937",
+        "published_date": "2026-11-15"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "answer": "SAATH",
+      "clue": "Mantra of \u2018Sabka ___, Sabka Vikas\u2019 instils new self-confidence among poor: PM Modi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Mantra of \u2018Sabka Saath, Sabka Vikas\u2019 instils new self-confidence among\u00a0 poor: PM Modi",
+        "url": "https://newsonair.gov.in/janjatiya-gaurav-diwas-has-become-a-national-celebration-pm-modi/",
+        "published_date": "2026-11-15"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "PARAN",
+      "clue": "This will be followed by the ___ of the 36-hour-long fast",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Devotees offer Arghya to setting Sun amid mesmerising atmosphere of faith and devotion",
+        "url": "https://newsonair.gov.in/chhath-puja-enters-third-day-with-sandhya-arghya/",
+        "published_date": "2026-11-15"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 1,
+      "direction": "down",
+      "answer": "PEOPLE",
+      "clue": "According to ___ , de Armas initiated the breakup.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ana de Armas\u2019 High-Profile Splits From Tom Cruise & Ben Affleck Have One Uncomfortable Thing In Common \u2013 It\u2019s Not Age-Gap!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1319985",
+        "published_date": "2026-11-15"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 5,
+      "direction": "across",
+      "answer": "YOUTH",
+      "clue": "Logo and mascot for 8th edition of Khelo India ___ Games unveiled",
+      "topic": "sports",
+      "source": {
+        "title": "Logo and mascot for 8th edition of Khelo India Youth Games unveiled",
+        "url": "https://newsonair.gov.in/logo-and-mascot-for-8th-edition-of-khelo-india-youth-games-unveiled/",
+        "published_date": "2026-11-15"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "SAATH"
+        },
+        {
+          "word": "3D",
+          "guess": "SANDHYA"
+        },
+        {
+          "word": "7A",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "2D",
+          "guess": "ULVA"
+        },
+        {
+          "word": "1A",
+          "guess": "JULY"
+        },
+        {
+          "word": "6D",
+          "guess": "CLINCH"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "PICTURE"
+        },
+        {
+          "word": "5D",
+          "guess": "SAATH"
+        },
+        {
+          "word": "7A",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "3D",
+          "guess": "SANDHYA"
+        },
+        {
+          "word": "6D",
+          "guess": "PEOPLE"
+        },
+        {
+          "word": "1A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "PARAN"
+        },
+        {
+          "word": "5D",
+          "guess": "SAATH"
+        },
+        {
+          "word": "7A",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "3D",
+          "guess": "SANDHYA"
+        },
+        {
+          "word": "1A",
+          "guess": "DHAR"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

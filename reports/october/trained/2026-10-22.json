@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-22",
+  "news_date": "2026-10-22",
+  "grid": [
+    "#####KHAN",
+    "#####U###",
+    "F####M###",
+    "R##ROAD##",
+    "E##A#R###",
+    "N##H##M#E",
+    "CHAUDHARY",
+    "H##L##T#E",
+    "######T#S"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 6,
+      "direction": "across",
+      "answer": "KHAN",
+      "clue": "Suhel Ajaz ___ and Head of the Department for Cooperation with South Asian",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India and Uzbekistan agree to strengthen cooperation against terrorism and regional security threats",
+        "url": "https://newsonair.gov.in/india-and-uzbekistan-agree-to-strengthen-cooperation-against-terrorism-and-regional-security-threats/",
+        "published_date": "2026-10-22"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "KUMAR",
+      "clue": "Asian Para Games: Sheetal Devi, Toman ___ Win Compound Mixed Team Gold for India",
+      "topic": "sports",
+      "source": {
+        "title": "Asian Para Games: Sheetal Devi, Toman Kumar Win Compound Mixed Team Gold for India",
+        "url": "https://newsonair.gov.in/asian-para-games-sheetal-devi-toman-kumar-win-compound-mixed-team-gold-for-india/",
+        "published_date": "2026-10-22"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 3,
+      "col": 1,
+      "direction": "down",
+      "answer": "FRENCH",
+      "clue": "P V Sindhu Battles Past Thailand\u2019s Supanida Katethong to Advance at ___ Open",
+      "topic": "sports",
+      "source": {
+        "title": "P V Sindhu Battles Past Thailand\u2019s Supanida Katethong to Advance at French Open",
+        "url": "https://newsonair.gov.in/p-v-sindhu-battles-past-thailands-supanida-katethong-to-advance-at-french-open/",
+        "published_date": "2026-10-22"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 4,
+      "col": 4,
+      "direction": "across",
+      "answer": "ROAD",
+      "clue": "___ Ministry proposes mandatory emergency braking systems for all new car models from October 2030",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Road Ministry proposes mandatory emergency braking systems for all new car models from October 2030",
+        "url": "https://newsonair.gov.in/road-ministry-proposes-mandatory-emergency-braking-systems-for-all-new-car-models-from-october-2030/",
+        "published_date": "2026-10-22"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 4,
+      "col": 4,
+      "direction": "down",
+      "answer": "RAHUL",
+      "clue": "Varun Bhati bagging silver and ___ securing bronze.",
+      "topic": "sports",
+      "source": {
+        "title": "India wins 26 medals at Asian Para Games, takes tally to 88 with 21 gold",
+        "url": "https://newsonair.gov.in/india-wins-26-medals-at-asian-para-games-takes-tally-to-88-with-21-gold/",
+        "published_date": "2026-10-22"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 6,
+      "col": 7,
+      "direction": "down",
+      "answer": "MATT",
+      "clue": "The film follows rising movie star ___ Hagen",
+      "topic": "entertainment",
+      "source": {
+        "title": "Clayface North America Box Office: Here\u2019s How Much DC\u2019s R-Rated Horror Must Earn To Break Into The Top 10",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1313557",
+        "published_date": "2026-10-22"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 6,
+      "col": 9,
+      "direction": "down",
+      "answer": "EYES",
+      "clue": "___: 5 Reasons This SonyLIV Malayalam Thriller Is Worth Watching",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eyes: 5 Reasons This SonyLIV Malayalam Thriller Is Worth Watching",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1313566",
+        "published_date": "2026-10-22"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "CHAUDHARY",
+      "clue": "Asian Para Games: Suvarna Raj Clinches Gold, Swati ___ Wins Silver for India",
+      "topic": "sports",
+      "source": {
+        "title": "Asian Para Games: Suvarna Raj Clinches Gold, Swati Chaudhary Wins Silver for India",
+        "url": "https://newsonair.gov.in/asian-para-games-suvarna-raj-clinches-gold-swati-chaudhary-wins-silver-for-india/",
+        "published_date": "2026-10-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "6A",
+          "guess": "CHAUDHARY"
+        },
+        {
+          "word": "3D",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "3A",
+          "guess": "ROAD"
+        },
+        {
+          "word": "2D",
+          "guess": "FRENCH"
+        },
+        {
+          "word": "5D",
+          "guess": "EYES"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "6A",
+          "guess": "CHAUDHARY"
+        },
+        {
+          "word": "3A",
+          "guess": "ROAD"
+        },
+        {
+          "word": "2D",
+          "guess": "FRENCH"
+        },
+        {
+          "word": "5D",
+          "guess": "EYES"
+        },
+        {
+          "word": "4D",
+          "guess": "MATT"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "6A",
+          "guess": "CHAUDHARY"
+        },
+        {
+          "word": "1A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "3A",
+          "guess": "ROAD"
+        },
+        {
+          "word": "2D",
+          "guess": "FRENCH"
+        },
+        {
+          "word": "5D",
+          "guess": "EYES"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

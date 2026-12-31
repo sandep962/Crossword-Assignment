@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-01",
+  "news_date": "2026-11-01",
+  "grid": [
+    "#########",
+    "S#####D#V",
+    "U#B###I#A",
+    "PRIYA#W#I",
+    "E#T#L#A#S",
+    "R#E#W#L#H",
+    "##N#ASIAN",
+    "####Y###A",
+    "#KHESAR#W"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "SUPER",
+      "clue": "PV Sindhu wins second title of season, clinches Hylo Open ___ 500 crown",
+      "topic": "sports",
+      "source": {
+        "title": "PV Sindhu wins second title of season, clinches Hylo Open Super 500 crown",
+        "url": "https://newsonair.gov.in/pv-sindhu-wins-second-title-of-season-clinches-hylo-open-super-500-crown/",
+        "published_date": "2026-11-01"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 7,
+      "direction": "down",
+      "answer": "DIWALI",
+      "clue": "With roughly 3.5 days remaining before its worldwide release on November 5 (___ 2026)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana Box Office Day 1 Advance Booking (4 Days To Go): 42 Houseful Shows, With 4.5 Lakh Sold Tickets \u2013 Yash\u2019s Dominance Visible In Pre-Sales!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1314458",
+        "published_date": "2026-11-01"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "VAISHNAW",
+      "clue": "India\u2019s first Swadeshi bullet train design ready: Ashwini ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India\u2019s first Swadeshi bullet train design ready: Ashwini Vaishnaw",
+        "url": "https://newsonair.gov.in/indias-first-swadeshi-bullet-train-design-ready-ashwini-vaishnaw/",
+        "published_date": "2026-11-01"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 3,
+      "direction": "down",
+      "answer": "BITEN",
+      "clue": "Indian Army\u2019s ___ Singh wins Ironman 70.3 Goa 2026, sets new course record",
+      "topic": "sports",
+      "source": {
+        "title": "Indian Army\u2019s Biten Singh wins Ironman 70.3 Goa 2026, sets new course record",
+        "url": "https://newsonair.gov.in/indian-armys-biten-singh-wins-ironman-70-3-goa-2026-sets-new-course-record/",
+        "published_date": "2026-11-01"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "PRIYA",
+      "clue": "Tania Rani and ___ Gurjar winning silver medals and Aditya Wadhwa securing bronze.",
+      "topic": "sports",
+      "source": {
+        "title": "Indian archers win three silver and one bronze at Swiss Open IWS Championship",
+        "url": "https://newsonair.gov.in/india-wins-two-silver-and-one-bronze-at-swiss-open-iws-archery-championship/",
+        "published_date": "2026-11-01"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 5,
+      "direction": "down",
+      "answer": "ALWAYS",
+      "clue": "Love ___ Web Series Review: Both Magic & Logic Lose In This Unimpressive Fantasy Drama",
+      "topic": "entertainment",
+      "source": {
+        "title": "Love Always Web Series Review: Both Magic & Logic Lose In This Unimpressive Fantasy Drama",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1315128",
+        "published_date": "2026-11-01"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 5,
+      "direction": "across",
+      "answer": "ASIAN",
+      "clue": "___ Hockey Championship: India register fourth consecutive victory, defeat Malaysia 4-2",
+      "topic": "sports",
+      "source": {
+        "title": "Asian Hockey Championship: India register fourth consecutive victory, defeat Malaysia 4-2",
+        "url": "https://newsonair.gov.in/asian-hockey-championship-india-register-fourth-consecutive-victory-defeat-malaysia-4-2/",
+        "published_date": "2026-11-01"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "KHESAR",
+      "clue": "led by the King of Bhutan, Jigme ___ Namgyel Wangchuk today.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Minority Affairs Minister Kiren Rijiju represents India at consecration ceremony of 108 Stupas in Bhutan",
+        "url": "https://newsonair.gov.in/minority-affairs-minister-kiren-rijiju-represents-india-at-consecration-ceremony-of-108-stupas-in-bhutan/",
+        "published_date": "2026-11-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "PRIYA"
+        },
+        {
+          "word": "1D",
+          "guess": "SUPER"
+        },
+        {
+          "word": "4D",
+          "guess": "BITEN"
+        },
+        {
+          "word": "7A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "6D",
+          "guess": "ALWAYS"
+        },
+        {
+          "word": "3D",
+          "guess": "VAISHNAW"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SUPER"
+        },
+        {
+          "word": "4D",
+          "guess": "BITEN"
+        },
+        {
+          "word": "7A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "2D",
+          "guess": "DIWALI"
+        },
+        {
+          "word": "6D",
+          "guess": "ALWAYS"
+        },
+        {
+          "word": "3D",
+          "guess": "VAISHNAW"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "KHESAR"
+        },
+        {
+          "word": "1D",
+          "guess": "SUPER"
+        },
+        {
+          "word": "4D",
+          "guess": "BITEN"
+        },
+        {
+          "word": "7A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "6D",
+          "guess": "ALWAYS"
+        },
+        {
+          "word": "3D",
+          "guess": "VAISHNAW"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

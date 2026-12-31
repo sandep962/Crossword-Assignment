@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-11-07",
+  "news_date": "2026-11-07",
+  "grid": [
+    "#S#AMIT#O",
+    "#R####E#B",
+    "#I##B#S#S",
+    "#N#BLYTHE",
+    "#A##A#S#S",
+    "#T##C###S",
+    "SHEIKH##I",
+    "########O",
+    "#####IRAN"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "answer": "SRINATH",
+      "clue": "Ishant Sharma, Javagal ___ and Jasprit Bumrah.",
+      "topic": "sports",
+      "source": {
+        "title": "Mohammed Shami retires from Test cricket after 13-year career",
+        "url": "https://newsonair.gov.in/mohammed-shami-retires-from-test-cricket-after-13-year-career/",
+        "published_date": "2026-11-07"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 4,
+      "direction": "across",
+      "answer": "AMIT",
+      "clue": "HM ___ Shah reviews multiple facets of state and national security at high-level meeting in Ahmedabad",
+      "topic": "current_affairs",
+      "source": {
+        "title": "HM Amit Shah reviews multiple facets of state and national security at high-level meeting in Ahmedabad",
+        "url": "https://newsonair.gov.in/hm-amit-shah-reviews-multiple-facets-of-state-and-national-security-at-high-level-meeting-in-ahmedabad/",
+        "published_date": "2026-11-07"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "TESTS",
+      "clue": "Mohammed Shami retires from ___, continues in white-ball cricket",
+      "topic": "sports",
+      "source": {
+        "title": "Mohammed Shami retires from Tests, continues in white-ball cricket",
+        "url": "https://www.siasat.com/mohammed-shami-retires-from-tests-continues-in-white-ball-cricket-3571066/",
+        "published_date": "2026-11-07"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "OBSESSION",
+      "clue": "Therefore, it will finish its run behind ___ .",
+      "topic": "entertainment",
+      "source": {
+        "title": "Resident Evil Worldwide Box Office: Officially Surpasses Backrooms To Become 2026\u2019s 2nd Biggest Horror Hit",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1317474",
+        "published_date": "2026-11-07"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 5,
+      "direction": "down",
+      "answer": "BLACK",
+      "clue": "The trio clinically decimated the ___ Caps for 134 in just 41 overs.",
+      "topic": "sports",
+      "source": {
+        "title": "Rahul saves the day as India take 2-0 lead over New Zealand",
+        "url": "https://www.siasat.com/rahul-saves-the-day-as-india-take-2-0-lead-over-new-zealand-3571311/",
+        "published_date": "2026-11-07"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 4,
+      "direction": "across",
+      "answer": "BLYTHE",
+      "clue": "Robert De Niro, Ben Stiller, Owen Wilson, ___ Danner",
+      "topic": "entertainment",
+      "source": {
+        "title": "Focker In-Law Early Reviews Out: Ariana Grande\u2019s Performance Is Winning Hearts, But How Does The Comedy Fare Overall?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1317442",
+        "published_date": "2026-11-07"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "SHEIKH",
+      "clue": "UAE Vice President and Ruler of Dubai, ___ Mohammed bin Rashid Al Maktoum",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Global leaders and diplomats extend greetings on Diwali",
+        "url": "https://newsonair.gov.in/global-leaders-and-diplomats-extend-greetings-on-diwali/",
+        "published_date": "2026-11-07"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 6,
+      "direction": "across",
+      "answer": "IRAN",
+      "clue": "US establishes new task force to curb land-based transportation of advanced weapons by ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US establishes new task force to curb land-based transportation of\u00a0 advanced weapons by Iran",
+        "url": "https://newsonair.gov.in/us-establishes-new-task-force-to-curb-land-based-transportation-of-advanced-weapons-by-iran/",
+        "published_date": "2026-11-07"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "BLACK"
+        },
+        {
+          "word": "3D",
+          "guess": "TESTS"
+        },
+        {
+          "word": "2A",
+          "guess": "AMIT"
+        },
+        {
+          "word": "8A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "1D",
+          "guess": "SRINATH"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "TESTS"
+        },
+        {
+          "word": "2A",
+          "guess": "AMIT"
+        },
+        {
+          "word": "6A",
+          "guess": "BLYTHE"
+        },
+        {
+          "word": "8A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "4D",
+          "guess": "OBSESSION"
+        },
+        {
+          "word": "1D",
+          "guess": "MILLION"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SHEIKH"
+        },
+        {
+          "word": "3D",
+          "guess": "TESTS"
+        },
+        {
+          "word": "2A",
+          "guess": "AMIT"
+        },
+        {
+          "word": "8A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

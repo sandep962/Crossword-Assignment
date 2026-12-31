@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#J#######",
+    "LAALO####",
+    "#S###D###",
+    "#PANDUM#R",
+    "#R###C##A",
+    "BILL#H##P",
+    "#T##DELHI",
+    "#####S##D",
+    "MOVIES###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "answer": "JASPRIT",
+      "clue": "New Zealand were all out for 159 in 19 overs, with ___ Bumrah taking four wickets.",
+      "topic": "sports",
+      "source": {
+        "title": "India\u2019s World Cup, Dhoni\u2019s retirement: Biggest 2026 cricket moments",
+        "url": "https://www.siasat.com/indias-world-cup-dhonis-retirement-biggest-2026-cricket-moments-3607284/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "LAALO",
+      "clue": "Due to films like ___ and Chaal Jeevi Laiye!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Amba Box Office: It\u2019s The Highest-Grossing Gujarati Film Of 2026, Leading The #2 Film By A Whopping 113%!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1332549",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 6,
+      "direction": "down",
+      "answer": "DUCHESS",
+      "clue": "Grand Duke and Grand ___ of Luxembourg on state visit to India next month: MEA",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Grand Duke and Grand Duchess of Luxembourg on state visit to India next month: MEA",
+        "url": "https://newsonair.gov.in/grand-duke-and-grand-duchess-of-luxembourg-on-state-visit-to-india-next-month-mea/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "PANDUM",
+      "clue": "is now witnessing a cultural revival through initiatives such as Bastar ___ and Bastar Olympics.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "LWE-free country and anti-narcotics seizures historic achievements of Home Ministry in 2026",
+        "url": "https://newsonair.gov.in/lwe-free-country-and-anti-narcotics-seizures-historic-achievements-of-home-ministry-in-2026/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "answer": "RAPID",
+      "clue": "President, Vice President and PM congratulate Pranav V on winning FIDE World ___ Championship 2026",
+      "topic": "sports",
+      "source": {
+        "title": "President, Vice President and PM congratulate Pranav V on winning\u00a0 FIDE World Rapid Championship 2026",
+        "url": "https://newsonair.gov.in/indias-grandmaster-v-pranav-wins-world-rapid-chess-championship-open-title-in-istanbul/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 1,
+      "direction": "across",
+      "answer": "BILL",
+      "clue": "Parliament passes National Anti-Doping ___ with more stringent penalties to curb the menace",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Parliament passes National Anti-Doping Bill with more stringent penalties to curb the menace",
+        "url": "https://newsonair.gov.in/parliament-passes-national-anti-doping-bill-with-more-stringent-penalties-to-curb-the-menace/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 5,
+      "direction": "across",
+      "answer": "DELHI",
+      "clue": "New ___ expects Dhaka to ensure safety and security of all Indians living in Bangladesh",
+      "topic": "current_affairs",
+      "source": {
+        "title": "New Delhi expects Dhaka to ensure safety and security of all Indians living in Bangladesh",
+        "url": "https://newsonair.gov.in/new-delhi-expects-dhaka-to-ensure-safety-and-security-of-all-indians-living-in-bangladesh/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "MOVIES",
+      "clue": "Your Friendly Neighborhood Spider-Man Season 2: The Dream Spider-Man Crossover The MCU ___ Never Got Right!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Your Friendly Neighborhood Spider-Man Season 2: The Dream Spider-Man Crossover The MCU Movies Never Got Right!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1332404",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "BILL"
+        },
+        {
+          "word": "1D",
+          "guess": "JASPRIT"
+        },
+        {
+          "word": "3D",
+          "guess": "DUCHESS"
+        },
+        {
+          "word": "8A",
+          "guess": "MOVIES"
+        },
+        {
+          "word": "5D",
+          "guess": "RAPID"
+        },
+        {
+          "word": "7A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "2A",
+          "guess": "MATCH"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "BILL"
+        },
+        {
+          "word": "3D",
+          "guess": "DUCHESS"
+        },
+        {
+          "word": "8A",
+          "guess": "MOVIES"
+        },
+        {
+          "word": "5D",
+          "guess": "RAPID"
+        },
+        {
+          "word": "7A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "2A",
+          "guess": "LAALO"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "BILL"
+        },
+        {
+          "word": "4A",
+          "guess": "PANDUM"
+        },
+        {
+          "word": "3D",
+          "guess": "DUCHESS"
+        },
+        {
+          "word": "8A",
+          "guess": "MOVIES"
+        },
+        {
+          "word": "5D",
+          "guess": "RAPID"
+        },
+        {
+          "word": "7A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "2A",
+          "guess": "CARGO"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

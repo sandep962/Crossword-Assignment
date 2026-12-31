@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-15",
+  "news_date": "2026-12-15",
+  "grid": [
+    "KOLKATA##",
+    "I###J##D#",
+    "N###A##E#",
+    "G###YEMEN",
+    "###J###P#",
+    "###I###L#",
+    "###THANYA",
+    "###I#####",
+    "#FINANCE#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "KOLKATA",
+      "clue": "First World Girmitiya Games to be held in ___ from January 3 to 5",
+      "topic": "sports",
+      "source": {
+        "title": "First World Girmitiya Games to be held in Kolkata from January 3 to 5",
+        "url": "https://newsonair.gov.in/first-world-girmitiya-games-to-be-held-in-kolkata-from-january-3-to-5/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "KING",
+      "clue": "___ Trailer Verdict: Audience Hails Shah Rukh Khan\u2019s Biggie & Roots For Suhana Khan\u2019s Debut",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Trailer Verdict: Audience Hails Shah Rukh Khan\u2019s Biggie & Roots For Suhana Khan\u2019s Debut, Ram Gopal Verma Calls It Avengers Ka Baap!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1327086",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "AJAY",
+      "clue": "Director General of FIEO, Dr ___ Sahai has also welcomed the conclusion of the agreement.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "FIEO welcomes India-US trade agreement, sees boost to export competitiveness",
+        "url": "https://newsonair.gov.in/fieo-welcomes-india-us-trade-agreement-sees-boost-to-export-competitiveness/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 8,
+      "direction": "down",
+      "answer": "DEEPLY",
+      "clue": "Calling The Film Haunting & ___ Moving!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Deadpool and Wolverine\u2019s Popular Avengers: Doomsday Theory Gets A Hard \u201cNo\u201d From Kevin Feige",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1328314",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 5,
+      "direction": "across",
+      "answer": "YEMEN",
+      "clue": "___ President visits Saudi-led coalition command as hostilities with Houthis continue",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Yemen President visits Saudi-led coalition command as hostilities with Houthis continue",
+        "url": "https://newsonair.gov.in/yemen-president-visits-saudi-led-coalition-command-as-hostilities-with-houthis-continue/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 5,
+      "col": 4,
+      "direction": "down",
+      "answer": "JITIN",
+      "clue": "Farm, dairy and poultry sectors protected under India-US trade deal: ___ Prasada",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Farm, dairy and poultry sectors protected under India-US trade deal: Jitin Prasada",
+        "url": "https://newsonair.gov.in/farm-dairy-and-poultry-sectors-protected-under-india-us-trade-deal-jitin-prasada/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 4,
+      "direction": "across",
+      "answer": "THANYA",
+      "clue": "Saanvi Deshwal won the 400m individual medley in 5:01.35, finishing well ahead of Karnataka\u2019s ___ S",
+      "topic": "sports",
+      "source": {
+        "title": "Maharashtra dominate Khelo India Youth Games with 52 medals",
+        "url": "https://newsonair.gov.in/maharashtra-dominate-khelo-india-youth-games-with-52-medals/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "FINANCE",
+      "clue": "India-US trade agreement to benefit MSMEs, farmers, fishermen and exporters: ___ Minister Sitharaman",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India-US trade agreement to benefit MSMEs, farmers, fishermen and exporters: Finance Minister Sitharaman",
+        "url": "https://newsonair.gov.in/india-us-trade-agreement-to-benefit-msmes-farmers-fishermen-and-exporters-finance-minister/",
+        "published_date": "2026-12-15"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "7A",
+          "guess": "FINANCE"
+        },
+        {
+          "word": "5D",
+          "guess": "JITIN"
+        },
+        {
+          "word": "6A",
+          "guess": "THANYA"
+        },
+        {
+          "word": "1D",
+          "guess": "KING"
+        },
+        {
+          "word": "4A",
+          "guess": "YEMEN"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "7A",
+          "guess": "FINANCE"
+        },
+        {
+          "word": "5D",
+          "guess": "JITIN"
+        },
+        {
+          "word": "1D",
+          "guess": "KING"
+        },
+        {
+          "word": "4A",
+          "guess": "YEMEN"
+        },
+        {
+          "word": "3D",
+          "guess": "DEEPLY"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "AJAY"
+        },
+        {
+          "word": "1A",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "7A",
+          "guess": "FINANCE"
+        },
+        {
+          "word": "5D",
+          "guess": "JITIN"
+        },
+        {
+          "word": "4A",
+          "guess": "YEMEN"
+        },
+        {
+          "word": "1D",
+          "guess": "KING"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-11-11",
+  "news_date": "2026-11-11",
+  "grid": [
+    "TRISHUL##",
+    "###T####P",
+    "###E##M#A",
+    "###VARISU",
+    "A##E##S#L",
+    "N#####S##",
+    "A##POLICE",
+    "N#####O##",
+    "DISCOUNT#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "TRISHUL",
+      "clue": "INS ___ concludes port call at Egypt\u2019s Safaga Naval Base, strengthening India-Egypt maritime ties",
+      "topic": "current_affairs",
+      "source": {
+        "title": "INS Trishul concludes port call at Egypt\u2019s Safaga Naval Base, strengthening India-Egypt maritime ties",
+        "url": "https://newsonair.gov.in/ins-trishul-concludes-port-call-at-egypts-safaga-naval-base-strengthening-india-egypt-maritime-ties/",
+        "published_date": "2026-11-11"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "STEVE",
+      "clue": "He claimed that then captain ___ Smith",
+      "topic": "sports",
+      "source": {
+        "title": "Sandpapergate row: Khawaja pulls out of book interviews",
+        "url": "https://www.siasat.com/sandpapergate-row-khawaja-pulls-out-of-book-interviews-3573993/",
+        "published_date": "2026-11-11"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "PAUL",
+      "clue": "___ Bettany Is Jealous Of Robert Downey Jr.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Paul Bettany Is Jealous Of Robert Downey Jr. For Stealing His MCU Legacy Ahead Of Doomsday?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1318727",
+        "published_date": "2026-11-11"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 7,
+      "direction": "down",
+      "answer": "MISSION",
+      "clue": "He said, with the beginning of Swachh Bharat ___ in 2014",
+      "topic": "current_affairs",
+      "source": {
+        "title": "President Droupadi Murmu says cleanliness requires active participation of every citizen, household and community",
+        "url": "https://newsonair.gov.in/president-droupadi-murmu-to-confer-swachh-survekshan-awards-2025-26-in-new-delhi-this-afternoon/",
+        "published_date": "2026-11-11"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 4,
+      "direction": "across",
+      "answer": "VARISU",
+      "clue": "He witnessed his peak in 2023 with ___ and Leo.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: Thalapathy Vijay\u2019s Peak Year Remains Unbeaten In 2026 Despite Suriya & Rajinikanth\u2019s Roaring Run!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1318747",
+        "published_date": "2026-11-11"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 5,
+      "col": 1,
+      "direction": "down",
+      "answer": "ANAND",
+      "clue": "Chess legend Viswanathan ___ became the country\u2019s first Grandmaster in 1988.",
+      "topic": "sports",
+      "source": {
+        "title": "PM Modi congratulates Anuj Shrivatri on becoming India\u2019s 100th Grandmaster",
+        "url": "https://newsonair.gov.in/pm-modi-congratulates-anuj-shrivatri-on-becoming-indias-100th-grandmaster/",
+        "published_date": "2026-11-11"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 4,
+      "direction": "across",
+      "answer": "POLICE",
+      "clue": "Glory stolen: Bengaluru ___ recover Olympian\u2019s medals",
+      "topic": "sports",
+      "source": {
+        "title": "Glory stolen: Bengaluru Police recover Olympian\u2019s medals",
+        "url": "https://www.siasat.com/glory-stolen-bengaluru-police-recover-olympians-medals-3574372/",
+        "published_date": "2026-11-11"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "DISCOUNT",
+      "clue": "Compared to day 4\u2019s $128K , it\u2019s a good jump due to the ___ Tuesday.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Scene North America Box Office: Beats Jana Nayagan In Less Than 5 Days, Becomes Kollywood\u2019s 3rd Highest-Grosser Of 2026",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1318717",
+        "published_date": "2026-11-11"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "ANAND"
+        },
+        {
+          "word": "7A",
+          "guess": "POLICE"
+        },
+        {
+          "word": "1A",
+          "guess": "TRISHUL"
+        },
+        {
+          "word": "2D",
+          "guess": "STEVE"
+        },
+        {
+          "word": "3D",
+          "guess": "PAUL"
+        },
+        {
+          "word": "8A",
+          "guess": "DEFINING"
+        },
+        {
+          "word": "4D",
+          "guess": "POURING"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "POLICE"
+        },
+        {
+          "word": "5A",
+          "guess": "VARISU"
+        },
+        {
+          "word": "1A",
+          "guess": "TRISHUL"
+        },
+        {
+          "word": "3D",
+          "guess": "PAUL"
+        },
+        {
+          "word": "8A",
+          "guess": "DISCOUNT"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "POLICE"
+        },
+        {
+          "word": "4D",
+          "guess": "MISSION"
+        },
+        {
+          "word": "1A",
+          "guess": "TRISHUL"
+        },
+        {
+          "word": "3D",
+          "guess": "PAUL"
+        },
+        {
+          "word": "8A",
+          "guess": "NUTRIENT"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

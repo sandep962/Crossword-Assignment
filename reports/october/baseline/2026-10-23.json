@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-10-23",
+  "news_date": "2026-10-23",
+  "grid": [
+    "#S##P##T#",
+    "#U##AASIF",
+    "#N##L##G#",
+    "#R#HEROES",
+    "#I##S##R#",
+    "#SOUTH##O",
+    "#E##I###P",
+    "#R##N###E",
+    "#S#JEYHUN"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "answer": "SUNRISERS",
+      "clue": "Wedding bells are ringing for music composer Anirudh Ravichander and ___ Hyderabad CEO Kavya Maran!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anirudh, Kavya Maran wedding: A grand invitation steals attention",
+        "url": "https://www.siasat.com/anirudh-kavya-maran-wedding-a-grand-invitation-steals-attention-3562741/",
+        "published_date": "2026-10-23"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "PALESTINE",
+      "clue": "Lewis Hamilton calls for freedom for ___ ahead of US GP",
+      "topic": "sports",
+      "source": {
+        "title": "Lewis Hamilton calls for freedom for Palestine ahead of US GP",
+        "url": "https://www.siasat.com/lewis-hamilton-calls-for-freedom-for-palestine-ahead-of-us-gp-3563243/",
+        "published_date": "2026-10-23"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 8,
+      "direction": "down",
+      "answer": "TIGER",
+      "clue": "___ Shroff firing: Three from Haryana in custody till Oct 28",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tiger Shroff firing: Three from Haryana in custody till Oct 28",
+        "url": "https://www.siasat.com/tiger-shroff-firing-three-from-haryana-in-custody-till-oct-28-3563162/",
+        "published_date": "2026-10-23"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 2,
+      "col": 5,
+      "direction": "across",
+      "answer": "AASIF",
+      "clue": "Bigg Boss 20: ___ Khan\u2019s wife breaks silence amid controversy",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20: Aasif Khan\u2019s wife breaks silence amid controversy",
+        "url": "https://www.siasat.com/bigg-boss-20-aasif-khans-wife-breaks-silence-amid-controversy-3562744/",
+        "published_date": "2026-10-23"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 4,
+      "direction": "across",
+      "answer": "HEROES",
+      "clue": "Deputy Chairman of the Presidential Court for Development and Fallen ___\u2019 Affairs",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India and the UAE discuss bilateral friendship and ways to strengthen ties",
+        "url": "https://newsonair.gov.in/india-and-the-uae-discuss-bilateral-friendship-and-ways-to-strengthen-ties/",
+        "published_date": "2026-10-23"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 2,
+      "direction": "across",
+      "answer": "SOUTH",
+      "clue": "Rashmika, Vijay called \u2018Ranbir-Alia of ___\u2019 after KWK episode",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rashmika, Vijay called \u2018Ranbir-Alia of South\u2019 after KWK episode",
+        "url": "https://www.siasat.com/rashmika-vijay-called-ranbir-alia-of-south-after-kwk-episode-3562747/",
+        "published_date": "2026-10-23"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 6,
+      "col": 9,
+      "direction": "down",
+      "answer": "OPEN",
+      "clue": "French ___ Badminton: PV Sindhu enters women\u2019s singles semi-finals",
+      "topic": "sports",
+      "source": {
+        "title": "French Open Badminton: PV Sindhu enters women\u2019s singles semi-finals",
+        "url": "https://newsonair.gov.in/french-open-badminton-p-v-sindhu-ashmita-chaliha-enter-quarter-finals/",
+        "published_date": "2026-10-23"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 4,
+      "direction": "across",
+      "answer": "JEYHUN",
+      "clue": "Dr Jaishankar also held discussions with Azerbaijan Foreign Minister ___ Bayramov.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India and Azerbaijan discuss important regional and global developments from strategic perspective",
+        "url": "https://newsonair.gov.in/india-and-azerbaijan-discuss-important-regional-and-global-developments-from-strategic-perspective/",
+        "published_date": "2026-10-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "PALESTINE"
+        },
+        {
+          "word": "6A",
+          "guess": "SOUTH"
+        },
+        {
+          "word": "4A",
+          "guess": "AASIF"
+        },
+        {
+          "word": "7D",
+          "guess": "OPEN"
+        },
+        {
+          "word": "3D",
+          "guess": "TIGER"
+        },
+        {
+          "word": "1D",
+          "guess": "EXPRESSED"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SUNRISERS"
+        },
+        {
+          "word": "6A",
+          "guess": "SOUTH"
+        },
+        {
+          "word": "2D",
+          "guess": "PALESTINE"
+        },
+        {
+          "word": "4A",
+          "guess": "AASIF"
+        },
+        {
+          "word": "7D",
+          "guess": "OPEN"
+        },
+        {
+          "word": "3D",
+          "guess": "TIGER"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "PALESTINE"
+        },
+        {
+          "word": "6A",
+          "guess": "SOUTH"
+        },
+        {
+          "word": "4A",
+          "guess": "AASIF"
+        },
+        {
+          "word": "8A",
+          "guess": "JEYHUN"
+        },
+        {
+          "word": "5A",
+          "guess": "HEROES"
+        },
+        {
+          "word": "7D",
+          "guess": "OPEN"
+        },
+        {
+          "word": "3D",
+          "guess": "TIGER"
+        },
+        {
+          "word": "1D",
+          "guess": "DISCUSSED"
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    }
+  ]
+}

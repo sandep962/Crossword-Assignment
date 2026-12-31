@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "baseline/2026-10-31",
+  "news_date": "2026-10-31",
+  "grid": [
+    "R##HAILEE",
+    "A###M##D#",
+    "S###A##U#",
+    "HETAL##C#",
+    "T#A#I##A#",
+    "R#MEET#T#",
+    "I#I####I#",
+    "Y#L####O#",
+    "A##JAPAN#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "RASHTRIYA",
+      "clue": "The visit is a part of the \u2018___ Ekta Diwas\u2019 celebrations",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi Visits Rain Forest and Vaman Vriksha Vatika in Gujarat\u2019s Ekta Nagar",
+        "url": "https://newsonair.gov.in/pm-modi-visits-rain-forest-and-vaman-vriksha-vatika-in-gujarats-ekta-nagar/",
+        "published_date": "2026-10-31"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 4,
+      "direction": "across",
+      "answer": "HAILEE",
+      "clue": "It features voices of ___ Steinfeld",
+      "topic": "entertainment",
+      "source": {
+        "title": "Hexed North America Box Office Projection: Disney\u2019s Original Animation Eyes A Bigger Opening Than Encanto, Strange World & Wish",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1315513",
+        "published_date": "2026-10-31"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "AMALIE",
+      "clue": "Sindhu cruised past Germany\u2019s ___ Schulz in straight games, winning 21-12, 21-10.",
+      "topic": "sports",
+      "source": {
+        "title": "Hylo Open: PV Sindhu to face compatriot Anmol Kharb in women\u2019s singles semi-final",
+        "url": "https://newsonair.gov.in/hylo-open-pv-sindhu-to-face-compatriot-anmol-kharb-in-womens-singles-semi-final/",
+        "published_date": "2026-10-31"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 1,
+      "col": 8,
+      "direction": "down",
+      "answer": "EDUCATION",
+      "clue": "___ Ministry Extends NMMSS Application Deadline to November 15",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Education Ministry Extends NMMSS Application Deadline to November 15",
+        "url": "https://newsonair.gov.in/education-ministry-extends-nmmss-application-deadline-to-november-15/",
+        "published_date": "2026-10-31"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "HETAL",
+      "clue": "The film is inspired by the life of India\u2019s only female sumo wrestler, ___ Dave.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Exclusive! Shriyam Bhagnani On Unconventional Audition For Sumo Didi: \u201c3 Of Us Underwent Training Before Being Finalized\u201d",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1315490",
+        "published_date": "2026-10-31"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 3,
+      "direction": "down",
+      "answer": "TAMIL",
+      "clue": "Rajinikanth is set to lock in an unprecedented landmark for ___ cinema.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jailer 2 Worldwide Box Office: Rajinikanth All Set To Deliver The First 800 Crore Club Opener Of Kollywood This Diwali?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1314448",
+        "published_date": "2026-10-31"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 3,
+      "direction": "across",
+      "answer": "MEET",
+      "clue": "it will not beat ___ the Fockers\u2019 three-day debut.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Focker In Law North America Box Office Projection: Can It Land The Biggest Debut Weekend In The Franchise?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1315518",
+        "published_date": "2026-10-31"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 4,
+      "direction": "across",
+      "answer": "JAPAN",
+      "clue": "India defeat ___ 4-1 to register third consecutive win in Asian Champions Trophy",
+      "topic": "sports",
+      "source": {
+        "title": "India defeat Japan 4-1 to register third consecutive win in Asian Champions Trophy",
+        "url": "https://newsonair.gov.in/india-defeat-japan-4-1-to-register-third-consecutive-win-in-asian-champions-trophy/",
+        "published_date": "2026-10-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "AMALIE"
+        },
+        {
+          "word": "8A",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "4D",
+          "guess": "EDUCATION"
+        },
+        {
+          "word": "1D",
+          "guess": "INAUGURAL"
+        },
+        {
+          "word": "6D",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 3,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "7A",
+          "guess": "MEET"
+        },
+        {
+          "word": "6D",
+          "guess": "TAMIL"
+        },
+        {
+          "word": "5A",
+          "guess": "HETAL"
+        },
+        {
+          "word": "4D",
+          "guess": "EDUCATION"
+        },
+        {
+          "word": "2A",
+          "guess": "HAILEE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "RASHTRIYA"
+        },
+        {
+          "word": "8A",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "4D",
+          "guess": "EDUCATION"
+        },
+        {
+          "word": "7A",
+          "guess": "LAND"
+        },
+        {
+          "word": "6D",
+          "guess": "THOSE"
+        },
+        {
+          "word": "3D",
+          "guess": "LATEST"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 3,
+      "gave_up": false
+    }
+  ]
+}

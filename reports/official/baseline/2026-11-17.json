@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-11-17",
+  "news_date": "2026-11-17",
+  "grid": [
+    "#RULE#R#S",
+    "#O####E#H",
+    "#Y####A#U",
+    "HARSHAL#T",
+    "#L#U##L#T",
+    "#S#M##Y#L",
+    "###M####E",
+    "MODI####R",
+    "###TRAVIS"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 2,
+      "direction": "across",
+      "answer": "RULE",
+      "clue": "Bajrangi Bhaijaan\u2019s ___ Ends After 4141 Days!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana Overseas Box Office: Ranbir Kapoor Dethrones Salman Khan After 4141 Days From The Top 3, Next Target \u2013 2 Aamir Khans!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1320457",
+        "published_date": "2026-11-17"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "answer": "ROYALS",
+      "clue": "Mohammed Shami traded to Rajasthan ___ for IPL 2027",
+      "topic": "sports",
+      "source": {
+        "title": "Mohammed Shami traded to Rajasthan Royals for IPL 2027",
+        "url": "https://www.siasat.com/mohammed-shami-traded-to-rajasthan-royals-for-ipl-2027-3579583/",
+        "published_date": "2026-11-17"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "REALLY",
+      "clue": "Netflix\u2019s The Body Ending, Explained: Is Grace ___ The God The Show Wants Us To Believe?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Netflix\u2019s The Body Ending, Explained: Is Grace Really The God The Show Wants Us To Believe?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1320523",
+        "published_date": "2026-11-17"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "SHUTTLERS",
+      "clue": "Indian ___ Lakshya Sen and Kidambi Srikanth will begin their campaign in Men\u2019s Singles tomorrow.",
+      "topic": "sports",
+      "source": {
+        "title": "Badminton: Men\u2019s Doubles pair of S. Rankireddy and Chirag Shetty advance to  second round",
+        "url": "https://newsonair.gov.in/badminton-mens-doubles-pair-of-s-rankireddy-and-chirag-shetty-advance-to-second-round/",
+        "published_date": "2026-11-17"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "HARSHAL",
+      "clue": "SRH in flux: No \u2018Travishek\u2019 in IPL 2027, ___ traded to GT",
+      "topic": "sports",
+      "source": {
+        "title": "SRH in flux: No \u2018Travishek\u2019 in IPL 2027, Harshal traded to GT",
+        "url": "https://www.siasat.com/srh-in-flux-no-travishek-in-ipl-2027-harshal-traded-to-gt-3579550/",
+        "published_date": "2026-11-17"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 4,
+      "direction": "down",
+      "answer": "SUMMIT",
+      "clue": "PM\u2019s visit to ASEAN ___ results in several important outcomes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM\u2019s visit to ASEAN Summit results in several important outcomes",
+        "url": "https://newsonair.gov.in/pms-visit-to-asean-summit-results-in-several-important-outcomes/",
+        "published_date": "2026-11-17"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 8,
+      "col": 1,
+      "direction": "across",
+      "answer": "MODI",
+      "clue": "PM ___ calls for greater India-ASEAN cooperation to ensure peace and stability in Indo-Pacific",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi calls for greater India-ASEAN cooperation to ensure peace and stability in Indo-Pacific",
+        "url": "https://newsonair.gov.in/pm-modi-to-attend-23rd-asean-india-summit-and-21st-east-asia-summit-in-manila-today/",
+        "published_date": "2026-11-17"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 4,
+      "direction": "across",
+      "answer": "TRAVIS",
+      "clue": "Better work-life balance: ___ Head set to miss IPL 2027",
+      "topic": "sports",
+      "source": {
+        "title": "Better work-life balance: Travis Head set to miss IPL 2027",
+        "url": "https://www.siasat.com/better-work-life-balance-travis-head-set-to-miss-ipl-2027-3579921/",
+        "published_date": "2026-11-17"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "REALLY"
+        },
+        {
+          "word": "5D",
+          "guess": "SUMMIT"
+        },
+        {
+          "word": "7A",
+          "guess": "TRAVIS"
+        },
+        {
+          "word": "4A",
+          "guess": "HARSHAL"
+        },
+        {
+          "word": "1D",
+          "guess": "ROYALS"
+        },
+        {
+          "word": "3D",
+          "guess": "SHUTTLERS"
+        },
+        {
+          "word": "6A",
+          "guess": "MODI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "REALLY"
+        },
+        {
+          "word": "5D",
+          "guess": "SUMMIT"
+        },
+        {
+          "word": "7A",
+          "guess": "TRAVIS"
+        },
+        {
+          "word": "4A",
+          "guess": "HARSHAL"
+        },
+        {
+          "word": "1D",
+          "guess": "ROYALS"
+        },
+        {
+          "word": "6A",
+          "guess": "MODI"
+        },
+        {
+          "word": "1A",
+          "guess": "RULE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "REALLY"
+        },
+        {
+          "word": "5D",
+          "guess": "SUMMIT"
+        },
+        {
+          "word": "7A",
+          "guess": "TRAVIS"
+        },
+        {
+          "word": "4A",
+          "guess": "HARSHAL"
+        },
+        {
+          "word": "1D",
+          "guess": "ROYALS"
+        },
+        {
+          "word": "6A",
+          "guess": "MODI"
+        },
+        {
+          "word": "3D",
+          "guess": "NATIONALS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

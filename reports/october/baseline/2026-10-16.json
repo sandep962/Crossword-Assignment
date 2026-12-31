@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-10-16",
+  "news_date": "2026-10-16",
+  "grid": [
+    "##JAGSHER",
+    "#D######A",
+    "#W#G##A#V",
+    "#A#ODISHA",
+    "#Y#N##I#N",
+    "#N#D##A#A",
+    "DELHI#N##",
+    "###A#####",
+    "COOLIE###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 3,
+      "direction": "across",
+      "answer": "JAGSHER",
+      "clue": "___ Singh Khangurra secures bronze at World Junior Badminton Championships",
+      "topic": "sports",
+      "source": {
+        "title": "Jagsher Singh Khangurra secures bronze at World Junior Badminton Championships",
+        "url": "https://newsonair.gov.in/jagsher-singh-khangurra-secures-bronze-at-world-junior-badminton-championships/",
+        "published_date": "2026-10-16"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "RAVANA",
+      "clue": "Improved VFX & Powerful Music Make Ranbir Kapoor\u2019s Ram-Yash\u2019s ___ Clash Look Epic",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana: Rise Of A Legend Trailer Review: Improved VFX & Powerful Music Make Ranbir Kapoor\u2019s Ram-Yash\u2019s Ravana Clash Look Epic",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1312517",
+        "published_date": "2026-10-16"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 2,
+      "direction": "down",
+      "answer": "DWAYNE",
+      "clue": "It is also the first film that features ___ Johnson as the Scorpion King.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Mummy: Book Of The Dead Box Office: Brendan Fraser\u2019s Return Needs $730M+ To Push The Franchise Past A Major Milestone Worldwide",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1312567",
+        "published_date": "2026-10-16"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 4,
+      "direction": "down",
+      "answer": "GONDHAL",
+      "clue": "___ Release Date Update: When To Watch Santosh Davakhar\u2019s Psychological Thriller In Theaters",
+      "topic": "entertainment",
+      "source": {
+        "title": "Gondhal Release Date Update: When To Watch Santosh Davakhar\u2019s Psychological Thriller In Theaters",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1312594",
+        "published_date": "2026-10-16"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 7,
+      "direction": "down",
+      "answer": "ASIAN",
+      "clue": "Union Minister Ashwini Vaishnaw congratulates women\u2019s Kabbadi team for winning gold in ___ Games",
+      "topic": "sports",
+      "source": {
+        "title": "Union Minister Ashwini Vaishnaw congratulates women\u2019s Kabbadi team for winning gold in Asian Games",
+        "url": "https://newsonair.gov.in/union-minister-ashwini-vaishnaw-congratulates-womens-kabbadi-team-for-winning-gold-in-asian-games/",
+        "published_date": "2026-10-16"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 4,
+      "direction": "across",
+      "answer": "ODISHA",
+      "clue": "Around 1200 cr approved for setting up of five ITI clusters across Maharashtra, ___ and J&K",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Around 1200 cr approved for setting up of five ITI clusters across Maharashtra, Odisha and J&K",
+        "url": "https://newsonair.gov.in/over-1000-cr-approved-for-setting-up-of-five-iti-clusters-across-maharashtra-odisha-and-jk/",
+        "published_date": "2026-10-16"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "DELHI",
+      "clue": "SC to intervene if protests and security restrictions in New ___ adversely affect businesses",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SC to intervene if protests and security restrictions in New Delhi adversely affect businesses",
+        "url": "https://newsonair.gov.in/sc-to-intervene-if-protests-and-security-restrictions-in-new-delhi-adversely-affect-businesses/",
+        "published_date": "2026-10-16"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "COOLIE",
+      "clue": "Yes, a bigger start than ___ was expected, but that didn\u2019t happen.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jailer 2 Worldwide Box Office Day 1: Rajinikanth Starrer Clocks Kollywood\u2019s 3rd Biggest Opening Ever!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1312597",
+        "published_date": "2026-10-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "6A",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "2D",
+          "guess": "RAVANA"
+        },
+        {
+          "word": "5D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "1A",
+          "guess": "JAGSHER"
+        },
+        {
+          "word": "4D",
+          "guess": "GONDHAL"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "DWAYNE"
+        },
+        {
+          "word": "7A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "8A",
+          "guess": "COOLIE"
+        },
+        {
+          "word": "6A",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "2D",
+          "guess": "RAVANA"
+        },
+        {
+          "word": "5D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "4D",
+          "guess": "GONDHAL"
+        },
+        {
+          "word": "1A",
+          "guess": "JAGSHER"
+        }
+      ],
+      "words_solved": 8,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "6A",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "2D",
+          "guess": "RAVANA"
+        },
+        {
+          "word": "5D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "1A",
+          "guess": "JAGSHER"
+        },
+        {
+          "word": "4D",
+          "guess": "GONDHAL"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

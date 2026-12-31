@@ -1,0 +1,229 @@
+[
+  {
+    "day": "2026-12-23",
+    "candidates": 190,
+    "seconds": 1.803,
+    "before": {},
+    "after": {
+      "own": [
+        6,
+        6
+      ],
+      "headline": [
+        6,
+        6
+      ],
+      "outside": [
+        0,
+        11
+      ]
+    },
+    "scores": [
+      4,
+      4,
+      4
+    ],
+    "target": 0,
+    "distance": 1,
+    "quits": 0.6666666666666666,
+    "early": 0.3333333333333333,
+    "by_persona": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
+    },
+    "reason": "Add correct and attempted counts by headline, own detail and outside detail. Recompute smoothed probabilities for the next layout."
+  },
+  {
+    "day": "2026-12-24",
+    "candidates": 117,
+    "seconds": 1.512,
+    "before": {
+      "own": [
+        6,
+        6
+      ],
+      "headline": [
+        6,
+        6
+      ],
+      "outside": [
+        0,
+        11
+      ]
+    },
+    "after": {
+      "own": [
+        9,
+        9
+      ],
+      "headline": [
+        21,
+        21
+      ],
+      "outside": [
+        0,
+        17
+      ]
+    },
+    "scores": [
+      6,
+      6,
+      6
+    ],
+    "target": 1,
+    "distance": 0,
+    "quits": 0,
+    "early": 0,
+    "by_persona": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "reason": "Add correct and attempted counts by headline, own detail and outside detail. Recompute smoothed probabilities for the next layout."
+  },
+  {
+    "day": "2026-12-25",
+    "candidates": 220,
+    "seconds": 1.429,
+    "before": {
+      "own": [
+        9,
+        9
+      ],
+      "headline": [
+        21,
+        21
+      ],
+      "outside": [
+        0,
+        17
+      ]
+    },
+    "after": {
+      "own": [
+        12,
+        12
+      ],
+      "headline": [
+        36,
+        36
+      ],
+      "outside": [
+        0,
+        23
+      ]
+    },
+    "scores": [
+      6,
+      6,
+      6
+    ],
+    "target": 1,
+    "distance": 0,
+    "quits": 0,
+    "early": 0,
+    "by_persona": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "reason": "Add correct and attempted counts by headline, own detail and outside detail. Recompute smoothed probabilities for the next layout."
+  },
+  {
+    "day": "2026-12-26",
+    "candidates": 160,
+    "seconds": 1.46,
+    "before": {
+      "own": [
+        12,
+        12
+      ],
+      "headline": [
+        36,
+        36
+      ],
+      "outside": [
+        0,
+        23
+      ]
+    },
+    "after": {
+      "own": [
+        15,
+        15
+      ],
+      "headline": [
+        51,
+        51
+      ],
+      "outside": [
+        0,
+        29
+      ]
+    },
+    "scores": [
+      6,
+      6,
+      6
+    ],
+    "target": 1,
+    "distance": 0,
+    "quits": 0,
+    "early": 0,
+    "by_persona": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "reason": "Add correct and attempted counts by headline, own detail and outside detail. Recompute smoothed probabilities for the next layout."
+  },
+  {
+    "day": "2026-12-27",
+    "candidates": 198,
+    "seconds": 1.532,
+    "before": {
+      "own": [
+        15,
+        15
+      ],
+      "headline": [
+        51,
+        51
+      ],
+      "outside": [
+        0,
+        29
+      ]
+    },
+    "after": {
+      "own": [
+        18,
+        18
+      ],
+      "headline": [
+        66,
+        66
+      ],
+      "outside": [
+        0,
+        35
+      ]
+    },
+    "scores": [
+      6,
+      6,
+      6
+    ],
+    "target": 1,
+    "distance": 0,
+    "quits": 0,
+    "early": 0,
+    "by_persona": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "reason": "Add correct and attempted counts by headline, own detail and outside detail. Recompute smoothed probabilities for the next layout."
+  }
+]

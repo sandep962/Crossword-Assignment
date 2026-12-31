@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-16",
+  "news_date": "2026-11-16",
+  "grid": [
+    "#C######J",
+    "THINGS##U",
+    "#A##L###S",
+    "#M#SUMMIT",
+    "#P##E#O#I",
+    "#I##D#D#C",
+    "FORT##I#E",
+    "#N#######",
+    "#SHAH####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "answer": "CHAMPIONS",
+      "clue": "India to host 2029 ___ Trophy & co-host ODI World Cup in 2031",
+      "topic": "sports",
+      "source": {
+        "title": "India to host 2029 Champions Trophy & co-host ODI World Cup in 2031",
+        "url": "https://newsonair.gov.in/india-to-host-2029-champions-trophy-co-host-odi-world-cup-in-2031/",
+        "published_date": "2026-11-16"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "JUSTICE",
+      "clue": "Imran Khan\u2019s letter to the Chief ___ of Pakistan",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Former Pakistan PM Imran Khan urges\u00a0 proper treatment for him and his wife",
+        "url": "https://newsonair.gov.in/former-pakistan-pm-imran-khan-urges-proper-treatment-for-him-and-his-wife/",
+        "published_date": "2026-11-16"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "THINGS",
+      "clue": "Panchayat Season 5: From Sachiv Ji\u2019s Future To Banrakas\u2019 Leadership, 3 ___ To Expect",
+      "topic": "entertainment",
+      "source": {
+        "title": "Panchayat Season 5: From Sachiv Ji\u2019s Future To Banrakas\u2019 Leadership, 3 Things To Expect",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1320226",
+        "published_date": "2026-11-16"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 5,
+      "direction": "down",
+      "answer": "GLUED",
+      "clue": "But I Am ___ To Aparshakti Khurana!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Maatrubhumi Director Apoorva Lakhia Recalls Salman Khan Shooting At Zero Degree In Water, \u201cWhen You See Him Shivering, That\u2019s Not Acting!\u201d",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1320236",
+        "published_date": "2026-11-16"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 4,
+      "direction": "across",
+      "answer": "SUMMIT",
+      "clue": "He also invited Sheikh Nahyan to attend the Telangana Rising Global ___ 2026",
+      "topic": "sports",
+      "source": {
+        "title": "Azharuddin gifts signed cricket bat to UAE minister",
+        "url": "https://www.siasat.com/azharuddin-gifts-signed-cricket-bat-to-uae-minister-3578763/",
+        "published_date": "2026-11-16"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 7,
+      "direction": "down",
+      "answer": "MODI",
+      "clue": "PM ___ reaches Philippines to attend ASEAN-India and East Asia Summits in Manila",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi reaches Philippines to attend ASEAN-India and East Asia Summits in Manila",
+        "url": "https://newsonair.gov.in/pm-modi-to-embark-on-two-day-visit-to-philippines-tomorrow-to-attend-asean-india-summit-and-east-asia-summit/",
+        "published_date": "2026-11-16"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "FORT",
+      "clue": "SC allows transfer of J&K, Haryana cases linked to Red ___ blast to Delhi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SC allows transfer of J&K, Haryana cases linked to Red Fort blast to Delhi",
+        "url": "https://newsonair.gov.in/sc-allows-transfer-of-jk-haryana-cases-linked-to-red-fort-blast-to-delhi/",
+        "published_date": "2026-11-16"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "SHAH",
+      "clue": "Jay ___ reappointed as ICC Chairman for second term",
+      "topic": "sports",
+      "source": {
+        "title": "Jay Shah reappointed as ICC Chairman for second term",
+        "url": "https://www.siasat.com/jay-shah-reappointed-as-icc-chairman-for-second-term-3578480/",
+        "published_date": "2026-11-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CHAMPIONS"
+        },
+        {
+          "word": "7A",
+          "guess": "FORT"
+        },
+        {
+          "word": "3A",
+          "guess": "THINGS"
+        },
+        {
+          "word": "8A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "6D",
+          "guess": "MODI"
+        },
+        {
+          "word": "5A",
+          "guess": "SUMMIT"
+        },
+        {
+          "word": "2D",
+          "guess": "INSTEAD"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CHAMPIONS"
+        },
+        {
+          "word": "7A",
+          "guess": "FORT"
+        },
+        {
+          "word": "3A",
+          "guess": "THINGS"
+        },
+        {
+          "word": "8A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "6D",
+          "guess": "MODI"
+        },
+        {
+          "word": "4D",
+          "guess": "GLUED"
+        },
+        {
+          "word": "2D",
+          "guess": "GROSSER"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CHAMPIONS"
+        },
+        {
+          "word": "7A",
+          "guess": "FORT"
+        },
+        {
+          "word": "3A",
+          "guess": "THINGS"
+        },
+        {
+          "word": "8A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "6D",
+          "guess": "MODI"
+        },
+        {
+          "word": "2D",
+          "guess": "JUSTICE"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

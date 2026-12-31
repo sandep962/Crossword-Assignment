@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "rounds/2026-10-02",
+  "news_date": "2026-10-02",
+  "grid": [
+    "#SANT####",
+    "##S###V##",
+    "##I###A##",
+    "KHAN##L##",
+    "O#N#P#E##",
+    "R###Y#N##",
+    "EBOLA#C##",
+    "A###A#I##",
+    "##BUREAU#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 2,
+      "direction": "across",
+      "answer": "SANT",
+      "clue": "Addressing the 11th ___ Ishwar Eshwar Samman-2026 in New Delhi today",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Selfless service lies at centre of India\u2019s culture and civilizational ethos: VP Radhakrishnan",
+        "url": "https://newsonair.gov.in/selfless-service-lies-at-centre-of-indias-culture-and-civilizational-ethos-vp-radhakrishnan/",
+        "published_date": "2026-10-02"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "ASIAN",
+      "clue": "___ Games: India end 44-yr wait, women bag hockey gold",
+      "topic": "sports",
+      "source": {
+        "title": "Asian Games: India end 44-yr wait, women bag hockey gold",
+        "url": "https://www.siasat.com/asian-games-india-end-44-yr-wait-women-bag-hockey-gold-3551555/",
+        "published_date": "2026-10-02"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 7,
+      "direction": "down",
+      "answer": "VALENCIA",
+      "clue": "INS Trishul reaches ___ as part of deployment to Mediterranean, Atlantic Regions",
+      "topic": "current_affairs",
+      "source": {
+        "title": "INS Trishul reaches Valencia as part of deployment to Mediterranean, Atlantic Regions",
+        "url": "https://newsonair.gov.in/ins-trishul-reaches-valencia-as-part-of-deployment-to-mediterranean-atlantic-regions/",
+        "published_date": "2026-10-02"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "KHAN",
+      "clue": "Shah Rukh ___ (Jawan, Pathaan) now shares the record with Hrithik Roshan (War",
+      "topic": "entertainment",
+      "source": {
+        "title": "Drishyam 3 Box Office Day 1 (Early Trends): Ajay Devgn Shatters History Bringing The 4th Biggest Opening Of All Time For A Bollywood Film!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1309878",
+        "published_date": "2026-10-02"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 4,
+      "col": 1,
+      "direction": "down",
+      "answer": "KOREA",
+      "clue": "settled for silver after loosing 1-5 to South ___ in the final.",
+      "topic": "sports",
+      "source": {
+        "title": "Asian Games: Lovlina Borgohain clinches gold medal in women\u2019s boxing 75kg category; Total medal tally rises to 72, including 12 gold",
+        "url": "https://newsonair.gov.in/india-bags-gold-medal-in-womens-recurve-archery-team-event-at-asian-games-in-japan/",
+        "published_date": "2026-10-02"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 5,
+      "col": 5,
+      "direction": "down",
+      "answer": "PYAAR",
+      "clue": "\u2026 to beat Bholaa and De De ___ De 2 over the weekend.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Drishyam 3 Worldwide Box Office Day 1 (Early Trends): Takes Only 24 Hours To Enter Ajay Devgn\u2019s Top 10 Highest Grossing Films Post-COVID!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1309881",
+        "published_date": "2026-10-02"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "EBOLA",
+      "clue": "___ outbreak in DR Congo claims over 4,000 lives, 8,300 confirmed cases reported",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ebola outbreak in DR Congo claims over 4,000 lives, 8,300 confirmed cases reported",
+        "url": "https://newsonair.gov.in/ebola-outbreak-in-dr-congo-claims-over-4000-lives-8300-confirmed-cases-reported/",
+        "published_date": "2026-10-02"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "answer": "BUREAU",
+      "clue": "Lianvela, MTS, Central ___ of Communication, Field Office, Aizawl.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "I&B Ministry mourns demise of three members of Information & Broadcasting fraternity",
+        "url": "https://newsonair.gov.in/ib-ministry-mourns-demise-of-three-members-of-information-broadcasting-fraternity/",
+        "published_date": "2026-10-02"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "VALENCIA"
+        },
+        {
+          "word": "4D",
+          "guess": "KOREA"
+        },
+        {
+          "word": "6A",
+          "guess": "EBOLA"
+        },
+        {
+          "word": "2D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "PYAAR"
+        },
+        {
+          "word": "3D",
+          "guess": "VALENCIA"
+        },
+        {
+          "word": "4A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "6A",
+          "guess": "EBOLA"
+        },
+        {
+          "word": "2D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "VALENCIA"
+        },
+        {
+          "word": "7A",
+          "guess": "BUREAU"
+        },
+        {
+          "word": "1A",
+          "guess": "SANT"
+        },
+        {
+          "word": "6A",
+          "guess": "EBOLA"
+        },
+        {
+          "word": "2D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "4D",
+          "guess": "ZONES"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

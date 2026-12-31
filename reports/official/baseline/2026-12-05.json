@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline/2026-12-05",
+  "news_date": "2026-12-05",
+  "grid": [
+    "CHAITANYA",
+    "####O####",
+    "B###B##I#",
+    "EXTREMISM",
+    "L#O#Y##L#",
+    "A#V####A#",
+    "#QIANXUN#",
+    "##N####D#",
+    "#GOYAL###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "CHAITANYA",
+      "clue": "Narayana, Sri ___ and Villa Marie.",
+      "topic": "sports",
+      "source": {
+        "title": "Telangana U-19 air rifle championship under way in Hyderabad",
+        "url": "https://www.siasat.com/telangana-u-19-air-rifle-championship-under-way-in-hyderabad-3594097/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "TOBEY",
+      "clue": "The answer ties back to the initial Spider-Man movies starring ___ Maguire and the Venom franchise.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Spider-Man: Who Is The One Person Who Still Remembers The Superhero After No Way Home?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1325458",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 1,
+      "direction": "down",
+      "answer": "BELA",
+      "clue": "The film follows ___, an 8-year-old girl growing up in a troubled household",
+      "topic": "entertainment",
+      "source": {
+        "title": "Other Mommy Worldwide Box Office (Closing Collection): Jessica Chastain\u2019s Poorly Rated Horror Film Ends Its Run With Over 6x Its Budget",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1325524",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 8,
+      "direction": "down",
+      "answer": "ISLAND",
+      "clue": "Saudi-led coalition announces military response after Houthi attacks on Farasan ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Saudi-led coalition announces military response after Houthi attacks on Farasan Island",
+        "url": "https://newsonair.gov.in/saudi-led-coalition-announces-military-response-after-houthi-attacks-on-farasan-island/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "EXTREMISM",
+      "clue": "the post-Left-Wing ___ transition strategy and an assessment of the new Nyaya Sanhitas after two years.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi participates in All India Conference of DGP and IGP in Tirupati; Focus on internal and external security",
+        "url": "https://newsonair.gov.in/pm-modi-participates-in-all-india-conference-of-dgp-and-igp-in-tirupati-focus-on-internal-and-external-security/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 3,
+      "direction": "down",
+      "answer": "TOVINO",
+      "clue": "The film has an interesting mix of actors, including Kunchacko Boban , Naslen, ___ Thomas",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bachelor Party Deux Box Office (Closing Collection): Wraps Up As Kunchacko Boban\u2019s 8th Highest Grosser Post-COVID",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1325502",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 2,
+      "direction": "across",
+      "answer": "QIANXUN",
+      "clue": "while China\u2019s Yao ___ claimed silver with 241.9 points.",
+      "topic": "sports",
+      "source": {
+        "title": "Suruchi Inder Singh clinches bronze in women\u2019s 10m air pistol at ISSF World Cup Final",
+        "url": "https://newsonair.gov.in/suruchi-inder-singh-clinches-bronze-in-womens-10m-air-pistol-at-issf-world-cup-final/",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "GOYAL",
+      "clue": "Commerce Minister Piyush ___ holds talks with Canadian Trade Minister Maninder Sidhu in New Delhi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Commerce Minister Piyush Goyal holds talks with Canadian Trade Minister Maninder Sidhu in New Delhi",
+        "url": "https://newsonair.gov.in/commerce-minister-piyush-goyal-holds-talks-with-canadian-trade-minister-maninder-sidhu-in-new-delhi/",
+        "published_date": "2026-12-05"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "7A",
+          "guess": "QIANXUN"
+        },
+        {
+          "word": "4D",
+          "guess": "ISLAND"
+        },
+        {
+          "word": "1A",
+          "guess": "CHAITANYA"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "TOBEY"
+        },
+        {
+          "word": "8A",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "3D",
+          "guess": "BELA"
+        },
+        {
+          "word": "6D",
+          "guess": "TOVINO"
+        },
+        {
+          "word": "4D",
+          "guess": "ISLAND"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "EXTREMISM"
+        },
+        {
+          "word": "8A",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "4D",
+          "guess": "ISLAND"
+        },
+        {
+          "word": "1A",
+          "guess": "COALITION"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 3,
+      "gave_up": false
+    }
+  ]
+}

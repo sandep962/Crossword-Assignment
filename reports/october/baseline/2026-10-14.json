@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-10-14",
+  "news_date": "2026-10-14",
+  "grid": [
+    "###EGYPT#",
+    "######R#U",
+    "A#C#B#O#N",
+    "SKATING#I",
+    "I#N#J#R#T",
+    "A#A#L#A#E",
+    "N#D#AHMAD",
+    "##A#N#M##",
+    "####I#E##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 4,
+      "direction": "across",
+      "answer": "EGYPT",
+      "clue": "Cleopatra VII, who ruled ___ from 51 to 30 BC, remains a famous beauty icon.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Is Lipstick 4,000 years old? Here\u2019s surprising story behind it",
+        "url": "https://www.siasat.com/is-lipstick-4000-years-old-heres-surprising-story-behind-it-3557599/",
+        "published_date": "2026-10-14"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "PROGRAMME",
+      "clue": "Cabinet approves continuation of National Social Assistance ___ for five years",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cabinet approves continuation of National Social Assistance Programme for five years",
+        "url": "https://newsonair.gov.in/cabinet-approves-53428-crore-rupees-for-social-security-net/",
+        "published_date": "2026-10-14"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "UNITED",
+      "clue": "and has asked courts in the ___ States to authorise discovery of evidence.",
+      "topic": "sports",
+      "source": {
+        "title": "FIFA proposes USD 6.35 bn football development fund for 2027-30",
+        "url": "https://www.siasat.com/fifa-proposes-usd-6-35-bn-football-development-fund-for-2027-30-3557707/",
+        "published_date": "2026-10-14"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 1,
+      "direction": "down",
+      "answer": "ASIAN",
+      "clue": "Sports Ministry removes para-shooting coach Jai Prakash Nautiyal from India\u2019s Para ___ Games contingent",
+      "topic": "sports",
+      "source": {
+        "title": "Sports Ministry removes para-shooting coach Jai Prakash Nautiyal from India\u2019s Para Asian Games contingent",
+        "url": "https://newsonair.gov.in/sports-ministry-removes-para-shooting-coach-jai-prakash-nautiyal-from-indias-para-asian-games-contingent/",
+        "published_date": "2026-10-14"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 3,
+      "direction": "down",
+      "answer": "CANADA",
+      "clue": "India committed to building constructive & forward-looking strategic partnership with ___: PM Modi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India committed to building constructive & forward-looking strategic partnership with Canada: PM Modi",
+        "url": "https://newsonair.gov.in/india-committed-to-building-constructive-forward-looking-strategic-partnership-with-canada-pm-modi/",
+        "published_date": "2026-10-14"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 3,
+      "col": 5,
+      "direction": "down",
+      "answer": "BIJLANI",
+      "clue": "Arjun ___, wife Neha issue apology over religious T-shirt row",
+      "topic": "entertainment",
+      "source": {
+        "title": "Arjun Bijlani, wife Neha issue apology over religious T-shirt row",
+        "url": "https://www.siasat.com/arjun-bijlani-wife-neha-issue-apology-over-religious-t-shirt-row-3558179/",
+        "published_date": "2026-10-14"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "SKATING",
+      "clue": "World ___ Games: Anandkumar wins silver in men\u2019s 1000-meter sprint category",
+      "topic": "sports",
+      "source": {
+        "title": "World Skating Games: Anandkumar wins silver in men\u2019s 1000-meter sprint category",
+        "url": "https://newsonair.gov.in/world-skate-games-anandkumar-wins-bronze-in-500-metre-sprint/",
+        "published_date": "2026-10-14"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 7,
+      "col": 5,
+      "direction": "across",
+      "answer": "AHMAD",
+      "clue": "The commander, identified as Momen ___ Salameh Ay",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Israeli forces kill Hamas commander in airstrike",
+        "url": "https://newsonair.gov.in/israeli-forces-kill-hamas-commander-in-airstrike/",
+        "published_date": "2026-10-14"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "UNITED"
+        },
+        {
+          "word": "2D",
+          "guess": "PROGRAMME"
+        },
+        {
+          "word": "5D",
+          "guess": "CANADA"
+        },
+        {
+          "word": "4D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "7A",
+          "guess": "SKATING"
+        },
+        {
+          "word": "6D",
+          "guess": "BIJLANI"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "PROGRAMME"
+        },
+        {
+          "word": "1A",
+          "guess": "EGYPT"
+        },
+        {
+          "word": "5D",
+          "guess": "CANADA"
+        },
+        {
+          "word": "4D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "7A",
+          "guess": "SKATING"
+        },
+        {
+          "word": "6D",
+          "guess": "BIJLANI"
+        },
+        {
+          "word": "3D",
+          "guess": "COUPLE"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "PROGRAMME"
+        },
+        {
+          "word": "5D",
+          "guess": "CANADA"
+        },
+        {
+          "word": "4D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "7A",
+          "guess": "SKATING"
+        },
+        {
+          "word": "6D",
+          "guess": "BIJLANI"
+        },
+        {
+          "word": "8A",
+          "guess": "AHMAD"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

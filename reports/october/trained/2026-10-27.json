@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-27",
+  "news_date": "2026-10-27",
+  "grid": [
+    "#########",
+    "EGYPT####",
+    "###A#C##C",
+    "B##TROPHY",
+    "ANNE#N##C",
+    "L##L#O##L",
+    "L####V##O",
+    "O####E##N",
+    "N##CIRCLE"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "EGYPT",
+      "clue": "China, ___, Ethiopia, India, Indonesia, Iran",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BRICS members express concern over West Asia crisis; urge to protect civilians & infrastructure",
+        "url": "https://newsonair.gov.in/12th-brics-parliamentary-forum-concludes-with-unanimous-joint-declaration-2/",
+        "published_date": "2026-10-27"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 4,
+      "direction": "down",
+      "answer": "PATEL",
+      "clue": "Arshdeep Singh, Axar ___ and Nitish Reddy claimed one wicket each for India.",
+      "topic": "sports",
+      "source": {
+        "title": "Men\u2019s Cricket: India defeat NZ by 6 wickets in third T20I; take unassailable 3-1 lead",
+        "url": "https://newsonair.gov.in/mens-cricket-india-defeat-nz-by-6-wickets-in-third-t20i-take-unassailable-3-1-lead/",
+        "published_date": "2026-10-27"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 6,
+      "direction": "down",
+      "answer": "CONOVER",
+      "clue": "Release Date Date & All We Know About Bravo\u2019s First Scripted Microdrama Starring Craig ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Charmed By A Southern Monster: Release Date Date & All We Know About Bravo\u2019s First Scripted Microdrama Starring Craig Conover",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1314498",
+        "published_date": "2026-10-27"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "answer": "CYCLONE",
+      "clue": "Home Ministry directs respective state govts to take precautionary measures in view of ___ Arnab",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Home Ministry directs respective state govts to take precautionary measures in view of Cyclone Arnab",
+        "url": "https://newsonair.gov.in/home-ministry-directs-respective-state-govts-to-take-precautionary-measures-in-view-of-cyclone-arnab/",
+        "published_date": "2026-10-27"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 1,
+      "direction": "down",
+      "answer": "BALLON",
+      "clue": "England\u2019s Harry Kane wins ___ d\u2019Or 2026",
+      "topic": "sports",
+      "source": {
+        "title": "England\u2019s Harry Kane wins Ballon d\u2019Or 2026",
+        "url": "https://www.siasat.com/englands-harry-kane-wins-ballon-dor-2026-3565069/",
+        "published_date": "2026-10-27"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 4,
+      "direction": "across",
+      "answer": "TROPHY",
+      "clue": "Hockey: Indian men thrash Bangladesh 13-0 in Asian Champions ___ 2026",
+      "topic": "sports",
+      "source": {
+        "title": "Hockey: Indian men thrash Bangladesh 13-0 in Asian Champions Trophy 2026",
+        "url": "https://newsonair.gov.in/hockey-mens-asian-champions-trophy-2026-begins-in-jalandhar/",
+        "published_date": "2026-10-27"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 5,
+      "col": 1,
+      "direction": "across",
+      "answer": "ANNE",
+      "clue": "It is now performing better than Verity, despite releasing a week before the ___ Hathaway starrer.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Heart Of The Beast Worldwide Box Office: Inches Away From Beating 2nd Highest-Grossing Insidious Film Soon!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1313952",
+        "published_date": "2026-10-27"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 4,
+      "direction": "across",
+      "answer": "CIRCLE",
+      "clue": "How A 1999 Baadshah Line Came Full ___ Ahead Of Christmas 2026!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan\u2019s King Poster Hits Fan Frenzy: How A 1999 Baadshah Line Came Full Circle Ahead Of Christmas 2026!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1308681",
+        "published_date": "2026-10-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "CIRCLE"
+        },
+        {
+          "word": "2D",
+          "guess": "PATEL"
+        },
+        {
+          "word": "4D",
+          "guess": "CYCLONE"
+        },
+        {
+          "word": "6A",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "5D",
+          "guess": "BALLON"
+        },
+        {
+          "word": "3D",
+          "guess": "CONOVER"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "CIRCLE"
+        },
+        {
+          "word": "7A",
+          "guess": "ANNE"
+        },
+        {
+          "word": "5D",
+          "guess": "BALLON"
+        },
+        {
+          "word": "4D",
+          "guess": "CYCLONE"
+        },
+        {
+          "word": "6A",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "3D",
+          "guess": "CONOVER"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "CIRCLE"
+        },
+        {
+          "word": "4D",
+          "guess": "CYCLONE"
+        },
+        {
+          "word": "5D",
+          "guess": "BALLON"
+        },
+        {
+          "word": "6A",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "3D",
+          "guess": "CONOVER"
+        },
+        {
+          "word": "1A",
+          "guess": "EGYPT"
+        },
+        {
+          "word": "7A",
+          "guess": "ALSO"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

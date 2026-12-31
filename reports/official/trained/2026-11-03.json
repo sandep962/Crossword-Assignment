@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-03",
+  "news_date": "2026-11-03",
+  "grid": [
+    "#######M#",
+    "VALARIVAN",
+    "#######X#",
+    "STATES#W#",
+    "H##R#E#E#",
+    "A#MARVEL#",
+    "H##C#E#L#",
+    "##DERRY##",
+    "###Y#E###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 8,
+      "direction": "down",
+      "answer": "MAXWELL",
+      "clue": "Australian cricketer Glenn ___ announces retirement from international cricket",
+      "topic": "sports",
+      "source": {
+        "title": "Australian cricketer Glenn Maxwell announces retirement from international cricket",
+        "url": "https://newsonair.gov.in/australian-cricketer-glenn-maxwell-announces-retirement-from-international-cricket/",
+        "published_date": "2026-11-03"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "VALARIVAN",
+      "clue": "Indian trio of Elavenil ___, Sonam Uttam Maskar",
+      "topic": "sports",
+      "source": {
+        "title": "India bag  gold and two silver medals at ISSF World Championships in Doha",
+        "url": "https://newsonair.gov.in/shooting-indian-troika-clinches-team-gold-in-mens-50m-pistol/",
+        "published_date": "2026-11-03"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "STATES",
+      "clue": "In a letter to all chief electoral officers of ___ and UTs",
+      "topic": "current_affairs",
+      "source": {
+        "title": "ECI clarifies previously enrolled voters can submit Form 6 if names missing in draft electoral rolls",
+        "url": "https://newsonair.gov.in/eci-clarifies-previously-enrolled-voters-can-submit-form-6-if-names-missing-in-draft-electoral-rolls/",
+        "published_date": "2026-11-03"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 4,
+      "col": 1,
+      "direction": "down",
+      "answer": "SHAH",
+      "clue": "King Cracks Biggest OTT Deal Ever For ___ Rukh Khan, 25% Higher Than Jawan",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Cracks Biggest OTT Deal Ever For Shah Rukh Khan, 25% Higher Than Jawan",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1316189",
+        "published_date": "2026-11-03"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 4,
+      "col": 4,
+      "direction": "down",
+      "answer": "TRACEY",
+      "clue": "___ Ullman, Stephen Fry, Henry Winkler, Dan Stevens, Brett Gelman, and Samson Kayo.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Hexed Box Office: How Much Does Disney\u2019s Animated Film Need To Become 2026\u2019s Biggest Animation Worldwide?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1316145",
+        "published_date": "2026-11-03"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 6,
+      "direction": "down",
+      "answer": "SEVERE",
+      "clue": "___ cyclone Murasu likely to weaken into deep depression",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Severe cyclone Murasu likely to weaken into deep depression",
+        "url": "https://newsonair.gov.in/cyclonic-storm-murasu-intensifies-over-ongole-with-high-speed-winds/",
+        "published_date": "2026-11-03"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 3,
+      "direction": "across",
+      "answer": "MARVEL",
+      "clue": "Avengers: Doomsday Might Introduce One ___ Character Who Can Make Doctor Doom A God",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday Might Introduce One Marvel Character Who Can Make Doctor Doom A God",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1316161",
+        "published_date": "2026-11-03"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 3,
+      "direction": "across",
+      "answer": "DERRY",
+      "clue": "IT: Welcome to ___ Brings A Surprise Halloween Episode That Secretly Joins The Stephen King Multiverse",
+      "topic": "entertainment",
+      "source": {
+        "title": "IT: Welcome to Derry Brings A Surprise Halloween Episode That Secretly Joins The Stephen King Multiverse",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1316176",
+        "published_date": "2026-11-03"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "3D",
+          "guess": "SHAH"
+        },
+        {
+          "word": "1D",
+          "guess": "MAXWELL"
+        },
+        {
+          "word": "7A",
+          "guess": "DERRY"
+        },
+        {
+          "word": "2A",
+          "guess": "VALARIVAN"
+        },
+        {
+          "word": "5D",
+          "guess": "SEVERE"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "3D",
+          "guess": "SHAH"
+        },
+        {
+          "word": "1D",
+          "guess": "MAXWELL"
+        },
+        {
+          "word": "7A",
+          "guess": "DERRY"
+        },
+        {
+          "word": "5D",
+          "guess": "SEVERE"
+        },
+        {
+          "word": "4D",
+          "guess": "TRACEY"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "3D",
+          "guess": "SHAH"
+        },
+        {
+          "word": "1D",
+          "guess": "MAXWELL"
+        },
+        {
+          "word": "7A",
+          "guess": "DERRY"
+        },
+        {
+          "word": "3A",
+          "guess": "STATES"
+        },
+        {
+          "word": "5D",
+          "guess": "SEVERE"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

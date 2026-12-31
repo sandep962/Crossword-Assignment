@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "baseline/2026-12-01",
+  "news_date": "2026-12-01",
+  "grid": [
+    "##DEEPLY#",
+    "##O######",
+    "S#U##R##Z",
+    "C#BALANCE",
+    "R#L##S##A",
+    "OPEN#H##L",
+    "O####I##A",
+    "G#HOODA#N",
+    "E#######D"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 3,
+      "direction": "across",
+      "answer": "DEEPLY",
+      "clue": "Calling The Film Haunting & ___ Moving!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Harry Potter: Warner Bros. Cut The Most Disturbing Villain From One Of J. K. Rowling Books\u2019 Biggest Betrayals & I\u2019m Not Okay With It!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1324039",
+        "published_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "DOUBLE",
+      "clue": "The ___ Hit With The Twin Record!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: Nitesh Tiwari Trails Nitesh Tiwari! Becomes The Only Director Of Indian Hits A Twin-Record Not Once But Twice!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1324121",
+        "published_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 3,
+      "col": 1,
+      "direction": "down",
+      "answer": "SCROOGE",
+      "clue": "Depp plays Ebenezer ___ in the movie",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ebenezer Box Office: How Johnny Depp\u2019s $38 Million Film Compares With Disney\u2019s $190 Million Adaptation",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1324393",
+        "published_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 6,
+      "direction": "down",
+      "answer": "RASHID",
+      "clue": "In Dubai, Sheikh Mohammed bin ___ Al Maktoum",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UAE leaders order release of thousands of inmates ahead of 55th National Day",
+        "url": "https://newsonair.gov.in/uae-leaders-order-release-of-thousands-of-inmates-ahead-of-55th-national-day/",
+        "published_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "answer": "ZEALAND",
+      "clue": "Rain washes out final day\u2019s play as India-New ___ second Test ends in draw",
+      "topic": "sports",
+      "source": {
+        "title": "Rain washes out final day\u2019s play as India-New Zealand second Test ends in draw",
+        "url": "https://newsonair.gov.in/rain-washes-out-final-days-play-as-india-new-zealand-second-test-ends-in-draw/",
+        "published_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "BALANCE",
+      "clue": "As per RBI\u2019s preliminary data on India\u2019s ___ of Payments (BoP)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India\u2019s current account deficit rises to 19.2 billion dollars in Q2 of 2026-27",
+        "url": "https://newsonair.gov.in/indias-current-account-deficit-rises-to-19-2-billion-dollars-in-q2-of-2026-27/",
+        "published_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 1,
+      "direction": "across",
+      "answer": "OPEN",
+      "clue": "7 Joel Makin to reach Hong Kong Squash ___ quarterfinals",
+      "topic": "sports",
+      "source": {
+        "title": "India\u2019s Abhay Singh stuns world No. 7 Joel Makin to reach Hong Kong Squash Open quarterfinals",
+        "url": "https://newsonair.gov.in/indias-abhay-singh-stuns-world-no-7-joel-makin-to-reach-hong-kong-squash-open-quarterfinals/",
+        "published_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 3,
+      "direction": "across",
+      "answer": "HOODA",
+      "clue": "They included Meenakshi ___, Rishi Singh, Jugnu, Sanamacha Chanu, Akash and Malsawmluaanga.",
+      "topic": "sports",
+      "source": {
+        "title": "Four Indian women boxers deliver impressive performance at World Boxing Cup Finals in Tashkent",
+        "url": "https://newsonair.gov.in/four-indian-women-boxers-deliver-impressive-performance-at-world-boxing-cup-finals-in-tashkent/",
+        "published_date": "2026-12-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "ZEALAND"
+        },
+        {
+          "word": "7A",
+          "guess": "HOODA"
+        },
+        {
+          "word": "6A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "5A",
+          "guess": "RELEASE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 3,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "ZEALAND"
+        },
+        {
+          "word": "6A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "2D",
+          "guess": "SCROOGE"
+        },
+        {
+          "word": "1D",
+          "guess": "DOUBLE"
+        },
+        {
+          "word": "1A",
+          "guess": "DEEPLY"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "ZEALAND"
+        },
+        {
+          "word": "5A",
+          "guess": "BALANCE"
+        },
+        {
+          "word": "6A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "3D",
+          "guess": "RASHID"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

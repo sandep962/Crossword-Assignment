@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-27",
+  "news_date": "2026-11-27",
+  "grid": [
+    "#VIKAS###",
+    "##R##I#C#",
+    "G#A##B#H#",
+    "UNNATI#A#",
+    "K#I#R##L#",
+    "E#A#ASIA#",
+    "S#N#U##M#",
+    "H###M##E#",
+    "####A##T#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 2,
+      "direction": "across",
+      "answer": "VIKAS",
+      "clue": "CBI secures deportation of ___ Agarwal from UAE",
+      "topic": "current_affairs",
+      "source": {
+        "title": "CBI secures deportation of Vikas Agarwal from UAE",
+        "url": "https://newsonair.gov.in/cbi-secures-deportation-of-vikas-agarwal-from-uae/",
+        "published_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "IRANIAN",
+      "clue": "Kuwait summons ___ envoy over continued attacks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Kuwait summons Iranian envoy over continued attacks",
+        "url": "https://newsonair.gov.in/kuwait-summons-iranian-envoy-over-continued-attacks/",
+        "published_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "SIBI",
+      "clue": "The meeting was co-chaired by Secretary (West) in the External Affairs Ministry, ___ George",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India, EU hold 12th round of foreign policy and security talks",
+        "url": "https://newsonair.gov.in/india-eu-hold-12th-round-of-foreign-policy-and-security-talks/",
+        "published_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 8,
+      "direction": "down",
+      "answer": "CHALAMET",
+      "clue": "Dune: Part Three, starring Timothee ___ and Zendaya",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dune 3 Box Office: How Much Does Zendaya\u2019s Sci-Fi Epic Need To Earn To Break Even?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1323367",
+        "published_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 1,
+      "direction": "down",
+      "answer": "GUKESH",
+      "clue": "FIDE World Chess Championship: ___ and Sindarov level at 1.5 points after three games",
+      "topic": "sports",
+      "source": {
+        "title": "FIDE World Chess Championship: Gukesh and Sindarov level at 1.5 points after three games",
+        "url": "https://newsonair.gov.in/fide-world-chess-championship-gukesh-and-sindarov-level-at-1-5-points-after-three-games/",
+        "published_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "UNNATI",
+      "clue": "In Women singles, 17-year old Tanvi staged a comeback to defeat compatriot ___ Hooda 11-21",
+      "topic": "sports",
+      "source": {
+        "title": "Badminton: Tanvi enters women\u2019s singles final; Treesa and Gayatri  doubles final",
+        "url": "https://newsonair.gov.in/badminton-tanvi-enters-womens-singles-final-treesa-and-gayatri-doubles-final/",
+        "published_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 4,
+      "col": 5,
+      "direction": "down",
+      "answer": "TRAUMA",
+      "clue": "\u2026 Back To COVID-19\u2019s Deadly Struggle & No One Should Revisit The ___!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Delhi 2021 Movie Review: Hauntingly Disturbing \u2013 Takes Me Back To COVID-19\u2019s Deadly Struggle & No One Should Revisit The Trauma!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1323079",
+        "published_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 6,
+      "col": 5,
+      "direction": "across",
+      "answer": "ASIA",
+      "clue": "Sri Lanka A defeat India A by 8 wickets to enter ___ Cup Rising Stars final",
+      "topic": "sports",
+      "source": {
+        "title": "Sri Lanka A defeat India A by 8 wickets to enter Asia Cup Rising Stars final",
+        "url": "https://newsonair.gov.in/sri-lanka-a-defeat-india-a-by-8-wickets-to-enter-asia-cup-rising-stars-final/",
+        "published_date": "2026-11-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "8A",
+          "guess": "ASIA"
+        },
+        {
+          "word": "6A",
+          "guess": "UNNATI"
+        },
+        {
+          "word": "2D",
+          "guess": "IRANIAN"
+        },
+        {
+          "word": "1A",
+          "guess": "VIKAS"
+        },
+        {
+          "word": "7D",
+          "guess": "TRAUMA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "8A",
+          "guess": "ASIA"
+        },
+        {
+          "word": "4D",
+          "guess": "CHALAMET"
+        },
+        {
+          "word": "1A",
+          "guess": "VIKAS"
+        },
+        {
+          "word": "2D",
+          "guess": "IRANIAN"
+        },
+        {
+          "word": "7D",
+          "guess": "TRAUMA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "8A",
+          "guess": "ASIA"
+        },
+        {
+          "word": "3D",
+          "guess": "SIBI"
+        },
+        {
+          "word": "1A",
+          "guess": "VIKAS"
+        },
+        {
+          "word": "2D",
+          "guess": "IRANIAN"
+        },
+        {
+          "word": "7D",
+          "guess": "TRAUMA"
+        },
+        {
+          "word": "4D",
+          "guess": "LINKAGES"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

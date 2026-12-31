@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-09",
+  "news_date": "2026-10-09",
+  "grid": [
+    "#NELSON##",
+    "#A#######",
+    "#R####C#E",
+    "#W#AWARDS",
+    "#A##E#A#T",
+    "ADDIS#F#O",
+    "#E##T#T#N",
+    "########I",
+    "##SCINDIA"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 2,
+      "direction": "across",
+      "answer": "NELSON",
+      "clue": "the factor of ___ is there as the director enjoys goodwill among audiences",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jailer 2 Box Office: Can Rajinikanth Dethrone Thalapathy Vijay To Score The Biggest Opening In Tamil Nadu?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1311309",
+        "published_date": "2026-10-09"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "answer": "NARWADE",
+      "clue": "but director Shailesh ___ pulled it off well.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jayanti 2 Box Office (Closing Collection): Wraps Up Its Successful Run As 7th Highest-Grossing Marathi Film Of 2026!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1311313",
+        "published_date": "2026-10-09"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 3,
+      "col": 7,
+      "direction": "down",
+      "answer": "CRAFT",
+      "clue": "Indian Navy to Commission Third ASW Shallow Water ___ Mangrol on Oct 12",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian Navy to Commission Third ASW Shallow Water Craft Mangrol on Oct 12",
+        "url": "https://newsonair.gov.in/indian-navy-to-commission-third-asw-shallow-water-craft-mangrol-on-oct-12/",
+        "published_date": "2026-10-09"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "answer": "ESTONIA",
+      "clue": "___ Invites Indian IT Professionals, Tech Firms to Explore European Business Opportunities",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Estonia Invites Indian IT Professionals, Tech Firms to Explore European Business Opportunities",
+        "url": "https://newsonair.gov.in/estonia-invites-indian-it-professionals-tech-firms-to-explore-european-business-opportunities/",
+        "published_date": "2026-10-09"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 4,
+      "direction": "across",
+      "answer": "AWARDS",
+      "clue": "\u2026 at the Society of Indian Defence Manufacturers Champions ___ ceremony in Delhi.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India\u2019s Defence Exports Hit Record \u20b938,424 Crore in 2025-26: Rajnath Singh",
+        "url": "https://newsonair.gov.in/indias-defence-exports-hit-record-%e2%82%b938424-crore-in-2025-26-rajnath-singh/",
+        "published_date": "2026-10-09"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 5,
+      "direction": "down",
+      "answer": "WEST",
+      "clue": "India to face ___ Indies in second T20 International in Ranchi today",
+      "topic": "sports",
+      "source": {
+        "title": "India to face West Indies in second T20 International in Ranchi today",
+        "url": "https://newsonair.gov.in/india-to-face-west-indies-in-second-t20-international-in-ranchi-today/",
+        "published_date": "2026-10-09"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 1,
+      "direction": "across",
+      "answer": "ADDIS",
+      "clue": "EAM Jaishankar Visits Ethiopia\u2019s National Palace and Museum in ___ Ababa",
+      "topic": "current_affairs",
+      "source": {
+        "title": "EAM Jaishankar Visits Ethiopia\u2019s National Palace and Museum in Addis Ababa",
+        "url": "https://newsonair.gov.in/eam-jaishankar-visits-ethiopias-national-palace-and-museum-in-addis-ababa/",
+        "published_date": "2026-10-09"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "answer": "SCINDIA",
+      "clue": "India Shifts Focus from Digital Connectivity to Indigenous Telecom Innovation: ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India Shifts Focus from Digital Connectivity to Indigenous Telecom Innovation: Scindia",
+        "url": "https://newsonair.gov.in/india-shifts-focus-from-digital-connectivity-to-indigenous-telecom-innovation-scindia/",
+        "published_date": "2026-10-09"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CRAFT"
+        },
+        {
+          "word": "5D",
+          "guess": "WEST"
+        },
+        {
+          "word": "7A",
+          "guess": "SCINDIA"
+        },
+        {
+          "word": "6A",
+          "guess": "ADDIS"
+        },
+        {
+          "word": "3D",
+          "guess": "ESTONIA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CRAFT"
+        },
+        {
+          "word": "5D",
+          "guess": "WEST"
+        },
+        {
+          "word": "1A",
+          "guess": "NELSON"
+        },
+        {
+          "word": "1D",
+          "guess": "NARWADE"
+        },
+        {
+          "word": "6A",
+          "guess": "ADDIS"
+        },
+        {
+          "word": "7A",
+          "guess": "SCINDIA"
+        },
+        {
+          "word": "3D",
+          "guess": "ESTONIA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "AWARDS"
+        },
+        {
+          "word": "2D",
+          "guess": "CRAFT"
+        },
+        {
+          "word": "5D",
+          "guess": "WEST"
+        },
+        {
+          "word": "7A",
+          "guess": "SCINDIA"
+        },
+        {
+          "word": "3D",
+          "guess": "ESTONIA"
+        },
+        {
+          "word": "6A",
+          "guess": "ADDIS"
+        },
+        {
+          "word": "1A",
+          "guess": "INDIAN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

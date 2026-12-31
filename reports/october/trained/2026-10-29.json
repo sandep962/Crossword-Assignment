@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-29",
+  "news_date": "2026-10-29",
+  "grid": [
+    "#BHARAT#S",
+    "#A###L##A",
+    "#R###L##H",
+    "PULL#A##A",
+    "#A###HANK",
+    "SHARMA##A",
+    "#####B##R",
+    "#ABIGAIL#",
+    "#####D###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 2,
+      "direction": "across",
+      "answer": "BHARAT",
+      "clue": "Environment Ministry Holds National Workshop on Coastal Resilience for Viksit ___ 2047",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Environment Ministry Holds National Workshop on Coastal Resilience for Viksit Bharat 2047",
+        "url": "https://newsonair.gov.in/environment-ministry-holds-national-workshop-on-coastal-resilience-for-viksit-bharat-2047/",
+        "published_date": "2026-10-29"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "answer": "BARUAH",
+      "clue": "PV Sindhu Enters Hylo Open Quarterfinals; Bansod, ___ Exit Tournament",
+      "topic": "sports",
+      "source": {
+        "title": "PV Sindhu Enters Hylo Open Quarterfinals; Bansod, Baruah Exit Tournament",
+        "url": "https://newsonair.gov.in/pv-sindhu-enters-hylo-open-quarterfinals-bansod-baruah-exit-tournament/",
+        "published_date": "2026-10-29"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "ALLAHABAD",
+      "clue": "___ High Court Grants Bail to Azam Khan, Son in Dual PAN Card Case",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Allahabad High Court Grants Bail to Azam Khan, Son in Dual PAN Card Case",
+        "url": "https://newsonair.gov.in/allahabad-high-court-grants-bail-to-azam-khan-son-in-dual-pan-card-case/",
+        "published_date": "2026-10-29"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "SAHAKAR",
+      "clue": "___ Sarathi and the National Urban Cooperative Finance and Development Corporation.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Amit Shah Calls for 25-Year Roadmap for National Cooperative Development Corporation",
+        "url": "https://newsonair.gov.in/amit-shah-calls-for-25-year-roadmap-for-national-cooperative-development-corporation/",
+        "published_date": "2026-10-29"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "PULL",
+      "clue": "How Does Harry ___ Off His Last Con?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Only Living Pickpocket In New York Ending Explained: How Does Harry Pull Off His Last Con?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1315024",
+        "published_date": "2026-10-29"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 5,
+      "col": 6,
+      "direction": "across",
+      "answer": "HANK",
+      "clue": "According to Perry\u2019s memoir, he and ___ Azaria both pushed Bierko to take it.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Matthew Perry Almost Lost His Iconic Friends Role As Chandler Because Of A Failed TV Pilot",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1315011",
+        "published_date": "2026-10-29"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 1,
+      "direction": "across",
+      "answer": "SHARMA",
+      "clue": "Fukrey Actor Varun ___ Exits Naam \u2013 To Live Is War After Scheduling Conflicts!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Fukrey Actor Varun Sharma Exits Naam \u2013 To Live Is War After Scheduling Conflicts!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1312701",
+        "published_date": "2026-10-29"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 2,
+      "direction": "across",
+      "answer": "ABIGAIL",
+      "clue": "She will face ___ Nette of the United States in the final tomorrow",
+      "topic": "sports",
+      "source": {
+        "title": "Manisha Enters Women\u2019s 59kg Final at World Wrestling Championships",
+        "url": "https://newsonair.gov.in/manisha-enters-womens-59kg-final-at-world-wrestling-championships/",
+        "published_date": "2026-10-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BARUAH"
+        },
+        {
+          "word": "6A",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "7A",
+          "guess": "ABIGAIL"
+        },
+        {
+          "word": "1A",
+          "guess": "BHARAT"
+        },
+        {
+          "word": "4A",
+          "guess": "PULL"
+        },
+        {
+          "word": "2D",
+          "guess": "ALLAHABAD"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "HANK"
+        },
+        {
+          "word": "6A",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "1D",
+          "guess": "BARUAH"
+        },
+        {
+          "word": "1A",
+          "guess": "BHARAT"
+        },
+        {
+          "word": "4A",
+          "guess": "PULL"
+        },
+        {
+          "word": "2D",
+          "guess": "ALLAHABAD"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BARUAH"
+        },
+        {
+          "word": "6A",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "1A",
+          "guess": "BHARAT"
+        },
+        {
+          "word": "4A",
+          "guess": "PULL"
+        },
+        {
+          "word": "3D",
+          "guess": "SAHAKAR"
+        },
+        {
+          "word": "2D",
+          "guess": "ALLAHABAD"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

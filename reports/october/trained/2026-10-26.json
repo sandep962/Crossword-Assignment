@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-26",
+  "news_date": "2026-10-26",
+  "grid": [
+    "C#KOREAN#",
+    "O#R######",
+    "N#I#H####",
+    "G#SHAKIB#",
+    "R#H#R##A#",
+    "E#N#I##L#",
+    "STAN###L#",
+    "S######O#",
+    "##RAHMAN#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "CONGRESS",
+      "clue": "Delhi BJP protests over ___ president Mallikarjun Kharge\u2019s alleged remarks on PM Modi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Delhi BJP protests over Congress president Mallikarjun Kharge\u2019s alleged remarks on PM Modi",
+        "url": "https://newsonair.gov.in/delhi-bjp-protests-over-congress-president-mallikarjun-kharges-alleged-remarks-on-pm-modi/",
+        "published_date": "2026-10-26"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 3,
+      "direction": "across",
+      "answer": "KOREAN",
+      "clue": "South ___ boy band NTX emerged as one of the biggest highlights of the event",
+      "topic": "entertainment",
+      "source": {
+        "title": "Popular K-pop band surprises Hyderabad with live performance",
+        "url": "https://www.siasat.com/popular-k-pop-band-surprises-hyderabad-with-live-performance-3564555/",
+        "published_date": "2026-10-26"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "KRISHNA",
+      "clue": "Navy Chief Admiral ___ Swaminathan calls for faster conversion of ideas into naval capabilities",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Navy Chief Admiral Krishna Swaminathan calls for faster conversion of ideas into naval capabilities",
+        "url": "https://newsonair.gov.in/navy-chief-admiral-krishna-swaminathan-calls-for-faster-conversion-of-ideas-into-naval-capabilities/",
+        "published_date": "2026-10-26"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 5,
+      "direction": "down",
+      "answer": "HARI",
+      "clue": "The book was originally written by veteran RSS leader Ranga ___ in Malayalam.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Former Governor Arif Mohammad Khan unveils English translation of The Story of Vande Mataram",
+        "url": "https://newsonair.gov.in/former-governor-arif-mohammad-khan-unveils-english-translation-of-the-story-of-vande-mataram/",
+        "published_date": "2026-10-26"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "SHAKIB",
+      "clue": "South African batter David Miller and Bangladesh all-rounder ___ Al Hasan.",
+      "topic": "sports",
+      "source": {
+        "title": "Nepal: Premier franchise-based T20 cricket tournament begins with eight franchises competing for title",
+        "url": "https://newsonair.gov.in/nepal-premier-franchise-based-t20-cricket-tournament-begins-with-eight-franchises-competing-for-title/",
+        "published_date": "2026-10-26"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 8,
+      "direction": "down",
+      "answer": "BALLON",
+      "clue": "Yamal, Mbapp\u00e9, Kane, Messi in contention to win ___ d\u2019Or",
+      "topic": "sports",
+      "source": {
+        "title": "Yamal, Mbapp\u00e9, Kane, Messi in contention to win Ballon d\u2019Or",
+        "url": "https://www.siasat.com/yamal-mbappe-kane-messi-in-contention-to-win-ballon-dor-3564790/",
+        "published_date": "2026-10-26"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "STAN",
+      "clue": "MC ___ says he now follows God\u2019s path: No bad talks, quit drugs",
+      "topic": "entertainment",
+      "source": {
+        "title": "MC Stan says he now follows God\u2019s path: No bad talks, quit drugs",
+        "url": "https://www.siasat.com/mc-stan-says-he-now-follows-gods-path-no-bad-talks-quit-drugs-3564792/",
+        "published_date": "2026-10-26"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "answer": "RAHMAN",
+      "clue": "AR ___ faces backlash over \u2018qawwali-coded\u2019 song in Ramayana",
+      "topic": "entertainment",
+      "source": {
+        "title": "AR Rahman faces backlash over \u2018qawwali-coded\u2019 song in Ramayana",
+        "url": "https://www.siasat.com/ar-rahman-faces-backlash-over-qawwali-coded-song-in-ramayana-3564933/",
+        "published_date": "2026-10-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CONGRESS"
+        },
+        {
+          "word": "2D",
+          "guess": "KRISHNA"
+        },
+        {
+          "word": "4A",
+          "guess": "SHAKIB"
+        },
+        {
+          "word": "5D",
+          "guess": "BALLON"
+        },
+        {
+          "word": "7A",
+          "guess": "RAHMAN"
+        },
+        {
+          "word": "6A",
+          "guess": "STAN"
+        },
+        {
+          "word": "3D",
+          "guess": "LAST"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CONGRESS"
+        },
+        {
+          "word": "2D",
+          "guess": "KRISHNA"
+        },
+        {
+          "word": "5D",
+          "guess": "BALLON"
+        },
+        {
+          "word": "7A",
+          "guess": "RAHMAN"
+        },
+        {
+          "word": "6A",
+          "guess": "STAN"
+        },
+        {
+          "word": "2A",
+          "guess": "KOREAN"
+        },
+        {
+          "word": "3D",
+          "guess": "SONG"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CONGRESS"
+        },
+        {
+          "word": "2D",
+          "guess": "KRISHNA"
+        },
+        {
+          "word": "3D",
+          "guess": "HARI"
+        },
+        {
+          "word": "5D",
+          "guess": "BALLON"
+        },
+        {
+          "word": "7A",
+          "guess": "RAHMAN"
+        },
+        {
+          "word": "6A",
+          "guess": "STAN"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

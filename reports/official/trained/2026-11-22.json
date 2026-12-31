@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-22",
+  "news_date": "2026-11-22",
+  "grid": [
+    "#####SILK",
+    "J#######I",
+    "I###A###L",
+    "T###NEPAL",
+    "HAIKU####",
+    "U###P####",
+    "#ISTANBUL",
+    "####M####",
+    "####ASIAN"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 6,
+      "direction": "across",
+      "answer": "SILK",
+      "clue": "the Central ___ Board (CSB), the jute industry and state and regional textile departments.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Centre aims to expand India\u2019s textile market to 350 billion dollars by 2030-31, says Union Minister Giriraj Singh",
+        "url": "https://newsonair.gov.in/centre-aims-to-expand-indias-textile-market-to-350-billion-dollars-by-2030-31-says-union-minister-giriraj-singh/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "KILL",
+      "clue": "418 Movie Ending Explained: Does Devika ___ Her Own Daughter In Order To Please God?",
+      "topic": "entertainment",
+      "source": {
+        "title": "418 Movie Ending Explained: Does Devika Kill Her Own Daughter In Order To Please God?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1321938",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "JITHU",
+      "clue": "Directed by ___ Madhavan, the film also stars Naslen and Nazriya Nazim in the lead.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Scene Box Office: Needs 8 Crore More To Become Naslen\u2019s Highest Grosser In India",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1321945",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 5,
+      "direction": "down",
+      "answer": "ANUPAMA",
+      "clue": "___ Ramachandran retains IBSF World Women\u2019s Snooker title",
+      "topic": "sports",
+      "source": {
+        "title": "Anupama Ramachandran retains IBSF World Women\u2019s Snooker title",
+        "url": "https://newsonair.gov.in/anupama-ramachandran-retains-ibsf-world-womens-snooker-title/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 5,
+      "direction": "across",
+      "answer": "NEPAL",
+      "clue": "In another match, hosts ___ defeated Thailand 56-50 to register a six-point victory.",
+      "topic": "sports",
+      "source": {
+        "title": "India thrash Bangladesh 76-21 in Under-20 Four-Nation Kabaddi Cup",
+        "url": "https://newsonair.gov.in/india-thrash-bangladesh-76-21-in-under-20-four-nation-kabaddi-cup/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 5,
+      "col": 1,
+      "direction": "across",
+      "answer": "HAIKU",
+      "clue": "___ Movie Review: A Rather Cumbersome Route To Just Answer \u2018Hum Aapke Hain Koun\u2019",
+      "topic": "entertainment",
+      "source": {
+        "title": "Haiku Movie Review: A Rather Cumbersome Route To Just Answer \u2018Hum Aapke Hain Koun\u2019",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1320630",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 2,
+      "direction": "across",
+      "answer": "ISTANBUL",
+      "clue": "India\u2019s Boys\u2019 Under-19 team enters semifinals at ITTF World Youth Championships in ___",
+      "topic": "sports",
+      "source": {
+        "title": "India\u2019s Boys\u2019 Under-19 team enters semifinals at ITTF World Youth Championships in Istanbul",
+        "url": "https://newsonair.gov.in/indias-boys-under-19-team-enters-semifinals-at-ittf-world-youth-championships-in-istanbul/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 5,
+      "direction": "across",
+      "answer": "ASIAN",
+      "clue": "India thrash Thailand 7-0 to register third consecutive win in Women\u2019s ___ Champions Trophy",
+      "topic": "sports",
+      "source": {
+        "title": "India thrash Thailand 7-0 to register third consecutive win in Women\u2019s Asian Champions Trophy",
+        "url": "https://newsonair.gov.in/india-thrash-thailand-7-0-to-register-third-consecutive-win-in-womens-asian-champions-trophy/",
+        "published_date": "2026-11-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "KILL"
+        },
+        {
+          "word": "5A",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "8A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "4D",
+          "guess": "ANUPAMA"
+        },
+        {
+          "word": "6A",
+          "guess": "HAIKU"
+        },
+        {
+          "word": "7A",
+          "guess": "ISTANBUL"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "KILL"
+        },
+        {
+          "word": "3D",
+          "guess": "JITHU"
+        },
+        {
+          "word": "8A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "4D",
+          "guess": "ANUPAMA"
+        },
+        {
+          "word": "6A",
+          "guess": "HAIKU"
+        },
+        {
+          "word": "7A",
+          "guess": "ISTANBUL"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "KILL"
+        },
+        {
+          "word": "8A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "1A",
+          "guess": "SILK"
+        },
+        {
+          "word": "4D",
+          "guess": "ANUPAMA"
+        },
+        {
+          "word": "6A",
+          "guess": "HAIKU"
+        },
+        {
+          "word": "7A",
+          "guess": "ISTANBUL"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

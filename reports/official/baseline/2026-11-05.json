@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline/2026-11-05",
+  "news_date": "2026-11-05",
+  "grid": [
+    "H##DOCTOR",
+    "I####A###",
+    "N####R###",
+    "DEMOCRATS",
+    "I#A##I###",
+    "##ALREADY",
+    "##Y###R##",
+    "#PAKISTAN",
+    "######S##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "HINDI",
+      "clue": "the film has officially emerged as the Biggest Diwali Opener of All Time in ___ Cinema",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana Box Office Day 1 (Early Trends): Ranbir Kapoor & Yash Deliver The Biggest Diwali Opener Of Bollywood!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1316825",
+        "published_date": "2026-11-05"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 4,
+      "direction": "across",
+      "answer": "DOCTOR",
+      "clue": "Doomsday Take Inspiration From the Marvel Theory That Made ___ Doom Iron Man?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Unmade Justice League Sequels Of Zack Snyder Had A Darker Fate Planned For Superman & Batman",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1316856",
+        "published_date": "2026-11-05"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "CARRIE",
+      "clue": "Prime Video\u2019s ___ Ending, Explained: What Happens To Her In The Finale?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Prime Video\u2019s Carrie Ending, Explained: What Happens To Her In The Finale?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1316844",
+        "published_date": "2026-11-05"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "DEMOCRATS",
+      "clue": "the ___, B\u2019Yachad and Ra\u2019am stated that their support would go to Yashar leader Gadi Eisenkot.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Israeli President Isaac Herzog holds consultations with Knesset factions",
+        "url": "https://newsonair.gov.in/israeli-president-isaac-herzog-holds-consultations-with-knesset-factions/",
+        "published_date": "2026-11-05"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 3,
+      "direction": "down",
+      "answer": "MAAYA",
+      "clue": "___ Rajeshwaran becomes first Indian woman since Sania Mirza to reach WTA quarter-final",
+      "topic": "sports",
+      "source": {
+        "title": "Maaya Rajeshwaran becomes first Indian woman since Sania Mirza to reach WTA quarter-final",
+        "url": "https://newsonair.gov.in/maaya-rajeshwaran-becomes-first-indian-woman-since-sania-mirza-to-reach-wta-quarter-final/",
+        "published_date": "2026-11-05"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 3,
+      "direction": "across",
+      "answer": "ALREADY",
+      "clue": "And Tu Mil Jaaye Is ___ Winning Hearts Jatayu\u2019s Last Words",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana Ending Explained: Sunny Deol\u2019s Lord Hanuman With Just 3 Epic Words Gives The Sequel Glimpse \u2013 Beginning Of The End Of Ravana!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1316851",
+        "published_date": "2026-11-05"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 6,
+      "col": 7,
+      "direction": "down",
+      "answer": "ARTS",
+      "clue": "Culture Ministry signs MoU with Google ___ and Culture to digitise India\u2019s heritage",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Culture Ministry signs MoU with Google Arts and Culture to digitise India\u2019s heritage",
+        "url": "https://newsonair.gov.in/culture-ministry-signs-mou-with-google-arts-and-culture-to-digitise-indias-heritage/",
+        "published_date": "2026-11-05"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 2,
+      "direction": "across",
+      "answer": "PAKISTAN",
+      "clue": "India defeat ___ 3-2 in SAFF Championship",
+      "topic": "sports",
+      "source": {
+        "title": "India defeat Pakistan 3-2 in SAFF Championship",
+        "url": "https://newsonair.gov.in/india-to-open-saff-championship-title-defence-against-pakistan-in-dhaka/",
+        "published_date": "2026-11-05"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "ARTS"
+        },
+        {
+          "word": "3D",
+          "guess": "CARRIE"
+        },
+        {
+          "word": "8A",
+          "guess": "PAKISTAN"
+        },
+        {
+          "word": "5D",
+          "guess": "MAAYA"
+        },
+        {
+          "word": "1D",
+          "guess": "SAUDI"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "ARTS"
+        },
+        {
+          "word": "6A",
+          "guess": "ALREADY"
+        },
+        {
+          "word": "3D",
+          "guess": "CARRIE"
+        },
+        {
+          "word": "2A",
+          "guess": "DOCTOR"
+        },
+        {
+          "word": "8A",
+          "guess": "PAKISTAN"
+        },
+        {
+          "word": "5D",
+          "guess": "MAAYA"
+        },
+        {
+          "word": "1D",
+          "guess": "HINDI"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "ARTS"
+        },
+        {
+          "word": "3D",
+          "guess": "CARRIE"
+        },
+        {
+          "word": "8A",
+          "guess": "PAKISTAN"
+        },
+        {
+          "word": "5D",
+          "guess": "MAAYA"
+        },
+        {
+          "word": "4A",
+          "guess": "DEMOCRATS"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

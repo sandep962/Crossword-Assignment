@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-12-12",
+  "news_date": "2026-12-12",
+  "grid": [
+    "##COMEDY#",
+    "##A####O#",
+    "##R####U#",
+    "LANIER#N#",
+    "A#E##A#G#",
+    "N#Y##T###",
+    "K###MIAMI",
+    "A####N###",
+    "##BHAGWAT"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 3,
+      "direction": "across",
+      "answer": "COMEDY",
+      "clue": "Best Actor in a Motion Picture \u2013 Musical or ___ and Best Director.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tom Cruise 2026 Box Office Report Card: His $180M Gamble Turns Into A Costly Misfire, Leaving His Success Ratio At 0%",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1327354",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "CARNEY",
+      "clue": "PM Modi departs for Ottawa to hold bilateral talks with his Canadian counterpart Mark ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi departs for Ottawa to hold bilateral talks with his Canadian counterpart Mark Carney",
+        "url": "https://newsonair.gov.in/pm-modi-to-arrive-in-canada-today-on-a-two-day-official-visit/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 8,
+      "direction": "down",
+      "answer": "YOUNG",
+      "clue": "___ athletes from J&K shine at 70th National School Games with three medals",
+      "topic": "sports",
+      "source": {
+        "title": "Young athletes from J&K shine at 70th National School Games with three medals",
+        "url": "https://newsonair.gov.in/young-athletes-from-jk-shine-at-70th-national-school-games-with-three-medals/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "LANIER",
+      "clue": "Sen stormed into the semifinals, defeating reigning world champion Alex ___ of France 21-12",
+      "topic": "sports",
+      "source": {
+        "title": "BWF World Tour Finals: Lakshya Sen to face Denmark\u2019s Anders Antonsen in semifinals",
+        "url": "https://newsonair.gov.in/bwf-world-tour-finals-lakshya-sen-to-face-denmarks-anders-antonsen-in-semifinals/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 4,
+      "col": 1,
+      "direction": "down",
+      "answer": "LANKA",
+      "clue": "Southeast Arabian Sea and along & off Sri ___ coast",
+      "topic": "current_affairs",
+      "source": {
+        "title": "IMD forecasts dense fog over North India for tomorrow",
+        "url": "https://newsonair.gov.in/imd-forecasts-dense-fog-over-north-india-for-tomorrow/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 4,
+      "col": 6,
+      "direction": "down",
+      "answer": "RATING",
+      "clue": "Dalimb Movie Review ___: Star Cast",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dalimb Movie Review: A Thriller Where A Missing Child Doesn\u2019t Haunt Me \u2013 I\u2019m Bothered Why Jitendra Kumar\u2019s Character From Kerala Talks Like Sachiv Ji From Phulera?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1324626",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 7,
+      "col": 5,
+      "direction": "across",
+      "answer": "MIAMI",
+      "clue": "___: PM Modi to participate in G20 Leaders\u2019 Summit on invitation of President Trump",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Miami: PM Modi to participate in G20 Leaders\u2019 Summit on invitation of President Trump",
+        "url": "https://newsonair.gov.in/miami-pm-modi-to-participate-in-g20-leaders-summit-on-invitation-of-president-trump/",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "answer": "BHAGWAT",
+      "clue": "Khelo India has a surprise visitor: Hyderabad CP ___",
+      "topic": "sports",
+      "source": {
+        "title": "Khelo India has a surprise visitor: Hyderabad CP Bhagwat",
+        "url": "https://www.siasat.com/khelo-india-has-a-surprise-visitor-hyderabad-cp-bhagwat-3599051/",
+        "published_date": "2026-12-12"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "LANIER"
+        },
+        {
+          "word": "1D",
+          "guess": "CARNEY"
+        },
+        {
+          "word": "6A",
+          "guess": "BHAGWAT"
+        },
+        {
+          "word": "5A",
+          "guess": "MIAMI"
+        },
+        {
+          "word": "2D",
+          "guess": "YOUNG"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "COMEDY"
+        },
+        {
+          "word": "1D",
+          "guess": "CARNEY"
+        },
+        {
+          "word": "6A",
+          "guess": "BHAGWAT"
+        },
+        {
+          "word": "2D",
+          "guess": "YOUNG"
+        },
+        {
+          "word": "5A",
+          "guess": "MIAMI"
+        },
+        {
+          "word": "4D",
+          "guess": "RATING"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "1D",
+          "guess": "CARNEY"
+        },
+        {
+          "word": "6A",
+          "guess": "BHAGWAT"
+        },
+        {
+          "word": "5A",
+          "guess": "MIAMI"
+        },
+        {
+          "word": "2D",
+          "guess": "YOUNG"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

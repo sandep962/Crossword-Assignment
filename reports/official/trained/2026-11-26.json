@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-26",
+  "news_date": "2026-11-26",
+  "grid": [
+    "#######L#",
+    "#MALAYSIA",
+    "####V##Y#",
+    "#D##ELIAS",
+    "DEVGN####",
+    "#L##G###R",
+    "#H#GENEVA",
+    "#I##R###I",
+    "####S###L"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 8,
+      "direction": "down",
+      "answer": "LIYA",
+      "clue": "\u2026 Storytelling \u2013 Right From Maine Pyar Kiya To Yeh Prem Mol ___!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Here\u2019s Why Sooraj Barjatya\u2019s Leading Ladies Are Central To His Storytelling \u2013 Right From Maine Pyar Kiya To Yeh Prem Mol Liya!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1323122",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 2,
+      "direction": "across",
+      "answer": "MALAYSIA",
+      "clue": "In the other matches, ___ defeated Thailand 4-0",
+      "topic": "sports",
+      "source": {
+        "title": "India thrash Japan 4-0 to enter Women\u2019s Asian Champions Trophy semi-finals",
+        "url": "https://newsonair.gov.in/india-thrash-japan-4-0-to-enter-womens-asian-champions-trophy-semi-finals/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 5,
+      "direction": "down",
+      "answer": "AVENGERS",
+      "clue": "___ Doomsday: I Officially Hate Steve Rogers After Watching The Final Doomsday Trailer.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday: I Officially Hate Steve Rogers After Watching The Final Doomsday Trailer. Here\u2019s Why",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1323031",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 4,
+      "col": 2,
+      "direction": "down",
+      "answer": "DELHI",
+      "clue": "Addressing Constitution Day celebrations organised by the Supreme Court in New ___ this evening",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Judiciary consistently upholds and strengthens fundamental ideals of justice, says President Murmu",
+        "url": "https://newsonair.gov.in/judiciary-consistently-upholds-and-strengthens-fundamental-ideals-of-justice-says-president-murmu/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 5,
+      "direction": "across",
+      "answer": "ELIAS",
+      "clue": "Astronomers find youngest planet ___ 2-24 b, Jupiter-sized",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Astronomers find youngest planet Elias 2-24 b, Jupiter-sized",
+        "url": "https://newsonair.gov.in/astronomers-find-youngest-planet-elias-2-24-b-jupiter-sized/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 5,
+      "col": 1,
+      "direction": "across",
+      "answer": "DEVGN",
+      "clue": "Ajay ___ ( 2300 points ), is out of reach.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: Yash Overtakes Aamir Khan In Koimoi Star Ranking As Ramayana Enters 1000 Crore Club!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1323121",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 6,
+      "col": 9,
+      "direction": "down",
+      "answer": "RAIL",
+      "clue": "Surjit Hockey Tournament: Punjab Police, ___ Coach Factory register wins; Eight teams qualify for QFs",
+      "topic": "sports",
+      "source": {
+        "title": "Surjit Hockey Tournament: Punjab Police, Rail Coach Factory register wins; Eight teams qualify for QFs",
+        "url": "https://newsonair.gov.in/surjit-hockey-tournament-punjab-police-rail-coach-factory-register-wins-eight-teams-qualify-for-qfs/",
+        "published_date": "2026-11-26"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 7,
+      "col": 4,
+      "direction": "across",
+      "answer": "GENEVA",
+      "clue": "D Gukesh settles for draw in second game at FIDE World Chess Championship in ___",
+      "topic": "sports",
+      "source": {
+        "title": "D Gukesh settles for draw in second game at FIDE World Chess Championship in Geneva",
+        "url": "https://newsonair.gov.in/d-gukesh-settles-for-draw-in-second-game-at-fide-world-chess-championship-in-geneva/",
+        "published_date": "2026-11-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "RAIL"
+        },
+        {
+          "word": "5A",
+          "guess": "ELIAS"
+        },
+        {
+          "word": "2A",
+          "guess": "MALAYSIA"
+        },
+        {
+          "word": "3D",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "8A",
+          "guess": "GENEVA"
+        },
+        {
+          "word": "1D",
+          "guess": "LIYA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "RAIL"
+        },
+        {
+          "word": "5A",
+          "guess": "ELIAS"
+        },
+        {
+          "word": "3D",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "6A",
+          "guess": "DEVGN"
+        },
+        {
+          "word": "8A",
+          "guess": "GENEVA"
+        },
+        {
+          "word": "1D",
+          "guess": "LIYA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "RAIL"
+        },
+        {
+          "word": "5A",
+          "guess": "ELIAS"
+        },
+        {
+          "word": "4D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "3D",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "8A",
+          "guess": "GENEVA"
+        },
+        {
+          "word": "1D",
+          "guess": "LIYA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-06",
+  "news_date": "2026-12-06",
+  "grid": [
+    "########A",
+    "W#C#QUEEN",
+    "E#O#I###D",
+    "SINGLE##H",
+    "T#C#A###R",
+    "##L##DODA",
+    "##A######",
+    "#AVENGERS",
+    "##E######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "ANDHRA",
+      "clue": "Cricket: Baroda to take on ___ Pradesh in final of Syed Mushtaq Ali Trophy 2026 today",
+      "topic": "sports",
+      "source": {
+        "title": "Cricket: Baroda to take on Andhra Pradesh in final of Syed Mushtaq Ali Trophy 2026 today",
+        "url": "https://newsonair.gov.in/cricket-baroda-to-take-on-andhra-pradesh-in-final-of-syed-mushtaq-ali-trophy-2026-today/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "WEST",
+      "clue": "One killed, 28 injured in clashes over control of Somalia\u2019s South ___ State",
+      "topic": "current_affairs",
+      "source": {
+        "title": "One killed, 28 injured in clashes over control of Somalia\u2019s South West State",
+        "url": "https://newsonair.gov.in/one-killed-28-injured-in-clashes-over-control-of-somalias-south-west-state/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 3,
+      "direction": "down",
+      "answer": "CONCLAVE",
+      "clue": "Khelo India National ___ for Sports Academies to be held in New Delhi on Dec 8",
+      "topic": "sports",
+      "source": {
+        "title": "Khelo India National Conclave for Sports Academies to be held in New Delhi on Dec 8",
+        "url": "https://newsonair.gov.in/khelo-india-national-conclave-for-sports-academies-to-be-held-in-new-delhi-on-dec-8/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 2,
+      "col": 5,
+      "direction": "across",
+      "answer": "QUEEN",
+      "clue": "One ___ & A Lavani Storm You Can\u2019t Ignore!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eetha Box Office: Shraddha Kapoor Witnesses Massive 124% Friday-To-Sunday Growth Promising A Mindblowing Weekend",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1325860",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 5,
+      "direction": "down",
+      "answer": "QILA",
+      "clue": "PM Modi to inaugurate India Biennale 2026 at Purana ___ in New Delhi on Dec 7",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi to inaugurate India Biennale 2026 at Purana Qila in New Delhi on Dec 7",
+        "url": "https://newsonair.gov.in/pm-modi-to-inaugurate-india-biennale-2026-at-purana-qila-in-new-delhi-on-dec-7/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "SINGLE",
+      "clue": "while Praveen Singh claimed bronze in the Under-23 men\u2019s ___ Sculls.",
+      "topic": "sports",
+      "source": {
+        "title": "India wins seven medals, including two gold, at Asian Rowing Championships",
+        "url": "https://newsonair.gov.in/india-wins-seven-medals-including-two-gold-at-asian-rowing-championships/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 6,
+      "direction": "across",
+      "answer": "DODA",
+      "clue": "including ___, Kathua, Kishtwar, Ramban and Udhampur.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India\u2019s first advanced Microwave Radiometer inaugurated in Jammu to strengthen weather forecasting",
+        "url": "https://newsonair.gov.in/indias-first-advanced-microwave-radiometer-inaugurated-in-jammu-to-strengthen-weather-forecasting/",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 2,
+      "direction": "across",
+      "answer": "AVENGERS",
+      "clue": "___ Doomsday: Did Marvel Just Tease The Eternals\u2019 Presence?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday: Did Marvel Just Tease The Eternals\u2019 Presence? The Latest Sienna Spiro Hint Makes Sense",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1325812",
+        "published_date": "2026-12-06"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ANDHRA"
+        },
+        {
+          "word": "4D",
+          "guess": "QILA"
+        },
+        {
+          "word": "3D",
+          "guess": "CONCLAVE"
+        },
+        {
+          "word": "5A",
+          "guess": "SINGLE"
+        },
+        {
+          "word": "2D",
+          "guess": "WEST"
+        },
+        {
+          "word": "7A",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ANDHRA"
+        },
+        {
+          "word": "4D",
+          "guess": "QILA"
+        },
+        {
+          "word": "3D",
+          "guess": "CONCLAVE"
+        },
+        {
+          "word": "4A",
+          "guess": "QUEEN"
+        },
+        {
+          "word": "2D",
+          "guess": "WEST"
+        },
+        {
+          "word": "7A",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ANDHRA"
+        },
+        {
+          "word": "4D",
+          "guess": "QILA"
+        },
+        {
+          "word": "3D",
+          "guess": "CONCLAVE"
+        },
+        {
+          "word": "6A",
+          "guess": "DODA"
+        },
+        {
+          "word": "2D",
+          "guess": "WEST"
+        },
+        {
+          "word": "7A",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

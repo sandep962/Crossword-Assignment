@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-28",
+  "news_date": "2026-11-28",
+  "grid": [
+    "T########",
+    "ROOTING#C",
+    "O#####L#H",
+    "P#SUPREME",
+    "H#####N#S",
+    "Y##DENNIS",
+    "#####A###",
+    "#####D###",
+    "####DUBAI"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "TROPHY",
+      "clue": "Hockey: Indian Women creat history by winning Champions ___ for fourth time",
+      "topic": "sports",
+      "source": {
+        "title": "Hockey: Indian Women creat history by winning Champions Trophy for fourth time",
+        "url": "https://newsonair.gov.in/womens-hockey-india-defeat-china-to-lift-trophy-for-fourth-time/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "ROOTING",
+      "clue": "We Might Have Been ___ For The Wrong Man All Along",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dexter: Was James Doakes Actually A Hero? We Might Have Been Rooting For The Wrong Man All Along",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1323534",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 7,
+      "direction": "down",
+      "answer": "GLENN",
+      "clue": "with Anshul Kamboj dismissing ___ Phillips in the second over.",
+      "topic": "sports",
+      "source": {
+        "title": "IND vs NZ 2nd Test: India trails by 240 runs in their first innings at stumps on Day 2",
+        "url": "https://newsonair.gov.in/ind-vs-nz-2nd-test-five-wicket-haul-for-akash-deep-in-first-innings-on-day-two/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "CHESS",
+      "clue": "Savitha make India sweep both U20 World ___ Championship Titles",
+      "topic": "sports",
+      "source": {
+        "title": "Ethan Vaz and B. Savitha\u00a0 make India sweep both U20 World Chess Championship Titles",
+        "url": "https://newsonair.gov.in/ethan-vaz-and-b-savitha-make-india-sweep-both-u20-world-chess-championship-titles/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "SUPREME",
+      "clue": "under the supervision of ___ Court-appointed joint receivers, retired judges Justice S.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ceremonial Karthigai Deepam lit at Deepathoon stone pillar following SC\u2019s order",
+        "url": "https://newsonair.gov.in/ceremonial-karthigai-deepam-lit-at-deepathoon-stone-pillar-following-scs-order/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 4,
+      "direction": "across",
+      "answer": "DENNIS",
+      "clue": "Jackson , with Walton Goggins, ___ Christopher",
+      "topic": "entertainment",
+      "source": {
+        "title": "Resident Evil Worldwide Box Office: Edges Closer To Surpassing Quentin Tarantino\u2019s All-Time Top Grosser!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1323579",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 6,
+      "col": 6,
+      "direction": "down",
+      "answer": "NADU",
+      "clue": "VP Radhakrishnan highlights timeless civilisational bonds between Kashi and Tamil ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "VP Radhakrishnan  highlights timeless civilisational bonds between Kashi and Tamil Nadu",
+        "url": "https://newsonair.gov.in/vice-prez-c-p-radhakrishnan-to-inaugurate-5th-edition-of-kashi-tamil-sangamam-in-varanasi-today/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 5,
+      "direction": "across",
+      "answer": "DUBAI",
+      "clue": "Bharat Sanskriti Yatra celebrates India\u2019s rich and diverse cultural heritage in ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bharat Sanskriti Yatra celebrates India\u2019s rich and diverse cultural heritage in Dubai",
+        "url": "https://newsonair.gov.in/bharat-sanskriti-yatra-celebrates-indias-rich-and-diverse-cultural-heritage-in-dubai/",
+        "published_date": "2026-11-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GLENN"
+        },
+        {
+          "word": "2A",
+          "guess": "ROOTING"
+        },
+        {
+          "word": "1D",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "4D",
+          "guess": "CHESS"
+        },
+        {
+          "word": "7D",
+          "guess": "NADU"
+        },
+        {
+          "word": "8A",
+          "guess": "DUBAI"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "2A",
+          "guess": "ROOTING"
+        },
+        {
+          "word": "4D",
+          "guess": "CHESS"
+        },
+        {
+          "word": "7D",
+          "guess": "NADU"
+        },
+        {
+          "word": "8A",
+          "guess": "DUBAI"
+        },
+        {
+          "word": "6A",
+          "guess": "DENNIS"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SUPREME"
+        },
+        {
+          "word": "2A",
+          "guess": "ROOTING"
+        },
+        {
+          "word": "1D",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "4D",
+          "guess": "CHESS"
+        },
+        {
+          "word": "7D",
+          "guess": "NADU"
+        },
+        {
+          "word": "8A",
+          "guess": "DUBAI"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

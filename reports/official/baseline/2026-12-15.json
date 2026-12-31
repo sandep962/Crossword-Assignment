@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-12-15",
+  "news_date": "2026-12-15",
+  "grid": [
+    "Y#PRASADA",
+    "O#A######",
+    "U#L######",
+    "TRANSPORT",
+    "H#K#A###H",
+    "#K##C###A",
+    "DIVORCE#N",
+    "#N##E###Y",
+    "#G##D###A"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "YOUTH",
+      "clue": "Day 5: Maharashtra extends medal lead, Haryana remains second at Khelo India ___ Games",
+      "topic": "sports",
+      "source": {
+        "title": "Day 5: Maharashtra extends medal lead, Haryana remains second at Khelo India Youth Games",
+        "url": "https://newsonair.gov.in/day-5-maharashtra-extends-medal-lead-haryana-remains-second-at-khelo-india-youth-games/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 3,
+      "direction": "across",
+      "answer": "PRASADA",
+      "clue": "Farm, dairy and poultry sectors protected under India-US trade deal: Jitin ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Farm, dairy and poultry sectors protected under India-US trade deal: Jitin Prasada",
+        "url": "https://newsonair.gov.in/farm-dairy-and-poultry-sectors-protected-under-india-us-trade-deal-jitin-prasada/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "PALAK",
+      "clue": "thanks to brilliant performances from Kumari ___ and Nidhi Mahto.",
+      "topic": "sports",
+      "source": {
+        "title": "India thrash Thailand by 104 runs in Under-19 Women\u2019s T20 Asia Cup",
+        "url": "https://newsonair.gov.in/india-thrash-thailand-by-104-runs-in-under-19-womens-t20-asia-cup/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "TRANSPORT",
+      "clue": "with Qatar Gas ___ Company (Nakilat) announcing today that its jointly owned LNG carrier",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Yemen President visits Saudi-led coalition command as hostilities with Houthis continue",
+        "url": "https://newsonair.gov.in/yemen-president-visits-saudi-led-coalition-command-as-hostilities-with-houthis-continue/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 4,
+      "col": 5,
+      "direction": "down",
+      "answer": "SACRED",
+      "clue": "Between variants, the ___ Timeline, and incursions",
+      "topic": "entertainment",
+      "source": {
+        "title": "Deadpool and Wolverine\u2019s Popular Avengers: Doomsday Theory Gets A Hard \u201cNo\u201d From Kevin Feige",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1328314",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "answer": "THANYA",
+      "clue": "Saanvi Deshwal won the 400m individual medley in 5:01.35, finishing well ahead of Karnataka\u2019s ___ S",
+      "topic": "sports",
+      "source": {
+        "title": "Maharashtra dominate Khelo India Youth Games with 52 medals",
+        "url": "https://newsonair.gov.in/maharashtra-dominate-khelo-india-youth-games-with-52-medals/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 6,
+      "col": 2,
+      "direction": "down",
+      "answer": "KING",
+      "clue": "___ Trailer Verdict: Audience Hails Shah Rukh Khan\u2019s Biggie & Roots For Suhana Khan\u2019s Debut",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Trailer Verdict: Audience Hails Shah Rukh Khan\u2019s Biggie & Roots For Suhana Khan\u2019s Debut, Ram Gopal Verma Calls It Avengers Ka Baap!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1327086",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "DIVORCE",
+      "clue": "The Most Scandalous ___ Could Predict Bertha & George\u2019s Future A Couple Of Lies Ending Explained",
+      "topic": "entertainment",
+      "source": {
+        "title": "ABC\u2019s New The Rookie Spin-Off Has Already Got One Thing Right That NCIS Mastered Years Ago",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1328311",
+        "published_date": "2026-12-15"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "PALAK"
+        },
+        {
+          "word": "1D",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "6D",
+          "guess": "KING"
+        },
+        {
+          "word": "5D",
+          "guess": "THANYA"
+        },
+        {
+          "word": "2A",
+          "guess": "PRASADA"
+        },
+        {
+          "word": "4D",
+          "guess": "EIGHTH"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "DIVORCE"
+        },
+        {
+          "word": "6D",
+          "guess": "KING"
+        },
+        {
+          "word": "1D",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "4D",
+          "guess": "SACRED"
+        },
+        {
+          "word": "2A",
+          "guess": "PRASADA"
+        },
+        {
+          "word": "5D",
+          "guess": "KAPOOR"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "TRANSPORT"
+        },
+        {
+          "word": "1D",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "6D",
+          "guess": "KING"
+        },
+        {
+          "word": "2A",
+          "guess": "PRASADA"
+        },
+        {
+          "word": "4D",
+          "guess": "SHARED"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-10-17",
+  "news_date": "2026-10-17",
+  "grid": [
+    "PAKISTAN#",
+    "O######A#",
+    "WEST#P#V#",
+    "E###NAYYI",
+    "R####B###",
+    "E#EMAINDI",
+    "D####T###",
+    "#PUJARI##",
+    "#####A###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "PAKISTAN",
+      "clue": "Afghanistan\u2019s Ambassador to Russia accuses ___ of threatening regional stability",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Afghanistan\u2019s Ambassador to Russia accuses Pakistan of threatening regional stability",
+        "url": "https://newsonair.gov.in/afghanistans-ambassador-to-russia-accuses-pakistan-of-threatening-regional-stability/",
+        "published_date": "2026-10-17"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "POWERED",
+      "clue": "The High ___ Enquiry Committee (HPEC)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Supreme Court appointed panel launches portal for complaints on July violence at Jantar Mantar and other places",
+        "url": "https://newsonair.gov.in/supreme-court-appointed-panel-launches-portal-for-complaints-on-july-violence-at-jantar-mantar-and-other-places/",
+        "published_date": "2026-10-17"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 8,
+      "direction": "down",
+      "answer": "NAVY",
+      "clue": "Defence Ministry says three Indian ___ training squadron ships depart Seychelles after port call",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Defence Ministry says three Indian Navy training squadron ships depart Seychelles after port call",
+        "url": "https://newsonair.gov.in/defence-ministry-says-three-indian-navy-training-squadron-ships-depart-seychelles-after-port-call/",
+        "published_date": "2026-10-17"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 3,
+      "col": 1,
+      "direction": "across",
+      "answer": "WEST",
+      "clue": "India, ___ Indies level 2-2 ahead of series-deciding fifth T20I",
+      "topic": "sports",
+      "source": {
+        "title": "India, West Indies level 2-2 ahead of series-deciding fifth T20I",
+        "url": "https://newsonair.gov.in/india-west-indies-level-2-2-ahead-of-series-deciding-fifth-t20i/",
+        "published_date": "2026-10-17"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 6,
+      "direction": "down",
+      "answer": "PABITRA",
+      "clue": "MoS for External Affairs, ___ Margherita, interacts with members of Indian community in Apia, Samoa",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MoS for External Affairs, Pabitra Margherita, interacts with members of Indian community in Apia, Samoa",
+        "url": "https://newsonair.gov.in/mos-for-external-affairs-pabitra-margherita-interacts-with-members-of-indian-community-in-apia-samoa/",
+        "published_date": "2026-10-17"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 5,
+      "direction": "across",
+      "answer": "NAYYI",
+      "clue": "However, the film is facing a battle with Yami Gautam\u2019s ___ Navelli!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Prahaar Box Office Day 1: Surpasses Entire Opening Weekend Of Rajkummar Rao\u2019s 1st Courtroom Drama Which Arrived Exactly 13 Years Ago!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1312554",
+        "published_date": "2026-10-17"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 3,
+      "direction": "across",
+      "answer": "EMAINDI",
+      "clue": "As a director, he has made films like Pelli Choopulu, Ee Nagaraniki ___, and Keedaa Cola.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Crazy Kalyanam Box Office Collection Day 1: Anupama Parameswaran\u2019s Film Registers Tollywood\u2019s 2nd Lowest Opening Of 2026",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1312717",
+        "published_date": "2026-10-17"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 2,
+      "direction": "across",
+      "answer": "PUJARI",
+      "clue": "India\u2019s Amruta ___ wins silver at under-23 World Wrestling Championships in Las Vegas",
+      "topic": "sports",
+      "source": {
+        "title": "India\u2019s Amruta Pujari wins silver at under-23 World Wrestling Championships in Las Vegas",
+        "url": "https://newsonair.gov.in/indias-amruta-pujari-wins-silver-at-under-23-world-wrestling-championships-in-las-vegas/",
+        "published_date": "2026-10-17"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NAVY"
+        },
+        {
+          "word": "1A",
+          "guess": "PAKISTAN"
+        },
+        {
+          "word": "4D",
+          "guess": "PABITRA"
+        },
+        {
+          "word": "7A",
+          "guess": "PUJARI"
+        },
+        {
+          "word": "3A",
+          "guess": "WEST"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NAVY"
+        },
+        {
+          "word": "1A",
+          "guess": "PAKISTAN"
+        },
+        {
+          "word": "4D",
+          "guess": "PABITRA"
+        },
+        {
+          "word": "6A",
+          "guess": "EMAINDI"
+        },
+        {
+          "word": "7A",
+          "guess": "PUJARI"
+        },
+        {
+          "word": "5A",
+          "guess": "NAYYI"
+        },
+        {
+          "word": "3A",
+          "guess": "WEST"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NAVY"
+        },
+        {
+          "word": "1A",
+          "guess": "PAKISTAN"
+        },
+        {
+          "word": "4D",
+          "guess": "PABITRA"
+        },
+        {
+          "word": "7A",
+          "guess": "PUJARI"
+        },
+        {
+          "word": "3A",
+          "guess": "WEST"
+        },
+        {
+          "word": "1D",
+          "guess": "POWERED"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

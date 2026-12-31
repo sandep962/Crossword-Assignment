@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-10-15",
+  "news_date": "2026-10-15",
+  "grid": [
+    "T###M####",
+    "R#P#O#S##",
+    "I#A#D#T##",
+    "CORRIDOR#",
+    "O#T###R#K",
+    "L#Y###Y#I",
+    "O##NELSON",
+    "U#######G",
+    "RAJPAL###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "TRICOLOUR",
+      "clue": "saying they have made the ___ fly high.",
+      "topic": "sports",
+      "source": {
+        "title": "PM Modi\u00a0 lauds athletes\u2019  performances during interaction with India\u2019s Asian Games contingent",
+        "url": "https://newsonair.gov.in/pm-modi-lauds-athletes-performances-during-interaction-with-indias-asian-games-contingent/",
+        "published_date": "2026-10-15"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "MODI",
+      "clue": "PM ___ to interact with Indian contingent of Asian Games 2026 in New Delhi today",
+      "topic": "sports",
+      "source": {
+        "title": "PM Modi to interact with Indian contingent of Asian Games 2026 in New Delhi today",
+        "url": "https://newsonair.gov.in/pm-modi-to-interact-with-indian-contingent-of-asian-games-2026-in-new-delhi-today/",
+        "published_date": "2026-10-15"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 3,
+      "direction": "down",
+      "answer": "PARTY",
+      "clue": "Mallikarjun Kharge, Samajwadi ___ chief Akhilesh Yadav",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SC issues notice to Congress leader Rahul Gandhi, SP chief Akhilesh Yadav over alleged SIR irregularities",
+        "url": "https://newsonair.gov.in/sc-issues-notice-to-congress-leader-rahul-gandhi-samajwadi-party-chief-akhilesh-yadav-over-march-against-sir-of-electoral-rolls/",
+        "published_date": "2026-10-15"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 7,
+      "direction": "down",
+      "answer": "STORYS",
+      "clue": "I Hate Luv ___ and Delhi Belly ",
+      "topic": "entertainment",
+      "source": {
+        "title": "Imran Khan told to leave India: His Bollywood return in trouble?",
+        "url": "https://www.siasat.com/imran-khan-told-to-leave-india-his-bollywood-return-in-trouble-3558670/",
+        "published_date": "2026-10-15"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "CORRIDOR",
+      "clue": "India-Middle East-Europe Economic ___ shaping regional thinking on connectivity, says EAM S Jaishankar",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India-Middle East-Europe Economic Corridor shaping regional thinking on connectivity, says EAM S Jaishankar",
+        "url": "https://newsonair.gov.in/india-middle-east-europe-economic-corridor-shaping-regional-thinking-on-connectivity-says-eam-s-jaishankar/",
+        "published_date": "2026-10-15"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 5,
+      "col": 9,
+      "direction": "down",
+      "answer": "KING",
+      "clue": "including a strike on Riyadh\u2019s ___ Khalid International Airport that killed 14 people and injured hundreds",
+      "topic": "sports",
+      "source": {
+        "title": "Saudi Arabia postpones major events amid Houthi attacks",
+        "url": "https://www.siasat.com/saudi-arabia-postpones-major-events-amid-houthi-attacks-3558902/",
+        "published_date": "2026-10-15"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 4,
+      "direction": "across",
+      "answer": "NELSON",
+      "clue": "Director ___ Dilipkumar reunites with Rajinikanth for the sequel to Jailer",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jailer 2 review: A slow start, but Rajinikanth turns up the heat",
+        "url": "https://www.siasat.com/jailer-2-review-a-slow-start-but-rajinikanth-turns-up-the-heat-3558929/",
+        "published_date": "2026-10-15"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "RAJPAL",
+      "clue": "SC refers ___ Yadav\u2019s cheque-bounce dispute to mediation",
+      "topic": "entertainment",
+      "source": {
+        "title": "SC refers Rajpal Yadav\u2019s cheque-bounce dispute to mediation",
+        "url": "https://www.siasat.com/sc-refers-rajpal-yadavs-cheque-bounce-dispute-to-mediation-3558539/",
+        "published_date": "2026-10-15"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "CORRIDOR"
+        },
+        {
+          "word": "6D",
+          "guess": "KING"
+        },
+        {
+          "word": "8A",
+          "guess": "RAJPAL"
+        },
+        {
+          "word": "2D",
+          "guess": "MODI"
+        },
+        {
+          "word": "1D",
+          "guess": "TRICOLOUR"
+        },
+        {
+          "word": "4D",
+          "guess": "PEOPLE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "CORRIDOR"
+        },
+        {
+          "word": "8A",
+          "guess": "RAJPAL"
+        },
+        {
+          "word": "2D",
+          "guess": "MODI"
+        },
+        {
+          "word": "7A",
+          "guess": "NELSON"
+        },
+        {
+          "word": "4D",
+          "guess": "STORYS"
+        },
+        {
+          "word": "6D",
+          "guess": "TONE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "CORRIDOR"
+        },
+        {
+          "word": "8A",
+          "guess": "RAJPAL"
+        },
+        {
+          "word": "3D",
+          "guess": "PARTY"
+        },
+        {
+          "word": "2D",
+          "guess": "MODI"
+        },
+        {
+          "word": "6D",
+          "guess": "KING"
+        },
+        {
+          "word": "4D",
+          "guess": "DRONES"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

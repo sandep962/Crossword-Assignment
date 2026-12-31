@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "rounds/2026-12-25",
+  "news_date": "2026-12-25",
+  "grid": [
+    "#####D###",
+    "DOOT#O###",
+    "U##A#O###",
+    "B#SLAMS##",
+    "A##L#S###",
+    "I#GOLD#T#",
+    "###N#ATAL",
+    "#####Y#L#",
+    "#######E#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "DOOMSDAY",
+      "clue": "Avengers: ___: 3 Highest-Paid Actors Are Living The Marvel Dream & Making the MCU\u2019s Wallets Cry!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday: 3 Highest-Paid Actors Are Living The Marvel Dream & Making the MCU\u2019s Wallets Cry!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1331273",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "DOOT",
+      "clue": "Seva ___ Abhiyan focuses on outreach programme for eligible citizens deprived of govt schemes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Seva Doot Abhiyan focuses on  outreach programme for eligible citizens deprived of govt schemes, says PM Modi",
+        "url": "https://newsonair.gov.in/seva-doot-abhiyan-focuses-on-outreach-programme-for-eligible-citizens-deprived-of-govt-schemes-says-pm-modi/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "DUBAI",
+      "clue": "Christmas celebrations in ___ reflect city\u2019s multicultural character",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Christmas celebrations in Dubai reflect city\u2019s multicultural character",
+        "url": "https://newsonair.gov.in/christmas-celebrations-in-dubai-reflect-citys-multicultural-character/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 4,
+      "direction": "down",
+      "answer": "TALLON",
+      "clue": "then-world number 29 ___ Griekspoor and then-world number 67 Botic van de Zandschulp (WR 40 now)",
+      "topic": "sports",
+      "source": {
+        "title": "India in Tennis 2026: Davis Cup upset, Asiad heartbreak, Maaya\u2019s historic titles",
+        "url": "https://www.siasat.com/india-in-tennis-2026-davis-cup-upset-asiad-heartbreak-maayas-historic-titles-3608164/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "SLAMS",
+      "clue": "After KIYG, tennis prodigy Jensi Kanabar eyes junior Grand ___",
+      "topic": "sports",
+      "source": {
+        "title": "After KIYG, tennis prodigy Jensi Kanabar eyes junior Grand Slams",
+        "url": "https://www.siasat.com/after-kiyg-tennis-prodigy-jensi-kanabar-eyes-junior-grand-slams-3608211/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 6,
+      "col": 3,
+      "direction": "across",
+      "answer": "GOLD",
+      "clue": "___ reserves dropped by 2 billion US dollars to 93.28 billion US dollars.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India\u2019s FOREX reserves decline by $1.1bn last week",
+        "url": "https://newsonair.gov.in/indias-forex-reserves-decline-by-1-1bn-last-week/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 6,
+      "col": 8,
+      "direction": "down",
+      "answer": "TALE",
+      "clue": "Aakasamlo Oka Tara Movie Review: A Beautiful ___ Of Companionship!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Aakasamlo Oka Tara Movie Review: Dulquer Salmaan & Satvika Veeravalli Make You Believe In Marriage Amidst Failing Relationships \u2013 Warmest Film Of The Year!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1328703",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 6,
+      "direction": "across",
+      "answer": "ATAL",
+      "clue": "Nation observes Good Governance Day commemorating birth anniversary of former PM ___ Bihari Vajpayee",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nation observes Good Governance Day commemorating birth anniversary of former PM Atal Bihari Vajpayee",
+        "url": "https://newsonair.gov.in/nation-observes-good-governance-day-commemorating-birth-anniversary-of-former-pm-atal-bihari-vajpayee/",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "TALLON"
+        },
+        {
+          "word": "2D",
+          "guess": "DUBAI"
+        },
+        {
+          "word": "7A",
+          "guess": "ATAL"
+        },
+        {
+          "word": "2A",
+          "guess": "DOOT"
+        },
+        {
+          "word": "1D",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "4A",
+          "guess": "SLAMS"
+        },
+        {
+          "word": "6D",
+          "guess": "PAIR"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DUBAI"
+        },
+        {
+          "word": "7A",
+          "guess": "ATAL"
+        },
+        {
+          "word": "6D",
+          "guess": "TALE"
+        },
+        {
+          "word": "2A",
+          "guess": "DOOT"
+        },
+        {
+          "word": "1D",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "4A",
+          "guess": "SLAMS"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DUBAI"
+        },
+        {
+          "word": "7A",
+          "guess": "ATAL"
+        },
+        {
+          "word": "2A",
+          "guess": "DOOT"
+        },
+        {
+          "word": "1D",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "4A",
+          "guess": "SLAMS"
+        },
+        {
+          "word": "5A",
+          "guess": "GOLD"
+        },
+        {
+          "word": "6D",
+          "guess": "PART"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

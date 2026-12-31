@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-11-20",
+  "news_date": "2026-11-20",
+  "grid": [
+    "L###AZMAT",
+    "A#####A##",
+    "K#####N#C",
+    "SYSTEMS#E",
+    "H#####U#N",
+    "Y#CRICKET",
+    "A#O###H#R",
+    "#BRAND##E",
+    "##E######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "LAKSHYA",
+      "clue": "Badminton: ___ Sen enters Men\u2019s Singles Semifinals of Hong Kong Open",
+      "topic": "sports",
+      "source": {
+        "title": "Badminton: Lakshya Sen enters Men\u2019s Singles Semifinals of Hong Kong Open",
+        "url": "https://newsonair.gov.in/badminton-lakshya-sen-enters-mens-singles-semifinals-of-hong-kong-open/",
+        "published_date": "2026-11-20"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 5,
+      "direction": "across",
+      "answer": "AZMAT",
+      "clue": "and ___ Jagmag under the banner of Wunderbar Films and RTake Studios.",
+      "topic": "entertainment",
+      "source": {
+        "title": "OM Box Office Day 1 (Early Trends): Pulls Off Kollywood\u2019s 4th Biggest Opening Of 2026 In India!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1321340",
+        "published_date": "2026-11-20"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "MANSUKH",
+      "clue": "Sports Minister ___ Mandaviya highlights India\u2019s sporting ecosystem over past 12 years",
+      "topic": "sports",
+      "source": {
+        "title": "Sports Minister Mansukh Mandaviya highlights India\u2019s sporting ecosystem over past 12 years",
+        "url": "https://newsonair.gov.in/sports-minister-mansukh-mandaviya-highlights-indias-sporting-ecosystem-over-past-12-years/",
+        "published_date": "2026-11-20"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "answer": "CENTRE",
+      "clue": "Argentine football body eyes ___ of Excellence in Navi Mumbai",
+      "topic": "sports",
+      "source": {
+        "title": "Argentine football body eyes Centre of Excellence in Navi Mumbai",
+        "url": "https://www.siasat.com/argentine-football-body-eyes-centre-of-excellence-in-navi-mumbai-3582063/",
+        "published_date": "2026-11-20"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "SYSTEMS",
+      "clue": "The vessel has been indigenously designed and constructed by M/s Titagarh Rail ___ Limited, Kolkata.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian Navy gets vessel with\u00a0 state-of-the-art diving equipment and improved sea-keeping\u00a0 characteristics",
+        "url": "https://newsonair.gov.in/indian-navy-gets-vessel-with-state-of-the-art-diving-equipment-and-improved-sea-keeping-characteristics/",
+        "published_date": "2026-11-20"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 3,
+      "direction": "across",
+      "answer": "CRICKET",
+      "clue": "Pakistan win Blind ___ Asia Cup without playing, India object",
+      "topic": "sports",
+      "source": {
+        "title": "Pakistan win Blind Cricket Asia Cup without playing, India object",
+        "url": "https://www.siasat.com/pakistan-wins-blind-cricket-asia-cup-without-playing-india-objects-3582502/",
+        "published_date": "2026-11-20"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 6,
+      "col": 3,
+      "direction": "down",
+      "answer": "CORE",
+      "clue": "___ industries register growth of 10.9% in Oct due to strong performance of coal, iron sectors",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Core industries register growth of 10.9% in Oct due to strong performance of coal, iron sectors",
+        "url": "https://newsonair.gov.in/core-industries-register-growth-of-10-9-in-oct-due-to-strong-performance-of-coal-iron-sectors/",
+        "published_date": "2026-11-20"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 2,
+      "direction": "across",
+      "answer": "BRAND",
+      "clue": "___ New Day sit ahead of Avengers: Doomsday.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday India Box Office Day 1 Advance Booking: 3rd Biggest Hollywood Opener Of 2026, 27 Days Before Release \u2013 67 Houseful Shows!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1320465",
+        "published_date": "2026-11-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "4D",
+          "guess": "CENTRE"
+        },
+        {
+          "word": "3D",
+          "guess": "MANSUKH"
+        },
+        {
+          "word": "1D",
+          "guess": "LAKSHYA"
+        },
+        {
+          "word": "6D",
+          "guess": "CORE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "4D",
+          "guess": "CENTRE"
+        },
+        {
+          "word": "3D",
+          "guess": "MANSUKH"
+        },
+        {
+          "word": "1D",
+          "guess": "LAKSHYA"
+        },
+        {
+          "word": "2A",
+          "guess": "AZMAT"
+        },
+        {
+          "word": "6D",
+          "guess": "CORE"
+        },
+        {
+          "word": "7A",
+          "guess": "BRAND"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "4D",
+          "guess": "CENTRE"
+        },
+        {
+          "word": "3D",
+          "guess": "MANSUKH"
+        },
+        {
+          "word": "5A",
+          "guess": "SYSTEMS"
+        },
+        {
+          "word": "1D",
+          "guess": "LAKSHYA"
+        },
+        {
+          "word": "6D",
+          "guess": "CORE"
+        },
+        {
+          "word": "2A",
+          "guess": "HUMAN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

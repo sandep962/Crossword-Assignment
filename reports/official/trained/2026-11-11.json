@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-11",
+  "news_date": "2026-11-11",
+  "grid": [
+    "###D#N###",
+    "##BAWAAL#",
+    "###V#V##N",
+    "SHRIVATRI",
+    "H##D#L##R",
+    "E#######A",
+    "HASHMI##J",
+    "A########",
+    "ROBERT###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "DAVID",
+      "clue": "Steve Smith, ___ Warner and Cameron Bancroft paid an enormous price for what happened",
+      "topic": "sports",
+      "source": {
+        "title": "Sandpapergate row: Khawaja pulls out of book interviews",
+        "url": "https://www.siasat.com/sandpapergate-row-khawaja-pulls-out-of-book-interviews-3573993/",
+        "published_date": "2026-11-11"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "NAVAL",
+      "clue": "INS Trishul concludes port call at Egypt\u2019s Safaga ___ Base, strengthening India-Egypt maritime ties",
+      "topic": "current_affairs",
+      "source": {
+        "title": "INS Trishul concludes port call at Egypt\u2019s Safaga Naval Base, strengthening India-Egypt maritime ties",
+        "url": "https://newsonair.gov.in/ins-trishul-concludes-port-call-at-egypts-safaga-naval-base-strengthening-india-egypt-maritime-ties/",
+        "published_date": "2026-11-11"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 3,
+      "direction": "across",
+      "answer": "BAWAAL",
+      "clue": "Interestingly, his 2023 romantic drama ___ was released directly on OTT via Amazon Prime Video.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: Ramayana Director Nitesh Tiwari Hits A Solid 3176 Crore Cumulative Total Globally With A 5 Film Career!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1318353",
+        "published_date": "2026-11-11"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "answer": "NIRAJ",
+      "clue": "___ Kumar wins bronze in men\u2019s 50m rifle three-positions event at World Shooting Championships in Doha",
+      "topic": "sports",
+      "source": {
+        "title": "Niraj Kumar wins bronze in men\u2019s 50m rifle three-positions event at World Shooting Championships in Doha",
+        "url": "https://newsonair.gov.in/niraj-kumar-wins-bronze-in-mens-50m-rifle-three-positions-event-at-world-shooting-championships-in-doha/",
+        "published_date": "2026-11-11"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "SHRIVATRI",
+      "clue": "PM Modi congratulates Anuj ___ on becoming India\u2019s 100th Grandmaster",
+      "topic": "sports",
+      "source": {
+        "title": "PM Modi congratulates Anuj Shrivatri on becoming India\u2019s 100th Grandmaster",
+        "url": "https://newsonair.gov.in/pm-modi-congratulates-anuj-shrivatri-on-becoming-indias-100th-grandmaster/",
+        "published_date": "2026-11-11"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 1,
+      "direction": "down",
+      "answer": "SHEHAR",
+      "clue": "with Sanand as its Mentee City under the Swachh ___ Jodi initiative.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "President Droupadi Murmu says cleanliness requires active participation of every citizen, household and community",
+        "url": "https://newsonair.gov.in/president-droupadi-murmu-to-confer-swachh-survekshan-awards-2025-26-in-new-delhi-this-afternoon/",
+        "published_date": "2026-11-11"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "HASHMI",
+      "clue": "Gunmaaster G9 Trailer Review: Emraan ___ Drenched In Aashiqui Follows Ishq Mein Aansoo Bahaane Ka Rivaaj",
+      "topic": "entertainment",
+      "source": {
+        "title": "Gunmaaster G9 Trailer Review: Emraan Hashmi Drenched In Aashiqui Follows Ishq Mein Aansoo Bahaane Ka Rivaaj, But I Am Glued To Aparshakti Khurana!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1318708",
+        "published_date": "2026-11-11"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "ROBERT",
+      "clue": "Paul Bettany Is Jealous Of ___ Downey Jr.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Paul Bettany Is Jealous Of Robert Downey Jr. For Stealing His MCU Legacy Ahead Of Doomsday?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1318727",
+        "published_date": "2026-11-11"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NAVAL"
+        },
+        {
+          "word": "6A",
+          "guess": "HASHMI"
+        },
+        {
+          "word": "5A",
+          "guess": "SHRIVATRI"
+        },
+        {
+          "word": "1D",
+          "guess": "DAVID"
+        },
+        {
+          "word": "7A",
+          "guess": "ROBERT"
+        },
+        {
+          "word": "4D",
+          "guess": "NIRAJ"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NAVAL"
+        },
+        {
+          "word": "6A",
+          "guess": "HASHMI"
+        },
+        {
+          "word": "3A",
+          "guess": "BAWAAL"
+        },
+        {
+          "word": "5A",
+          "guess": "SHRIVATRI"
+        },
+        {
+          "word": "7A",
+          "guess": "ROBERT"
+        },
+        {
+          "word": "4D",
+          "guess": "NIRAJ"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NAVAL"
+        },
+        {
+          "word": "6A",
+          "guess": "HASHMI"
+        },
+        {
+          "word": "5A",
+          "guess": "SHRIVATRI"
+        },
+        {
+          "word": "5D",
+          "guess": "SHEHAR"
+        },
+        {
+          "word": "7A",
+          "guess": "ROBERT"
+        },
+        {
+          "word": "4D",
+          "guess": "NIRAJ"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

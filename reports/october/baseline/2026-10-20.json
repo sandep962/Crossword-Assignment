@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-10-20",
+  "news_date": "2026-10-20",
+  "grid": [
+    "A#####D##",
+    "S##TIGER#",
+    "H##A##E#R",
+    "OPEN##P#O",
+    "K##I##T#N",
+    "#DUSSEHRA",
+    "###H##I#L",
+    "###A####D",
+    "#FRANCE#O"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "ASHOK",
+      "clue": "In Powerlifting, ___ won silver in the men\u2019s 65-kilogram category with a lift of 192 kilograms.",
+      "topic": "sports",
+      "source": {
+        "title": "Asian Para Games 2026: India wins 35 medals, including nine gold",
+        "url": "https://newsonair.gov.in/asian-para-games-2026-india-wins-26-medals-including-six-gold-simran-and-deepthi-set-new-games-records/",
+        "published_date": "2026-10-20"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "DEEPTHI",
+      "clue": "Asian Para Games: ___ Jeevanji Wins Gold in Women\u2019s 400m T20, India\u2019s Medal Tally Reaches 23",
+      "topic": "sports",
+      "source": {
+        "title": "Asian Para Games: Deepthi Jeevanji Wins Gold in Women\u2019s 400m T20, India\u2019s Medal Tally Reaches 23",
+        "url": "https://newsonair.gov.in/deepthi-jeevanji-wins-gold-in-womens-400m-t20-sets-new-games-record-at-asian-para-games-2026/",
+        "published_date": "2026-10-20"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 4,
+      "direction": "across",
+      "answer": "TIGER",
+      "clue": "___ was not the target: Shooters planned to kill another celebrity",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tiger was not the target: Shooters planned to kill another celebrity",
+        "url": "https://www.siasat.com/tiger-was-not-the-target-shooters-planned-to-kill-another-celebrity-3561652/",
+        "published_date": "2026-10-20"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 4,
+      "direction": "down",
+      "answer": "TANISHAA",
+      "clue": "___ Mukerji makes shocking claims about Bigg Boss makers",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tanishaa Mukerji makes shocking claims about Bigg Boss makers",
+        "url": "https://www.siasat.com/tanishaa-mukerji-makes-shocking-claims-about-bigg-boss-makers-3561183/",
+        "published_date": "2026-10-20"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "answer": "RONALDO",
+      "clue": "___ suspended for 30 days for walking out on Portugal camp",
+      "topic": "sports",
+      "source": {
+        "title": "Ronaldo suspended for 30 days for walking out on Portugal camp",
+        "url": "https://www.siasat.com/ronaldo-suspended-for-30-days-for-walking-out-on-portugal-camp-3561276/",
+        "published_date": "2026-10-20"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "OPEN",
+      "clue": "French ___ Super 750 Badminton tournament to begin today in Paris",
+      "topic": "sports",
+      "source": {
+        "title": "French Open Super 750 Badminton tournament to begin today in Paris",
+        "url": "https://newsonair.gov.in/french-open-super-750-badminton-tournament-to-begin-today-in-paris/",
+        "published_date": "2026-10-20"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 2,
+      "direction": "across",
+      "answer": "DUSSEHRA",
+      "clue": "Describes ___ as a celebration of the victory of righteousness over evil",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi calls upon citizens to stand together against divisive forces; Describes Dussehra as a celebration of the victory of righteousness over evil",
+        "url": "https://newsonair.gov.in/president-murmu-and-pm-modi-grace-dussehra-celebrations-in-national-capital-extend-greetings-to-nation/",
+        "published_date": "2026-10-20"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "FRANCE",
+      "clue": "Paris returns to normal following weekend of violent unrest; over 2,400 people arrested across ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Paris returns to normal following weekend of violent unrest; over 2,400 people arrested across France",
+        "url": "https://newsonair.gov.in/paris-returns-to-normal-following-weekend-of-violent-unrest-over-2400-people-arrested-across-france/",
+        "published_date": "2026-10-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DEEPTHI"
+        },
+        {
+          "word": "6A",
+          "guess": "DUSSEHRA"
+        },
+        {
+          "word": "5A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "1D",
+          "guess": "ASHOK"
+        },
+        {
+          "word": "3D",
+          "guess": "TANISHAA"
+        },
+        {
+          "word": "3A",
+          "guess": "TIGER"
+        },
+        {
+          "word": "7A",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "4D",
+          "guess": "RONALDO"
+        }
+      ],
+      "words_solved": 8,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DEEPTHI"
+        },
+        {
+          "word": "6A",
+          "guess": "DUSSEHRA"
+        },
+        {
+          "word": "5A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "3D",
+          "guess": "TANISHAA"
+        },
+        {
+          "word": "3A",
+          "guess": "TIGER"
+        },
+        {
+          "word": "7A",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "4D",
+          "guess": "RONALDO"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DEEPTHI"
+        },
+        {
+          "word": "6A",
+          "guess": "DUSSEHRA"
+        },
+        {
+          "word": "5A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "3D",
+          "guess": "TANISHAA"
+        },
+        {
+          "word": "3A",
+          "guess": "TIGER"
+        },
+        {
+          "word": "7A",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "4D",
+          "guess": "RONALDO"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    }
+  ]
+}

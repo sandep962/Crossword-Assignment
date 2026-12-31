@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline/2026-11-28",
+  "news_date": "2026-11-28",
+  "grid": [
+    "#####W###",
+    "#CENTRAL#",
+    "###A#O##S",
+    "WALTON##A",
+    "###H#G##V",
+    "N##A####I",
+    "AMENDMENT",
+    "D#######H",
+    "UNITED##A"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "WRONG",
+      "clue": "We Might Have Been Rooting For The ___ Man All Along",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dexter: Was James Doakes Actually A Hero? We Might Have Been Rooting For The Wrong Man All Along",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1323534",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 2,
+      "direction": "across",
+      "answer": "CENTRAL",
+      "clue": "The entire Thiruparankundram Hill was placed under the control of ___ Reserve Police Force.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ceremonial Karthigai Deepam lit at Deepathoon stone pillar following SC\u2019s order",
+        "url": "https://newsonair.gov.in/ceremonial-karthigai-deepam-lit-at-deepathoon-stone-pillar-following-scs-order/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 4,
+      "direction": "down",
+      "answer": "NATHAN",
+      "clue": "removing ___ Smith and Kyle Jamieson to leave New Zealand eight wickets down.",
+      "topic": "sports",
+      "source": {
+        "title": "IND vs NZ 2nd Test: India trails by 240 runs in their first innings at stumps on Day 2",
+        "url": "https://newsonair.gov.in/ind-vs-nz-2nd-test-five-wicket-haul-for-akash-deep-in-first-innings-on-day-two/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "answer": "SAVITHA",
+      "clue": "___ make India sweep both U20 World Chess Championship Titles",
+      "topic": "sports",
+      "source": {
+        "title": "Ethan Vaz and B. Savitha\u00a0 make India sweep both U20 World Chess Championship Titles",
+        "url": "https://newsonair.gov.in/ethan-vaz-and-b-savitha-make-india-sweep-both-u20-world-chess-championship-titles/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "WALTON",
+      "clue": "Jackson , with ___ Goggins, Dennis Christopher",
+      "topic": "entertainment",
+      "source": {
+        "title": "Resident Evil Worldwide Box Office: Edges Closer To Surpassing Quentin Tarantino\u2019s All-Time Top Grosser!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1323579",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 6,
+      "col": 1,
+      "direction": "down",
+      "answer": "NADU",
+      "clue": "VP Radhakrishnan highlights timeless civilisational bonds between Kashi and Tamil ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "VP Radhakrishnan  highlights timeless civilisational bonds between Kashi and Tamil Nadu",
+        "url": "https://newsonair.gov.in/vice-prez-c-p-radhakrishnan-to-inaugurate-5th-edition-of-kashi-tamil-sangamam-in-varanasi-today/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "AMENDMENT",
+      "clue": "The government will introduce the Constitution (One Hundred and Thirty-Second ___) Bill",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Govt to introduce Delimitation Second Bill 2026 in Special Sitting of LS on Monday",
+        "url": "https://newsonair.gov.in/govt-to-introduce-delimitation-second-bill-2026-in-special-sitting-of-ls/",
+        "published_date": "2026-11-28"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "UNITED",
+      "clue": "It is based on the first lady of the ___ States, Melania Trump.",
+      "topic": "entertainment",
+      "source": {
+        "title": "I Play Rocky North America Box Office: Sylvester Stallone\u2019s Biopic Is Closing In On Melania\u2019s Domestic Haul Soon!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1323605",
+        "published_date": "2026-11-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "WRONG"
+        },
+        {
+          "word": "3D",
+          "guess": "NATHAN"
+        },
+        {
+          "word": "6D",
+          "guess": "NADU"
+        },
+        {
+          "word": "4D",
+          "guess": "SAVITHA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "UNITED"
+        },
+        {
+          "word": "1D",
+          "guess": "WRONG"
+        },
+        {
+          "word": "6D",
+          "guess": "NADU"
+        },
+        {
+          "word": "5A",
+          "guess": "WALTON"
+        },
+        {
+          "word": "4D",
+          "guess": "SAVITHA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "CENTRAL"
+        },
+        {
+          "word": "1D",
+          "guess": "WRONG"
+        },
+        {
+          "word": "7A",
+          "guess": "AMENDMENT"
+        },
+        {
+          "word": "6D",
+          "guess": "NADU"
+        },
+        {
+          "word": "4D",
+          "guess": "SAVITHA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

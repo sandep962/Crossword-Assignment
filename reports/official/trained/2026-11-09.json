@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-09",
+  "news_date": "2026-11-09",
+  "grid": [
+    "##ELEKTRA",
+    "P####A###",
+    "O#A##L###",
+    "LIFETIME#",
+    "A#R######",
+    "N#I##O###",
+    "D#CHANGE#",
+    "##A##C###",
+    "###THEN##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 3,
+      "direction": "across",
+      "answer": "ELEKTRA",
+      "clue": "5 Best Jennifer Garner Movies Ranked: From 13 Going On 30 To ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "5 Best Jennifer Garner Movies Ranked: From 13 Going On 30 To Elektra",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1317961",
+        "published_date": "2026-11-09"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "KALI",
+      "clue": "Bangladesh: ___ Puja celebrated across the country with religious fervour",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bangladesh: Kali Puja celebrated across the country with religious fervour",
+        "url": "https://newsonair.gov.in/bangladesh-kali-puja-celebrated-across-the-country-with-religious-fervour/",
+        "published_date": "2026-11-09"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "POLAND",
+      "clue": "___: Killer gunman dies in hospital",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Poland: Killer gunman dies in hospital",
+        "url": "https://newsonair.gov.in/poland-killer-gunman-dies-in-hospital/",
+        "published_date": "2026-11-09"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 3,
+      "direction": "down",
+      "answer": "AFRICA",
+      "clue": "BCCI announces Smriti Mandhana led squads for upcoming all-format tour of South ___",
+      "topic": "sports",
+      "source": {
+        "title": "BCCI announces Smriti Mandhana led squads for upcoming all-format tour of South Africa",
+        "url": "https://newsonair.gov.in/indian-women-squad-for-south-africa-tour-announced-smriti-mandhana-named-captain-for-all-three-formats/",
+        "published_date": "2026-11-09"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "LIFETIME",
+      "clue": "Thailand Rampage: 5.5X Times The ___ Gross Of Previous Record-Holders!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana Box Office: #1 Opening Weekend In the UK, Earns 5.5 Times More Than the Highest-Grossing Indian Film In Thailand \u2013 Detailed Global Report!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1317650",
+        "published_date": "2026-11-09"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 6,
+      "col": 6,
+      "direction": "down",
+      "answer": "ONCE",
+      "clue": "The Young And The Restless ___ Filmed & Aired An Actress\u2019 Real-Life Facelift Surgery On TV",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Young And The Restless Once Filmed & Aired An Actress\u2019 Real-Life Facelift Surgery On TV",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1318027",
+        "published_date": "2026-11-09"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 3,
+      "direction": "across",
+      "answer": "CHANGE",
+      "clue": "UN Climate ___ Executive Secretary Simon Stiell warned that current progress is far too slow",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Protecting planet remains top priority despite other persisting major problems, say world leaders at COP31",
+        "url": "https://newsonair.gov.in/cop31-climate-summit-to-begin-in-antalya-turkey-today/",
+        "published_date": "2026-11-09"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 4,
+      "direction": "across",
+      "answer": "THEN",
+      "clue": "Vaibhav being neglected ___ we come to the strange case of Vaibhav Sooryavanshi.",
+      "topic": "sports",
+      "source": {
+        "title": "BCCI\u2019s erratic policies crushing dreams, sending wrong signals",
+        "url": "https://www.siasat.com/bccis-erratic-policies-crushing-dreams-sending-wrong-signals-3572599/",
+        "published_date": "2026-11-09"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "ONCE"
+        },
+        {
+          "word": "8A",
+          "guess": "THEN"
+        },
+        {
+          "word": "2D",
+          "guess": "KALI"
+        },
+        {
+          "word": "4D",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "1A",
+          "guess": "ELEKTRA"
+        },
+        {
+          "word": "3D",
+          "guess": "POLAND"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "LIFETIME"
+        },
+        {
+          "word": "2D",
+          "guess": "KALI"
+        },
+        {
+          "word": "6D",
+          "guess": "ONCE"
+        },
+        {
+          "word": "4D",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "1A",
+          "guess": "ELEKTRA"
+        },
+        {
+          "word": "3D",
+          "guess": "POLAND"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "ONCE"
+        },
+        {
+          "word": "7A",
+          "guess": "CHANGE"
+        },
+        {
+          "word": "2D",
+          "guess": "KALI"
+        },
+        {
+          "word": "4D",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "1A",
+          "guess": "ELEKTRA"
+        },
+        {
+          "word": "3D",
+          "guess": "POLAND"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

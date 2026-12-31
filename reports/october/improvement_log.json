@@ -1,0 +1,229 @@
+[
+  {
+    "day": "2026-10-01",
+    "candidates": 220,
+    "seconds": 1.814,
+    "before": {},
+    "after": {
+      "headline": [
+        9,
+        9
+      ],
+      "own": [
+        5,
+        5
+      ],
+      "outside": [
+        0,
+        9
+      ]
+    },
+    "scores": [
+      4,
+      5,
+      5
+    ],
+    "target": 0.6666666666666666,
+    "distance": 0.3333333333333333,
+    "quits": 0.3333333333333333,
+    "early": 0.3333333333333333,
+    "by_persona": {
+      "sports_fan": 4,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "reason": "Add correct and attempted counts by headline, own detail and outside detail. Recompute smoothed probabilities for the next layout."
+  },
+  {
+    "day": "2026-10-02",
+    "candidates": 105,
+    "seconds": 1.482,
+    "before": {
+      "headline": [
+        9,
+        9
+      ],
+      "own": [
+        5,
+        5
+      ],
+      "outside": [
+        0,
+        9
+      ]
+    },
+    "after": {
+      "headline": [
+        18,
+        18
+      ],
+      "own": [
+        10,
+        10
+      ],
+      "outside": [
+        0,
+        18
+      ]
+    },
+    "scores": [
+      4,
+      5,
+      5
+    ],
+    "target": 0.6666666666666666,
+    "distance": 0.3333333333333333,
+    "quits": 0.3333333333333333,
+    "early": 0.3333333333333333,
+    "by_persona": {
+      "sports_fan": 4,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "reason": "Add correct and attempted counts by headline, own detail and outside detail. Recompute smoothed probabilities for the next layout."
+  },
+  {
+    "day": "2026-10-03",
+    "candidates": 220,
+    "seconds": 1.508,
+    "before": {
+      "headline": [
+        18,
+        18
+      ],
+      "own": [
+        10,
+        10
+      ],
+      "outside": [
+        0,
+        18
+      ]
+    },
+    "after": {
+      "headline": [
+        33,
+        33
+      ],
+      "own": [
+        13,
+        13
+      ],
+      "outside": [
+        0,
+        24
+      ]
+    },
+    "scores": [
+      6,
+      6,
+      6
+    ],
+    "target": 1,
+    "distance": 0,
+    "quits": 0,
+    "early": 0,
+    "by_persona": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "reason": "Add correct and attempted counts by headline, own detail and outside detail. Recompute smoothed probabilities for the next layout."
+  },
+  {
+    "day": "2026-10-04",
+    "candidates": 128,
+    "seconds": 1.519,
+    "before": {
+      "headline": [
+        33,
+        33
+      ],
+      "own": [
+        13,
+        13
+      ],
+      "outside": [
+        0,
+        24
+      ]
+    },
+    "after": {
+      "headline": [
+        45,
+        45
+      ],
+      "own": [
+        17,
+        17
+      ],
+      "outside": [
+        0,
+        32
+      ]
+    },
+    "scores": [
+      5,
+      6,
+      5
+    ],
+    "target": 1,
+    "distance": 0,
+    "quits": 0.3333333333333333,
+    "early": 0,
+    "by_persona": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+    },
+    "reason": "Add correct and attempted counts by headline, own detail and outside detail. Recompute smoothed probabilities for the next layout."
+  },
+  {
+    "day": "2026-10-05",
+    "candidates": 211,
+    "seconds": 1.535,
+    "before": {
+      "headline": [
+        45,
+        45
+      ],
+      "own": [
+        17,
+        17
+      ],
+      "outside": [
+        0,
+        32
+      ]
+    },
+    "after": {
+      "headline": [
+        60,
+        60
+      ],
+      "own": [
+        20,
+        20
+      ],
+      "outside": [
+        0,
+        38
+      ]
+    },
+    "scores": [
+      6,
+      6,
+      6
+    ],
+    "target": 1,
+    "distance": 0,
+    "quits": 0,
+    "early": 0,
+    "by_persona": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "reason": "Add correct and attempted counts by headline, own detail and outside detail. Recompute smoothed probabilities for the next layout."
+  }
+]

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-16",
+  "news_date": "2026-10-16",
+  "grid": [
+    "##CENSUS#",
+    "##H######",
+    "##A##GULF",
+    "ANUJ###E#",
+    "##T##N#G#",
+    "#CHINESE#",
+    "#####P#N#",
+    "ODISHA#D#",
+    "#####L###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 3,
+      "direction": "across",
+      "answer": "CENSUS",
+      "clue": "Home Ministry issues Gazette notification regarding ___ (Amendment) Rules, 2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Home Ministry issues Gazette notification regarding Census (Amendment) Rules, 2026",
+        "url": "https://newsonair.gov.in/home-ministry-issues-gazette-notification-regarding-census-amendment-rules-2026/",
+        "published_date": "2026-10-16"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "CHAUTH",
+      "clue": "including Karva ___, Dussehra, Diwali and Chhath.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SC to intervene if protests and security restrictions in New Delhi adversely affect businesses",
+        "url": "https://newsonair.gov.in/sc-to-intervene-if-protests-and-security-restrictions-in-new-delhi-adversely-affect-businesses/",
+        "published_date": "2026-10-16"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 3,
+      "col": 6,
+      "direction": "across",
+      "answer": "GULF",
+      "clue": "EAM S Jaishankar discusses prevailing ___ situation with UAE leader",
+      "topic": "current_affairs",
+      "source": {
+        "title": "EAM S Jaishankar discusses prevailing Gulf situation with UAE leader",
+        "url": "https://newsonair.gov.in/eam-s-jaishankar-discusses-prevailing-gulf-situation-with-uae-leader/",
+        "published_date": "2026-10-16"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 8,
+      "direction": "down",
+      "answer": "LEGEND",
+      "clue": "Ramayana: Rise Of A ___ Trailer Review",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana: Rise Of A Legend Trailer Review: Improved VFX & Powerful Music Make Ranbir Kapoor\u2019s Ram-Yash\u2019s Ravana Clash Look Epic",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1312517",
+        "published_date": "2026-10-16"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "ANUJ",
+      "clue": "Yogesh Sohoni, Nishad Bhoir, and ___ Prabhu.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Gondhal Release Date Update: When To Watch Santosh Davakhar\u2019s Psychological Thriller In Theaters",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1312594",
+        "published_date": "2026-10-16"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 5,
+      "col": 6,
+      "direction": "down",
+      "answer": "NEPAL",
+      "clue": "Sudhakar Dalela appointed as next Ambassador of India to ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sudhakar Dalela appointed as next Ambassador of India to Nepal",
+        "url": "https://newsonair.gov.in/sudhakar-dalela-appointed-as-next-ambassador-of-india-to-nepal/",
+        "published_date": "2026-10-16"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 2,
+      "direction": "across",
+      "answer": "CHINESE",
+      "clue": "Yesterday, Khangurra defeated Yuan-Syue Jhuang of ___ Taipei 6-15, 17-15, 15-12 to reach the semifinals.",
+      "topic": "sports",
+      "source": {
+        "title": "Jagsher Singh Khangurra secures bronze at World Junior Badminton Championships",
+        "url": "https://newsonair.gov.in/jagsher-singh-khangurra-secures-bronze-at-world-junior-badminton-championships/",
+        "published_date": "2026-10-16"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 1,
+      "direction": "across",
+      "answer": "ODISHA",
+      "clue": "Around 1200 cr approved for setting up of five ITI clusters across Maharashtra, ___ and J&K",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Around 1200 cr approved for setting up of five ITI clusters across Maharashtra, Odisha and J&K",
+        "url": "https://newsonair.gov.in/over-1000-cr-approved-for-setting-up-of-five-iti-clusters-across-maharashtra-odisha-and-jk/",
+        "published_date": "2026-10-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "CHINESE"
+        },
+        {
+          "word": "1A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "2A",
+          "guess": "GULF"
+        },
+        {
+          "word": "7A",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "3D",
+          "guess": "LEGEND"
+        },
+        {
+          "word": "5D",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "4A",
+          "guess": "RITU"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "2A",
+          "guess": "GULF"
+        },
+        {
+          "word": "7A",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "5D",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "4A",
+          "guess": "ANUJ"
+        },
+        {
+          "word": "3D",
+          "guess": "LEGEND"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "2A",
+          "guess": "GULF"
+        },
+        {
+          "word": "7A",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "1D",
+          "guess": "CHAUTH"
+        },
+        {
+          "word": "3D",
+          "guess": "LEGEND"
+        },
+        {
+          "word": "5D",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

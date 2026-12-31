@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-20",
+  "news_date": "2026-10-20",
+  "grid": [
+    "RONALDO##",
+    "######P##",
+    "S#####E##",
+    "H#ASIAN##",
+    "R##A####D",
+    "O##HEALTH",
+    "F##A####A",
+    "FRANCE##B",
+    "###A####I"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "RONALDO",
+      "clue": "___ suspended for 30 days for walking out on Portugal camp",
+      "topic": "sports",
+      "source": {
+        "title": "Ronaldo suspended for 30 days for walking out on Portugal camp",
+        "url": "https://www.siasat.com/ronaldo-suspended-for-30-days-for-walking-out-on-portugal-camp-3561276/",
+        "published_date": "2026-10-20"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "OPEN",
+      "clue": "French ___ Super 750 Badminton tournament to begin today in Paris",
+      "topic": "sports",
+      "source": {
+        "title": "French Open Super 750 Badminton tournament to begin today in Paris",
+        "url": "https://newsonair.gov.in/french-open-super-750-badminton-tournament-to-begin-today-in-paris/",
+        "published_date": "2026-10-20"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 1,
+      "direction": "down",
+      "answer": "SHROFF",
+      "clue": "The actor, son of veteran Bollywood star Jackie ___, escaped relatively unhurt.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tiger was not the target: Shooters planned to kill another celebrity",
+        "url": "https://www.siasat.com/tiger-was-not-the-target-shooters-planned-to-kill-another-celebrity-3561652/",
+        "published_date": "2026-10-20"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "ASIAN",
+      "clue": "India wins 14 medals, including 5 gold, at ___ Para Games",
+      "topic": "sports",
+      "source": {
+        "title": "India wins 14 medals, including 5 gold, at Asian Para Games",
+        "url": "https://www.siasat.com/india-wins-14-medals-including-5-gold-at-asian-para-games-3561660/",
+        "published_date": "2026-10-20"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 4,
+      "direction": "down",
+      "answer": "SAHANA",
+      "clue": "Baby ___ Ravi also secured bronze in the women\u2019s singles Class 9 event",
+      "topic": "sports",
+      "source": {
+        "title": "Asian Para Games 2026: India wins 35 medals, including nine gold",
+        "url": "https://newsonair.gov.in/asian-para-games-2026-india-wins-26-medals-including-six-gold-simran-and-deepthi-set-new-games-records/",
+        "published_date": "2026-10-20"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 5,
+      "col": 9,
+      "direction": "down",
+      "answer": "DHABI",
+      "clue": "Malaika Arora spotted in Abu ___ with rumoured beau Sarvesh",
+      "topic": "entertainment",
+      "source": {
+        "title": "Malaika Arora spotted in Abu Dhabi with rumoured beau Sarvesh",
+        "url": "https://www.siasat.com/malaika-arora-spotted-in-abu-dhabi-with-rumoured-beau-sarvesh-3561180/",
+        "published_date": "2026-10-20"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 4,
+      "direction": "across",
+      "answer": "HEALTH",
+      "clue": "For the first time, New Zealand has provided dedicated access in ___ and Traditional Medicine Services",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India-New Zealand Free Trade Agreement comes into force on occasion of Vijay Dashami",
+        "url": "https://newsonair.gov.in/india-new-zealand-free-trade-agreement-comes-into-force-on-occasion-of-vijay-dashami/",
+        "published_date": "2026-10-20"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 1,
+      "direction": "across",
+      "answer": "FRANCE",
+      "clue": "Paris returns to normal following weekend of violent unrest; over 2,400 people arrested across ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Paris returns to normal following weekend of violent unrest; over 2,400 people arrested across France",
+        "url": "https://newsonair.gov.in/paris-returns-to-normal-following-weekend-of-violent-unrest-over-2400-people-arrested-across-france/",
+        "published_date": "2026-10-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "DHABI"
+        },
+        {
+          "word": "2D",
+          "guess": "OPEN"
+        },
+        {
+          "word": "4A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "5D",
+          "guess": "SAHANA"
+        },
+        {
+          "word": "8A",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "1A",
+          "guess": "RONALDO"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SHROFF"
+        },
+        {
+          "word": "6D",
+          "guess": "DHABI"
+        },
+        {
+          "word": "2D",
+          "guess": "OPEN"
+        },
+        {
+          "word": "4A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "8A",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "1A",
+          "guess": "RONALDO"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "HEALTH"
+        },
+        {
+          "word": "6D",
+          "guess": "DHABI"
+        },
+        {
+          "word": "2D",
+          "guess": "OPEN"
+        },
+        {
+          "word": "4A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "1A",
+          "guess": "RONALDO"
+        },
+        {
+          "word": "8A",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

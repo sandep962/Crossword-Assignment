@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-11-12",
+  "news_date": "2026-11-12",
+  "grid": [
+    "##MAYOR##",
+    "##O#####G",
+    "##D###N#L",
+    "CHINESE#A",
+    "A#####P#D",
+    "V#####A#Y",
+    "I#ANGELES",
+    "L########",
+    "LANKA####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 3,
+      "direction": "across",
+      "answer": "MAYOR",
+      "clue": "New York City ___ Zohran Mamdani shared the latest death toll as \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US:\u00a0 8 people dead, 17 injured in three-storey building collapse",
+        "url": "https://newsonair.gov.in/us-8-people-dead-17-injured-in-three-storey-building-collapse/",
+        "published_date": "2026-11-12"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "MODI",
+      "clue": "Agricultural development, smarter farming and empowerment key to building Viksit Bharat, says PM ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Agricultural development, smarter farming and empowerment key to building Viksit Bharat, says PM Modi",
+        "url": "https://newsonair.gov.in/agricultural-development-smarter-farming-and-empowerment-key-to-building-viksit-bharat-says-pm-modi/",
+        "published_date": "2026-11-12"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "GLADYS",
+      "clue": "he later moved with his family to a tobacco farm in ___, Virginia.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anthony Clark Net Worth 2026: How The Yes, Dear Sitcom Star Built A Million-Dollar Fortune",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1319060",
+        "published_date": "2026-11-12"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 7,
+      "direction": "down",
+      "answer": "NEPAL",
+      "clue": "___: 14 killed, 6 injured in road accident",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nepal: 14 killed, 6 injured in road accident",
+        "url": "https://newsonair.gov.in/nepal-14-killed-6-injured-in-road-accident/",
+        "published_date": "2026-11-12"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "CHINESE",
+      "clue": "Huang faced growing calls to resign after his affair with an alleged ___ spy surfaced.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nvidia CEO Jensen Huang resigns amid growing controversies; Kress becomes interim CEO",
+        "url": "https://newsonair.gov.in/nvidia-ceo-jensen-huang-resigns-amid-growing-controversies-kress-becomes-interim-ceo/",
+        "published_date": "2026-11-12"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 4,
+      "col": 1,
+      "direction": "down",
+      "answer": "CAVILL",
+      "clue": "Henry ___ Was Fired In A Terrible Way By James Gunn From DC Universe",
+      "topic": "entertainment",
+      "source": {
+        "title": "Henry Cavill Was Fired In A Terrible Way By James Gunn From DC Universe; Will The OG Superman Ever Return?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1319038",
+        "published_date": "2026-11-12"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 7,
+      "col": 3,
+      "direction": "across",
+      "answer": "ANGELES",
+      "clue": "He also secured a quota place for the country for the 2028 Los ___ Olympics.",
+      "topic": "sports",
+      "source": {
+        "title": "Vivaan Kapoor wins silver in\u00a0 men\u2019s trap event at ISSF: Secures LA Olympics quota",
+        "url": "https://newsonair.gov.in/vivaan-kapoor-wins-silver-in-mens-trap-event-at-issf/",
+        "published_date": "2026-11-12"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "LANKA",
+      "clue": "India-Sri ___ Innovation Forum provides platform for entrepreneurs and investors",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India-Sri Lanka Innovation Forum provides platform for entrepreneurs and investors",
+        "url": "https://newsonair.gov.in/india-sri-lanka-innovation-forum-provides-platform-for-entrepreneurs-and-investors/",
+        "published_date": "2026-11-12"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "LANKA"
+        },
+        {
+          "word": "4D",
+          "guess": "CAVILL"
+        },
+        {
+          "word": "5A",
+          "guess": "ANGELES"
+        },
+        {
+          "word": "1D",
+          "guess": "MODI"
+        },
+        {
+          "word": "3D",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "LANKA"
+        },
+        {
+          "word": "4D",
+          "guess": "CAVILL"
+        },
+        {
+          "word": "2D",
+          "guess": "GLADYS"
+        },
+        {
+          "word": "1D",
+          "guess": "MODI"
+        },
+        {
+          "word": "3D",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "5A",
+          "guess": "ANGELES"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MAYOR"
+        },
+        {
+          "word": "6A",
+          "guess": "LANKA"
+        },
+        {
+          "word": "4A",
+          "guess": "CHINESE"
+        },
+        {
+          "word": "4D",
+          "guess": "CAVILL"
+        },
+        {
+          "word": "1D",
+          "guess": "MODI"
+        },
+        {
+          "word": "3D",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

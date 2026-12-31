@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-19",
+  "news_date": "2026-12-19",
+  "grid": [
+    "C###BOBBY",
+    "L#L###I#O",
+    "A#A###R#U",
+    "SONOWAL#T",
+    "S#K#I#A#H",
+    "##A#N####",
+    "####T####",
+    "####E####",
+    "SANDRA###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "CLASS",
+      "clue": "Candidates aged 18 years and above with a minimum educational qualification of ___ 12",
+      "topic": "current_affairs",
+      "source": {
+        "title": "NISD Invites Applications for Free Geriatric Care Provider Course",
+        "url": "https://newsonair.gov.in/nisd-invites-applications-for-free-geriatric-care-provider-course/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 5,
+      "direction": "across",
+      "answer": "BOBBY",
+      "clue": "Jason Statham, Emmy Raver-Lampman, ___ Naderi",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Beekeeper 2 North America Box Office: Can Jason Statham\u2019s Sequel Buzz Past Its Predecessor\u2019s Opening Weekend?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1329558",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "BIRLA",
+      "clue": "Lok Sabha Speaker Om ___ Receives National Eminence Award for Public Leadership",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Lok Sabha Speaker Om Birla Receives National Eminence Award for Public Leadership",
+        "url": "https://newsonair.gov.in/lok-sabha-speaker-om-birla-receives-national-eminence-award-for-public-leadership/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "YOUTH",
+      "clue": "Hyderabad: Ahead of the cycling competitions as part of the Khelo India ___ Games",
+      "topic": "sports",
+      "source": {
+        "title": "KIYG cycling: Traffic diversions on Hyderabad ORR till Dec 22",
+        "url": "https://www.siasat.com/kiyg-cycling-traffic-diversions-on-hyderabad-orr-till-dec-22-3604467/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 2,
+      "col": 3,
+      "direction": "down",
+      "answer": "LANKA",
+      "clue": "Men\u2019s Cricket: India to face Sri ___ in decider ODI at Ahmedabad",
+      "topic": "sports",
+      "source": {
+        "title": "Men\u2019s Cricket: India to face Sri Lanka in decider ODI at Ahmedabad",
+        "url": "https://newsonair.gov.in/mens-cricket-india-to-face-sri-lanka-in-decider-odi-at-ahmedabad/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "SONOWAL",
+      "clue": "Two Indian Seafarers Safe After Drone Attack on Tanker in Black Sea: Sarbananda ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Two Indian Seafarers Safe After Drone Attack on Tanker in Black Sea: Sarbananda Sonowal",
+        "url": "https://newsonair.gov.in/1-two-indian-seafarers-safe-after-drone-attack-on-tanker-in-black-sea-sarbananda-sonowal/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 4,
+      "col": 5,
+      "direction": "down",
+      "answer": "WINTER",
+      "clue": "Government Calls All-Party Meeting Ahead of ___ Session of Parliament",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Government Calls All-Party Meeting Ahead of Winter Session of Parliament",
+        "url": "https://newsonair.gov.in/government-calls-all-party-meeting-ahead-of-winter-session-of-parliament/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "SANDRA",
+      "clue": "___ Bullock Just Took A U-Turn On One Of Her Biggest Rom-Coms \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sandra Bullock Just Took A U-Turn On One Of Her Biggest Rom-Coms \u2013 3 Reasons Why It Should Be On Your Watch List This Christmas!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1329561",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "5D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "7D",
+          "guess": "WINTER"
+        },
+        {
+          "word": "6A",
+          "guess": "SONOWAL"
+        },
+        {
+          "word": "4D",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "8A",
+          "guess": "SANDRA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "5D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "7D",
+          "guess": "WINTER"
+        },
+        {
+          "word": "6A",
+          "guess": "SONOWAL"
+        },
+        {
+          "word": "2A",
+          "guess": "BOBBY"
+        },
+        {
+          "word": "8A",
+          "guess": "SANDRA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "5D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "7D",
+          "guess": "WINTER"
+        },
+        {
+          "word": "6A",
+          "guess": "SONOWAL"
+        },
+        {
+          "word": "1D",
+          "guess": "CLASS"
+        },
+        {
+          "word": "8A",
+          "guess": "SANDRA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

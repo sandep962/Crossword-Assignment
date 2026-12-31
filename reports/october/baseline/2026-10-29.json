@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline/2026-10-29",
+  "news_date": "2026-10-29",
+  "grid": [
+    "SHAH#N##G",
+    "U####E##R",
+    "N####T##E",
+    "DETECTIVE",
+    "A####E##N",
+    "N###O#S##",
+    "CHAMPIONS",
+    "E###E#N##",
+    "####N#G##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "SHAH",
+      "clue": "Amit ___ Calls for 25-Year Roadmap for National Cooperative Development Corporation",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Amit Shah Calls for 25-Year Roadmap for National Cooperative Development Corporation",
+        "url": "https://newsonair.gov.in/amit-shah-calls-for-25-year-roadmap-for-national-cooperative-development-corporation/",
+        "published_date": "2026-10-29"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "SUNDANCE",
+      "clue": "The post-production pushed the total before ___ to somewhere between $ 200,000 and $750,000 .",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Blair Witch Project Box Office: How The Horror Movie Was Shot For Under $100,000 & Made $248 Million",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1315003",
+        "published_date": "2026-10-29"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "NETTE",
+      "clue": "She will face Abigail ___ of the United States in the final tomorrow",
+      "topic": "sports",
+      "source": {
+        "title": "Manisha Enters Women\u2019s 59kg Final at World Wrestling Championships",
+        "url": "https://newsonair.gov.in/manisha-enters-womens-59kg-final-at-world-wrestling-championships/",
+        "published_date": "2026-10-29"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "GREEN",
+      "clue": "The workshop is being organised under the ___ Climate Fund project",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Environment Ministry Holds National Workshop on Coastal Resilience for Viksit Bharat 2047",
+        "url": "https://newsonair.gov.in/environment-ministry-holds-national-workshop-on-coastal-resilience-for-viksit-bharat-2047/",
+        "published_date": "2026-10-29"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "DETECTIVE",
+      "clue": "Along the way he meets his old adversary ___ Warren",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Only Living Pickpocket In New York Ending Explained: How Does Harry Pull Off His Last Con?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1315024",
+        "published_date": "2026-10-29"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 6,
+      "col": 5,
+      "direction": "down",
+      "answer": "OPEN",
+      "clue": "PV Sindhu Enters Hylo ___ Quarterfinals; Bansod, Baruah Exit Tournament",
+      "topic": "sports",
+      "source": {
+        "title": "PV Sindhu Enters Hylo Open Quarterfinals; Bansod, Baruah Exit Tournament",
+        "url": "https://newsonair.gov.in/pv-sindhu-enters-hylo-open-quarterfinals-bansod-baruah-exit-tournament/",
+        "published_date": "2026-10-29"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 6,
+      "col": 7,
+      "direction": "down",
+      "answer": "SONG",
+      "clue": "New ___ \u2018Jai Hind\u2019 Celebrates National Pride",
+      "topic": "entertainment",
+      "source": {
+        "title": "Fukrey Actor Varun Sharma Exits Naam \u2013 To Live Is War After Scheduling Conflicts!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1312701",
+        "published_date": "2026-10-29"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "CHAMPIONS",
+      "clue": "India Beat China 5-2 to Continue Winning Streak in Asian ___ Trophy",
+      "topic": "sports",
+      "source": {
+        "title": "India Beat China 5-2 to Continue Winning Streak in Asian Champions Trophy",
+        "url": "https://newsonair.gov.in/india-face-china-in-second-league-match-of-mens-asian-champions-trophy/",
+        "published_date": "2026-10-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "OPEN"
+        },
+        {
+          "word": "2D",
+          "guess": "NETTE"
+        },
+        {
+          "word": "7A",
+          "guess": "CHAMPIONS"
+        },
+        {
+          "word": "1A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "6D",
+          "guess": "YORK"
+        },
+        {
+          "word": "3D",
+          "guess": "WOMEN"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SUNDANCE"
+        },
+        {
+          "word": "5D",
+          "guess": "OPEN"
+        },
+        {
+          "word": "7A",
+          "guess": "CHAMPIONS"
+        },
+        {
+          "word": "4A",
+          "guess": "DETECTIVE"
+        },
+        {
+          "word": "1A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "6D",
+          "guess": "SONG"
+        },
+        {
+          "word": "3D",
+          "guess": "LOVED"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "OPEN"
+        },
+        {
+          "word": "3D",
+          "guess": "GREEN"
+        },
+        {
+          "word": "7A",
+          "guess": "CHAMPIONS"
+        },
+        {
+          "word": "1A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "6D",
+          "guess": "YORK"
+        },
+        {
+          "word": "2D",
+          "guess": "HEART"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

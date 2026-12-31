@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "puzzles/2026-09-21",
+  "news_date": "2026-09-21",
+  "grid": [
+    "####P####",
+    "####ANNE#",
+    "##T#T##K#",
+    "#MARIB#T#",
+    "F#R#L##A#",
+    "AJIT#####",
+    "C#Y######",
+    "E#A######",
+    "SILVER###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "PATIL",
+      "clue": "while Rudrankksh ___ secured the bronze.",
+      "topic": "sports",
+      "source": {
+        "title": "Asian Games: India win three medals in shooting at Aichi-Nagoya; PM Modi Congratulates Medal Winners",
+        "url": "https://newsonair.gov.in/asian-games-india-win-three-medals-in-shooting-at-aichi-nagoya/",
+        "published_date": "2026-09-21"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 5,
+      "direction": "across",
+      "answer": "ANNE",
+      "clue": "Verity: Dakota Johnson On Kissing ___ Hathaway",
+      "topic": "entertainment",
+      "source": {
+        "title": "Verity: Dakota Johnson On Kissing Anne Hathaway, \u201cI Would Kiss Annie For The Rest Of My Life\u201d",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1307730",
+        "published_date": "2026-09-21"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 8,
+      "direction": "down",
+      "answer": "EKTA",
+      "clue": "President Murmu reaches Gujarat; To Present 72nd National Film Awards at ___ Nagar Tomorrow",
+      "topic": "current_affairs",
+      "source": {
+        "title": "President Murmu reaches Gujarat; To Present 72nd National Film Awards at Ekta Nagar Tomorrow",
+        "url": "https://newsonair.gov.in/president-murmu-reaches-gujarat-to-present-72nd-national-film-awards-at-ekta-nagar-tomorrow/",
+        "published_date": "2026-09-21"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 3,
+      "direction": "down",
+      "answer": "TARIYAL",
+      "clue": "Union Minister Mansukh Mandaviya congratulates Suchika ___ for winning bronze medal at Asian Games 2026",
+      "topic": "sports",
+      "source": {
+        "title": "Union Minister Mansukh Mandaviya congratulates Suchika Tariyal for winning bronze medal at Asian Games 2026",
+        "url": "https://newsonair.gov.in/union-minister-mansukh-mandaviya-congratulates-suchika-tariyal-for-winning-bronze-medal-at-asian-games-2026/",
+        "published_date": "2026-09-21"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "MARIB",
+      "clue": "Al-Jawf and ___ provinces in the past 24 hours, taking the alleged total to 760.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Saudi Foreign Minister Holds Calls with Kuwait, Egypt and T\u00fcrkiye Counterparts on Regional Developments",
+        "url": "https://newsonair.gov.in/saudi-foreign-minister-holds-calls-with-kuwait-egypt-and-turkiye-counterparts-on-regional-developments/",
+        "published_date": "2026-09-21"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 5,
+      "col": 1,
+      "direction": "down",
+      "answer": "FACES",
+      "clue": "Pyaar Ka Punchnama Energy Is Back, But With Six New ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Pehla Pyaar Doosri Baar Trailer Review: Pyaar Ka Punchnama Energy Is Back, But With Six New Faces",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1307713",
+        "published_date": "2026-09-21"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 1,
+      "direction": "across",
+      "answer": "AJIT",
+      "clue": "Produced by Alok Jain, ___ Andhare",
+      "topic": "entertainment",
+      "source": {
+        "title": "Drishyam: The Conclusion: Shriya Saran Opens Up About Bidding Goodbye To Nandini, Says \u201cThis Is Going Away\u201d",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1307726",
+        "published_date": "2026-09-21"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "SILVER",
+      "clue": "President congratulates Men\u2019s 10m Air Rifle Team on winning ___ Medal at Asian Games 2026",
+      "topic": "sports",
+      "source": {
+        "title": "President congratulates Men\u2019s 10m Air Rifle Team on winning Silver Medal\u00a0 at Asian Games 2026",
+        "url": "https://newsonair.gov.in/president-congratulates-mens-10m-air-rifle-team-on-winning-silver-medal-at-asian-games-2026/",
+        "published_date": "2026-09-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "TARIYAL"
+        },
+        {
+          "word": "8A",
+          "guess": "SILVER"
+        },
+        {
+          "word": "3D",
+          "guess": "EKTA"
+        },
+        {
+          "word": "2A",
+          "guess": "ANNE"
+        },
+        {
+          "word": "1D",
+          "guess": "PATIL"
+        },
+        {
+          "word": "6D",
+          "guess": "FACES"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "TARIYAL"
+        },
+        {
+          "word": "8A",
+          "guess": "SILVER"
+        },
+        {
+          "word": "3D",
+          "guess": "EKTA"
+        },
+        {
+          "word": "2A",
+          "guess": "ANNE"
+        },
+        {
+          "word": "6D",
+          "guess": "FACES"
+        },
+        {
+          "word": "7A",
+          "guess": "AJIT"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "TARIYAL"
+        },
+        {
+          "word": "8A",
+          "guess": "SILVER"
+        },
+        {
+          "word": "3D",
+          "guess": "EKTA"
+        },
+        {
+          "word": "5A",
+          "guess": "MARIB"
+        },
+        {
+          "word": "2A",
+          "guess": "ANNE"
+        },
+        {
+          "word": "6D",
+          "guess": "FACES"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

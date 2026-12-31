@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-11-06",
+  "news_date": "2026-11-06",
+  "grid": [
+    "#RIJIJU##",
+    "###A####B",
+    "C##N##H#E",
+    "O#DULQUER",
+    "M##A##N#N",
+    "PATRI#G#T",
+    "L##Y##A#H",
+    "E#####R#A",
+    "X#BUCKY#L"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 2,
+      "direction": "across",
+      "answer": "RIJIJU",
+      "clue": "Minority Affairs Minister Kiren ___ reaches Jeddah",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Minority Affairs Minister Kiren Rijiju reaches Jeddah, Saudi Arabia, to attend 6th Haj Conference and Exhibition 2027",
+        "url": "https://newsonair.gov.in/minority-affairs-minister-kiren-rijiju-reaches-jeddah-saudi-arabia-to-attend-6th-haj-conference-and-exhibition-2027/",
+        "published_date": "2026-11-06"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "JANUARY",
+      "clue": "These stock limits shall remain in force up to 31st ___ next year.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Centre directs entities to declare stock positions of rice and paddy",
+        "url": "https://newsonair.gov.in/centre-directs-entities-to-declare-stock-positions-of-rice-and-paddy/",
+        "published_date": "2026-11-06"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "BERNTHAL",
+      "clue": "The Punisher Star Jon ___ Once Led A 19-Episode Sitcom That Fans May Have Completely Missed",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Punisher Star Jon Bernthal Once Led A 19-Episode Sitcom That Fans May Have Completely Missed",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1317226",
+        "published_date": "2026-11-06"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 1,
+      "direction": "down",
+      "answer": "COMPLEX",
+      "clue": "Interacting with the contingent at the Indira Gandhi Sports ___ in New Delhi",
+      "topic": "sports",
+      "source": {
+        "title": "Govt building modern sports ecosystem through Khelo India and TOPS, says PM Modi",
+        "url": "https://newsonair.gov.in/pm-modi-to-interact-with-indian-contingent-of-asian-para-games-2026/",
+        "published_date": "2026-11-06"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 7,
+      "direction": "down",
+      "answer": "HUNGARY",
+      "clue": "MoS for Commerce and Industry Jitin Prasada concludes his 3-day visit to ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MoS for Commerce and Industry Jitin Prasada concludes his 3-day visit to Hungary",
+        "url": "https://newsonair.gov.in/mos-for-commerce-and-industry-jitin-prasada-concludes-his-3-day-visit-to-hungary/",
+        "published_date": "2026-11-06"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "DULQUER",
+      "clue": "I\u2019m Game Movie Review: ___ Salmaan\u2019s One-Hand Show Gets Tiring & Predictable Very Quickly",
+      "topic": "entertainment",
+      "source": {
+        "title": "I\u2019m Game Movie Review: Dulquer Salmaan\u2019s One-Hand Show Gets Tiring & Predictable Very Quickly",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1304336",
+        "published_date": "2026-11-06"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 1,
+      "direction": "across",
+      "answer": "PATRI",
+      "clue": "Badminton: Tanvi ___ becomes first Indian woman to win Silver medal at Youth Olympic Games",
+      "topic": "sports",
+      "source": {
+        "title": "Badminton: Tanvi Patri becomes first Indian woman to win Silver medal at Youth Olympic Games",
+        "url": "https://newsonair.gov.in/tanvi-patri-scripts-history-enters-womens-badminton-final-at-youth-olympics/",
+        "published_date": "2026-11-06"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "answer": "BUCKY",
+      "clue": "Even during World War II, he fought alongside Captain America , ___ Barnes",
+      "topic": "entertainment",
+      "source": {
+        "title": "Who Is Jim Hammond? Meet Marvel\u2019s Original Human Torch & The First Superhero With A Surprising Connection To Vision",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1317223",
+        "published_date": "2026-11-06"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "DULQUER"
+        },
+        {
+          "word": "3D",
+          "guess": "BERNTHAL"
+        },
+        {
+          "word": "4D",
+          "guess": "COMPLEX"
+        },
+        {
+          "word": "7A",
+          "guess": "PATRI"
+        },
+        {
+          "word": "1A",
+          "guess": "RIJIJU"
+        },
+        {
+          "word": "5D",
+          "guess": "HUNGARY"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BERNTHAL"
+        },
+        {
+          "word": "6A",
+          "guess": "DULQUER"
+        },
+        {
+          "word": "7A",
+          "guess": "PATRI"
+        },
+        {
+          "word": "8A",
+          "guess": "BUCKY"
+        },
+        {
+          "word": "1A",
+          "guess": "RIJIJU"
+        },
+        {
+          "word": "5D",
+          "guess": "HUNGARY"
+        },
+        {
+          "word": "4D",
+          "guess": "TRAPPED"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "DULQUER"
+        },
+        {
+          "word": "3D",
+          "guess": "BERNTHAL"
+        },
+        {
+          "word": "7A",
+          "guess": "PATRI"
+        },
+        {
+          "word": "2D",
+          "guess": "JANUARY"
+        },
+        {
+          "word": "1A",
+          "guess": "RIJIJU"
+        },
+        {
+          "word": "5D",
+          "guess": "HUNGARY"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

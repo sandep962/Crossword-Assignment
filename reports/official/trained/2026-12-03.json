@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-03",
+  "news_date": "2026-12-03",
+  "grid": [
+    "####STAFF",
+    "B#####R##",
+    "H###T#M##",
+    "A#SHREYA#",
+    "R###A####",
+    "A###C#A##",
+    "TASHKENT#",
+    "H#####I##",
+    "##NEPAL##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 5,
+      "direction": "across",
+      "answer": "STAFF",
+      "clue": "Chief of the Naval ___ Admiral Krishna Swaminathan was the Chief Guest at the event.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Seas remain centre of\u00a0 nation\u2019s growth as India marches towards Viksit Bharat by 2047, says Navy Chief",
+        "url": "https://newsonair.gov.in/seas-remain-centre-of-nations-growth-as-india-marches-towards-viksit-bharat-by-2047-says-navy-chief/",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "ARMY",
+      "clue": "MoD inks contract with BEML to procure indigenously built Mine Buriers for ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MoD inks contract with BEML to procure indigenously built Mine Buriers for Army",
+        "url": "https://newsonair.gov.in/mod-inks-contract-with-beml-to-procure-indigenously-built-mine-buriers-for-army/",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "BHARATH",
+      "clue": "Top seed Tanvi Sharma defeats UAE\u2019s Prakriti ___ to enter pre-quarterfinals at Guwahati Masters",
+      "topic": "sports",
+      "source": {
+        "title": "Top seed Tanvi Sharma defeats UAE\u2019s Prakriti Bharath to enter pre-quarterfinals at Guwahati Masters",
+        "url": "https://newsonair.gov.in/top-seed-tanvi-sharma-defeats-uaes-prakriti-bharath-to-enter-pre-quarterfinals-at-guwahati-masters/",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 5,
+      "direction": "down",
+      "answer": "TRACK",
+      "clue": "Indian racer Atiqa Mir wins 2026 FIA Girls on ___ Rising Stars programme in junior category",
+      "topic": "sports",
+      "source": {
+        "title": "Indian racer Atiqa Mir wins 2026 FIA Girls on Track Rising Stars programme in junior category",
+        "url": "https://newsonair.gov.in/indian-racer-atiqa-mir-wins-2026-fia-girls-on-track-rising-stars-programme-in-junior-category/",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "SHREYA",
+      "clue": "Ajay-Atul Bring Tamasha Home As ___ Ghoshal Channels Her Goddess Mode \u2013 8 Songs",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eetha Music Review: Ajay-Atul Bring Tamasha Home As Shreya Ghoshal Channels Her Goddess Mode \u2013 8 Songs, One Queen & A Lavani Storm You Can\u2019t Ignore!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1324845",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 6,
+      "col": 7,
+      "direction": "down",
+      "answer": "ANIL",
+      "clue": "Deepika Padukone, ___ Kapoor, and Rani Mukerji.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Overseas Advance Booking Breakdown: Shah Rukh Khan\u2019s Christmas Biggie Earns $24.5K In A Few Hours, UK & USA Drive 72.21% Of Massive Pre-Sales!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1324953",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "TASHKENT",
+      "clue": "India won four silver medals in the World Boxing Cup Finals in ___ today.",
+      "topic": "sports",
+      "source": {
+        "title": "Indian women boxers clinch four silver medals at World Cup finals",
+        "url": "https://newsonair.gov.in/findian-women-boxers-clinch-four-silver-medals-at-world-cup-finals/",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "answer": "NEPAL",
+      "clue": "India and ___ discuss practical ways to take forward multifaceted economic partnership",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India and Nepal discuss practical ways to take forward multifaceted economic partnership",
+        "url": "https://newsonair.gov.in/india-and-nepal-discuss-practical-ways-to-take-forward-multifaceted-economic-partnership/",
+        "published_date": "2026-12-03"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BHARATH"
+        },
+        {
+          "word": "4D",
+          "guess": "TRACK"
+        },
+        {
+          "word": "5A",
+          "guess": "SHREYA"
+        },
+        {
+          "word": "8A",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "7A",
+          "guess": "TASHKENT"
+        },
+        {
+          "word": "2D",
+          "guess": "ARMY"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BHARATH"
+        },
+        {
+          "word": "4D",
+          "guess": "TRACK"
+        },
+        {
+          "word": "5A",
+          "guess": "SHREYA"
+        },
+        {
+          "word": "8A",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "2D",
+          "guess": "ARMY"
+        },
+        {
+          "word": "6D",
+          "guess": "ANIL"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SHREYA"
+        },
+        {
+          "word": "4D",
+          "guess": "TRACK"
+        },
+        {
+          "word": "3D",
+          "guess": "BHARATH"
+        },
+        {
+          "word": "1A",
+          "guess": "STAFF"
+        },
+        {
+          "word": "8A",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "2D",
+          "guess": "ARMY"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-25",
+  "news_date": "2026-10-25",
+  "grid": [
+    "MINUTE###",
+    "####S#B#S",
+    "##Y#H#H#P",
+    "#SONOYA#E",
+    "##U###M#A",
+    "MANN##B#K",
+    "##G###R#E",
+    "###JUNIOR",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "MINUTE",
+      "clue": "The Oxymoron That Was Changed At The Last ___!",
+      "topic": "entertainment",
+      "source": {
+        "title": "Gajab Raat Ending Explained: Was Manoj Bajpayee Actually The Ghooskhor Pandat? The Oxymoron That Was Changed At The Last Minute!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1314032",
+        "published_date": "2026-10-25"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "TSHO",
+      "clue": "and Lumding ___ and Hongu-2 in Solukhumbu.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nepal Plans Expanded Flood Warnings and Measures to Reduce Glacial Lake Risks",
+        "url": "https://newsonair.gov.in/nepal-plans-expanded-flood-warnings-and-measures-to-reduce-glacial-lake-risks/",
+        "published_date": "2026-10-25"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 7,
+      "direction": "down",
+      "answer": "BHAMBRI",
+      "clue": "Yuki ___, Ryan Seggerman clinch Almaty Open doubles title",
+      "topic": "sports",
+      "source": {
+        "title": "Yuki Bhambri, Ryan Seggerman clinch Almaty Open doubles title",
+        "url": "https://newsonair.gov.in/yuki-bhambri-ryan-seggerman-clinch-almaty-open-doubles-title/",
+        "published_date": "2026-10-25"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "SPEAKER",
+      "clue": "Lok Sabha ___ Om Birla Holds Talks with Egyptian Delegation Head Ahead of BRICS Parliamentary Forum",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Lok Sabha Speaker\u00a0Om Birla Holds Talks with Egyptian Delegation Head Ahead of BRICS Parliamentary Forum",
+        "url": "https://newsonair.gov.in/lok-sabha-speaker-om-birla-holds-talks-with-egyptian-delegation-head-ahead-of-brics-parliamentary-forum/",
+        "published_date": "2026-10-25"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 3,
+      "direction": "down",
+      "answer": "YOUNG",
+      "clue": "French Open Badminton: PV Sindhu to take on An Se ___ in women\u2019s singles final today",
+      "topic": "sports",
+      "source": {
+        "title": "French Open Badminton: PV Sindhu to take on An Se Young in women\u2019s singles final today",
+        "url": "https://newsonair.gov.in/french-open-badminton-pv-sindhu-to-take-on-an-se-young-in-womens-singles-final-today/",
+        "published_date": "2026-10-25"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "SONOYA",
+      "clue": "___ Mizuno, Emma Laird, Peter Serafinowicz, and Jonathan Pryce.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Elden Ring Box Office: A24\u2019s Biggest-Ever Production Needs A Massive Worldwide Haul To Turn Profitable",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1314089",
+        "published_date": "2026-10-25"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 1,
+      "direction": "across",
+      "answer": "MANN",
+      "clue": "PM in ___ Ki Baat highlights",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM in Mann Ki Baat highlights, \u2018Vocal for Local\u2019 movement is taking Indian products to global markets",
+        "url": "https://newsonair.gov.in/pm-in-mann-ki-baat-highlights-vocal-for-local-movement-is-taking-indian-products-to-global-markets/",
+        "published_date": "2026-10-25"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 4,
+      "direction": "across",
+      "answer": "JUNIOR",
+      "clue": "and the World ___ Championships to Caracas, Venezuela.",
+      "topic": "sports",
+      "source": {
+        "title": "Ahmedabad to host Senior World Weightlifting Championships in 2029",
+        "url": "https://newsonair.gov.in/ahmedabad-to-host-senior-world-weightlifting-championships-in-2029/",
+        "published_date": "2026-10-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "YOUNG"
+        },
+        {
+          "word": "4D",
+          "guess": "SPEAKER"
+        },
+        {
+          "word": "8A",
+          "guess": "JUNIOR"
+        },
+        {
+          "word": "3D",
+          "guess": "BHAMBRI"
+        },
+        {
+          "word": "1A",
+          "guess": "MINUTE"
+        },
+        {
+          "word": "7A",
+          "guess": "MANN"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "YOUNG"
+        },
+        {
+          "word": "4D",
+          "guess": "SPEAKER"
+        },
+        {
+          "word": "3D",
+          "guess": "BHAMBRI"
+        },
+        {
+          "word": "6A",
+          "guess": "SONOYA"
+        },
+        {
+          "word": "1A",
+          "guess": "MINUTE"
+        },
+        {
+          "word": "7A",
+          "guess": "MANN"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "YOUNG"
+        },
+        {
+          "word": "4D",
+          "guess": "SPEAKER"
+        },
+        {
+          "word": "3D",
+          "guess": "BHAMBRI"
+        },
+        {
+          "word": "2D",
+          "guess": "TSHO"
+        },
+        {
+          "word": "1A",
+          "guess": "MINUTE"
+        },
+        {
+          "word": "7A",
+          "guess": "MANN"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

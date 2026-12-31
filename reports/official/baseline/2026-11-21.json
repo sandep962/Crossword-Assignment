@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline/2026-11-21",
+  "news_date": "2026-11-21",
+  "grid": [
+    "VISITORS#",
+    "##Y######",
+    "M#L##T##T",
+    "I#VEER##E",
+    "S#E##O##L",
+    "S#S##P##U",
+    "I#T##HONG",
+    "O#E##Y##U",
+    "NORTH####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "VISITORS",
+      "clue": "The ___ finished the day with a significant 118-run first-innings lead over the hosts",
+      "topic": "sports",
+      "source": {
+        "title": "KL Rahul becomes first Indian opener to score Test centuries in all SENA countries",
+        "url": "https://newsonair.gov.in/kl-rahul-becomes-first-indian-opener-to-score-test-centuries-in-all-sena-countries/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "SYLVESTER",
+      "clue": "Jordan, ___ Stallone, Tessa Thompson, Phylicia Rashad, Tony Bellew, and Graham McTavish.",
+      "topic": "entertainment",
+      "source": {
+        "title": "I Play Rocky Worldwide Box Office: Can It Beat The Lowest-Grossing Creed Movie Of All Time?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1321625",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 1,
+      "direction": "down",
+      "answer": "MISSION",
+      "clue": "CM Yogi Adityanath said that Prime Minister Narendra Modi launched the Skill India ___ in 2015",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Skill development and technical training key to empowering youth and driving country\u2019s progress: PM Modi",
+        "url": "https://newsonair.gov.in/skill-development-and-technical-training-key-to-empowering-youth-and-driving-countrys-progress-pm-modi/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 6,
+      "direction": "down",
+      "answer": "TROPHY",
+      "clue": "India defeat South Korea 2-1 in Women\u2019s Asian Champions ___",
+      "topic": "sports",
+      "source": {
+        "title": "India defeat South Korea 2-1 in Women\u2019s Asian Champions Trophy",
+        "url": "https://newsonair.gov.in/india-defeat-south-korea-2-1-in-womens-asian-champions-trophy/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "answer": "TELUGU",
+      "clue": "In the ___ version, the recorded occupancy is 38%",
+      "topic": "entertainment",
+      "source": {
+        "title": "OM Box Office Day 2 (Early Trends): Beats Baththa & Two Other Kollywood Successes Of 2026!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1321610",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "VEER",
+      "clue": "3rd All India Police Badminton Cluster 2026-27 underway at ___ Savarkar Sports Complex in Gujarat",
+      "topic": "sports",
+      "source": {
+        "title": "3rd All India Police Badminton Cluster 2026-27 underway at Veer Savarkar Sports Complex in Gujarat",
+        "url": "https://newsonair.gov.in/3rd-all-india-police-badminton-cluster-2026-27-underway-at-veer-savarkar-sports-complex-in-gujarat/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 6,
+      "direction": "across",
+      "answer": "HONG",
+      "clue": "Badminton: Lakshya Sen\u2019s 13-match winning streak ends at ___ Kong Open",
+      "topic": "sports",
+      "source": {
+        "title": "Badminton: Lakshya Sen\u2019s 13-match winning streak ends at Hong Kong Open",
+        "url": "https://newsonair.gov.in/badminton-lakshya-sens-13-match-winning-streak-ends-at-hong-kong-open/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "NORTH",
+      "clue": "while connectivity between ___ and South Bihar will become smoother.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi launches several development projects worth \u20b934 470 crore in Vaishali; Reiterates commitment to build Bihar that is stronger, more prosperous & full of opportunities",
+        "url": "https://newsonair.gov.in/pm-modi-launches-several-development-projects-worth-%e2%82%b934-470-crore-in-vaishali-reiterates-commitment-to-build-bihar-that-is-stronger-more-prosperous-full-of-opportunities/",
+        "published_date": "2026-11-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "VEER"
+        },
+        {
+          "word": "7A",
+          "guess": "HONG"
+        },
+        {
+          "word": "1A",
+          "guess": "VISITORS"
+        },
+        {
+          "word": "4D",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "8A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "3D",
+          "guess": "EARLIER"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "VEER"
+        },
+        {
+          "word": "2D",
+          "guess": "SYLVESTER"
+        },
+        {
+          "word": "7A",
+          "guess": "HONG"
+        },
+        {
+          "word": "5D",
+          "guess": "TELUGU"
+        },
+        {
+          "word": "4D",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "1A",
+          "guess": "ENSEMBLE"
+        },
+        {
+          "word": "3D",
+          "guess": "COMPLEX"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "VEER"
+        },
+        {
+          "word": "8A",
+          "guess": "NORTH"
+        },
+        {
+          "word": "3D",
+          "guess": "MISSION"
+        },
+        {
+          "word": "7A",
+          "guess": "HONG"
+        },
+        {
+          "word": "4D",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "5D",
+          "guess": "BRIDGE"
+        },
+        {
+          "word": "1A",
+          "guess": "OCCASION"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-12-13",
+  "news_date": "2026-12-13",
+  "grid": [
+    "####M####",
+    "#S#CANADA",
+    "#T##H####",
+    "#ASIA#T#C",
+    "#T##KHELO",
+    "#I####L#U",
+    "MODI##U#R",
+    "#N####G#T",
+    "######U##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "MAHAK",
+      "clue": "Nidhi Mahto and ___ Narwase took one each.",
+      "topic": "sports",
+      "source": {
+        "title": "India thrash Pakistan by 99 runs in Under-19 Women\u2019s T20 Asia Cup to enter semifinals",
+        "url": "https://newsonair.gov.in/india-thrash-pakistan-by-99-runs-in-under-19-womens-t20-asia-cup/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 2,
+      "direction": "down",
+      "answer": "STATION",
+      "clue": "Air Force ___ Kanpur in Uttar Pradesh today.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Overhauled AN-32 transport aircraft handed over to Indian Air Force in Kanpur",
+        "url": "https://newsonair.gov.in/overhauled-an-32-transport-aircraft-handed-over-to-indian-air-force-in-kanpur/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 4,
+      "direction": "across",
+      "answer": "CANADA",
+      "clue": "India, ___ conclude negotiations on landmark trade pact; Piyush Goyal describes agreement as win-win deal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India, Canada conclude negotiations on landmark trade pact; Piyush Goyal describes agreement as win-win deal",
+        "url": "https://newsonair.gov.in/india-canada-conclude-negotiations-on-landmark-trade-pact-piyush-goyal-describes-agreement-as-win-win-deal/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "ASIA",
+      "clue": "India to face Pakistan in Under-19 Women\u2019s T20 ___ Cup in Dubai today",
+      "topic": "sports",
+      "source": {
+        "title": "India to face Pakistan in Under-19 Women\u2019s T20 Asia Cup in Dubai today",
+        "url": "https://newsonair.gov.in/india-to-face-pakistan-in-under-19-womens-t20-asia-cup-in-dubai-today/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 7,
+      "direction": "down",
+      "answer": "TELUGU",
+      "clue": "Not just the traditional ___ market",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: SS Rajamouli Set To Help Mahesh Babu Deliver His First 100 Crore Net Opening After Doing The Same For Prabhas & Others!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1327722",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "answer": "COURT",
+      "clue": "Delhi High ___ allows Vinesh Phogat to participate in Haryana wrestling trials",
+      "topic": "sports",
+      "source": {
+        "title": "Delhi High Court allows Vinesh Phogat to participate in Haryana wrestling trials",
+        "url": "https://newsonair.gov.in/delhi-high-court-allows-vinesh-phogat-to-participate-in-haryana-wrestling-trials/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 5,
+      "col": 5,
+      "direction": "across",
+      "answer": "KHELO",
+      "clue": "___ Tripura Para Games conclude in Agartala; West District emerges champion",
+      "topic": "sports",
+      "source": {
+        "title": "Khelo Tripura Para Games conclude in Agartala; West District emerges champion",
+        "url": "https://newsonair.gov.in/khelo-tripura-para-games-conclude-in-agartala-west-district-emerges-champion/",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "MODI",
+      "clue": "PM ___ greets people on fifth anniversary of Shri Kashi Vishwanath Dham",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi greets people on fifth anniversary of Shri Kashi Vishwanath Dham",
+        "url": "https://newsonair.gov.in/pm-modi-greets-people-on-fifth-anniversary-of-shri-kashi-vishwanath-dham/",
+        "published_date": "2026-12-13"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "ASIA"
+        },
+        {
+          "word": "6D",
+          "guess": "COURT"
+        },
+        {
+          "word": "3A",
+          "guess": "CANADA"
+        },
+        {
+          "word": "1D",
+          "guess": "MAHAK"
+        },
+        {
+          "word": "8A",
+          "guess": "MODI"
+        },
+        {
+          "word": "7A",
+          "guess": "KHELO"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "ASIA"
+        },
+        {
+          "word": "6D",
+          "guess": "COURT"
+        },
+        {
+          "word": "3A",
+          "guess": "CANADA"
+        },
+        {
+          "word": "8A",
+          "guess": "MODI"
+        },
+        {
+          "word": "7A",
+          "guess": "KHELO"
+        },
+        {
+          "word": "5D",
+          "guess": "TELUGU"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "ASIA"
+        },
+        {
+          "word": "6D",
+          "guess": "COURT"
+        },
+        {
+          "word": "2D",
+          "guess": "STATION"
+        },
+        {
+          "word": "8A",
+          "guess": "MODI"
+        },
+        {
+          "word": "3A",
+          "guess": "CANADA"
+        },
+        {
+          "word": "7A",
+          "guess": "KHELO"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-12-20",
+  "news_date": "2026-12-20",
+  "grid": [
+    "##P###C##",
+    "ARUNACHAL",
+    "##R###I#I",
+    "CIVIL#R#A",
+    "O#A###A#M",
+    "O###BIGG#",
+    "P########",
+    "EMOTIONAL",
+    "R########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "PURVA",
+      "clue": "Pacers Anaadi Taagde and ___ Siwach also got a wicket apiece.",
+      "topic": "sports",
+      "source": {
+        "title": "India U-19 women win Asia Cup, refuse trophy from ACC chief Naqvi",
+        "url": "https://www.siasat.com/india-u-19-women-win-asia-cup-refuse-trophy-from-acc-chief-naqvi-3605055/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "CHIRAG",
+      "clue": "Union Minister ___ Paswan inaugurates FICCI FLO job fair in Delhi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Union Minister\u00a0Chirag Paswan inaugurates FICCI FLO job fair in Delhi",
+        "url": "https://newsonair.gov.in/union-minister-chirag-paswan-inaugurates-ficci-flo-job-fair-in-delhi/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "ARUNACHAL",
+      "clue": "___ Pradesh tops NITI Aayog\u2019s Fiscal Health Index among North Eastern and Himalayan States",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Arunachal Pradesh tops NITI Aayog\u2019s Fiscal Health Index among North Eastern and Himalayan States",
+        "url": "https://newsonair.gov.in/arunachal-pradesh-tops-niti-aayogs-fiscal-health-index-among-north-eastern-and-himalayan-states/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "LIAM",
+      "clue": "South Africa\u2019s Marco Jansen and England\u2019s ___ Livingstone have all quit the IPL despite being retained",
+      "topic": "sports",
+      "source": {
+        "title": "Pakistan Super League offers Travis Head record Rs 138 crore deal",
+        "url": "https://www.siasat.com/pakistan-super-league-offers-travis-head-record-rs-138-crore-deal-3604910/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "CIVIL",
+      "clue": "Nepal\u2019s Minister for Culture, Tourism and ___ Aviation",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India-Nepal Cultural Festival celebrates shared heritage in Lumbini",
+        "url": "https://newsonair.gov.in/india-nepal-cultural-festival-celebrates-shared-heritage-in-lumbini/",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 1,
+      "direction": "down",
+      "answer": "COOPER",
+      "clue": "Khushi Kapoor played Betty ___, Vedang Raina played Reggie Mantle, and Mihir Ahuja played Jughead Jones.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box Office: Can Suhana Khan Score The Biggest Theatrical Opening Among The Archies Co-Stars? A Look At Their Big Screen Debuts",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1329884",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 5,
+      "direction": "across",
+      "answer": "BIGG",
+      "clue": "___ Boss 20 Grand Finale: Yung DSA Lifts The Trophy",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20 Grand Finale: Yung DSA Lifts The Trophy, Beating Qazi Touqeer \u2013 Finishes A Massive Season With 12.25 Billion Votes!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1329745",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 8,
+      "col": 1,
+      "direction": "across",
+      "answer": "EMOTIONAL",
+      "clue": "Gets ___ As Avengers: Doomsday Co-Stars Celebrate His Hollywood Walk Of Fame Honour",
+      "topic": "entertainment",
+      "source": {
+        "title": "Werwulf: The 500-Calorie Diet & One Major Habit Change Aaron Taylor-Johnson Did For Robert Eggers\u2019 Dark Movie",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1329860",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "LIAM"
+        },
+        {
+          "word": "1D",
+          "guess": "PURVA"
+        },
+        {
+          "word": "2D",
+          "guess": "CHIRAG"
+        },
+        {
+          "word": "3A",
+          "guess": "ARUNACHAL"
+        },
+        {
+          "word": "6A",
+          "guess": "BIGG"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "COOPER"
+        },
+        {
+          "word": "2D",
+          "guess": "CHIRAG"
+        },
+        {
+          "word": "7A",
+          "guess": "EMOTIONAL"
+        },
+        {
+          "word": "3A",
+          "guess": "ARUNACHAL"
+        },
+        {
+          "word": "6A",
+          "guess": "BIGG"
+        },
+        {
+          "word": "5A",
+          "guess": "CLEAR"
+        },
+        {
+          "word": "1D",
+          "guess": "GULLU"
+        },
+        {
+          "word": "4D",
+          "guess": "LOSS"
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CHIRAG"
+        },
+        {
+          "word": "5A",
+          "guess": "CIVIL"
+        },
+        {
+          "word": "3A",
+          "guess": "ARUNACHAL"
+        },
+        {
+          "word": "6A",
+          "guess": "BIGG"
+        },
+        {
+          "word": "7A",
+          "guess": "EXCHANGES"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-07",
+  "news_date": "2026-11-07",
+  "grid": [
+    "#####K###",
+    "##DIWALI#",
+    "#####T###",
+    "###ISHANT",
+    "#####A##E",
+    "##S#P#I#S",
+    "##H#O#R#T",
+    "#RAILWAYS",
+    "##H#O#N##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "KATHA",
+      "clue": "Earlier, at Ram ___ Park, Vice President C.P.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ayodhya illuminates with more than 30 Lakh earthen lamps, marking  Deepotsav celebrations",
+        "url": "https://newsonair.gov.in/vice-president-to-attend-ayodhya-deepotsav-over-30-lakh-lamps-to-illuminate-city/",
+        "published_date": "2026-11-07"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 3,
+      "direction": "across",
+      "answer": "DIWALI",
+      "clue": "Global leaders and diplomats extend greetings on ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Global leaders and diplomats extend greetings on Diwali",
+        "url": "https://newsonair.gov.in/global-leaders-and-diplomats-extend-greetings-on-diwali/",
+        "published_date": "2026-11-07"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 4,
+      "col": 4,
+      "direction": "across",
+      "answer": "ISHANT",
+      "clue": "___ Sharma, Javagal Srinath and Jasprit Bumrah.",
+      "topic": "sports",
+      "source": {
+        "title": "Mohammed Shami retires from Test cricket after 13-year career",
+        "url": "https://newsonair.gov.in/mohammed-shami-retires-from-test-cricket-after-13-year-career/",
+        "published_date": "2026-11-07"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "answer": "TESTS",
+      "clue": "Mohammed Shami retires from ___, continues in white-ball cricket",
+      "topic": "sports",
+      "source": {
+        "title": "Mohammed Shami retires from Tests, continues in white-ball cricket",
+        "url": "https://www.siasat.com/mohammed-shami-retires-from-tests-continues-in-white-ball-cricket-3571066/",
+        "published_date": "2026-11-07"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 6,
+      "col": 3,
+      "direction": "down",
+      "answer": "SHAH",
+      "clue": "HM Amit ___ reviews multiple facets of state and national security at high-level meeting in Ahmedabad",
+      "topic": "current_affairs",
+      "source": {
+        "title": "HM Amit Shah reviews multiple facets of state and national security at high-level meeting in Ahmedabad",
+        "url": "https://newsonair.gov.in/hm-amit-shah-reviews-multiple-facets-of-state-and-national-security-at-high-level-meeting-in-ahmedabad/",
+        "published_date": "2026-11-07"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 6,
+      "col": 5,
+      "direction": "down",
+      "answer": "POLO",
+      "clue": "and Teri ___ reprise their roles from the previous films alongside Ariana",
+      "topic": "entertainment",
+      "source": {
+        "title": "Focker In-Law Early Reviews Out: Ariana Grande\u2019s Performance Is Winning Hearts, But How Does The Comedy Fare Overall?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1317442",
+        "published_date": "2026-11-07"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 6,
+      "col": 7,
+      "direction": "down",
+      "answer": "IRAN",
+      "clue": "US establishes new task force to curb land-based transportation of advanced weapons by ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US establishes new task force to curb land-based transportation of\u00a0 advanced weapons by Iran",
+        "url": "https://newsonair.gov.in/us-establishes-new-task-force-to-curb-land-based-transportation-of-advanced-weapons-by-iran/",
+        "published_date": "2026-11-07"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 2,
+      "direction": "across",
+      "answer": "RAILWAYS",
+      "clue": "___ Minister monitors operational efficiency and passenger management amid ongoing festive season",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Railways Minister monitors operational efficiency and passenger management amid ongoing festive season",
+        "url": "https://newsonair.gov.in/railways-minister-reviews-crowd-management-at-platforms-amid-ongoing-festive-season/",
+        "published_date": "2026-11-07"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "TESTS"
+        },
+        {
+          "word": "5D",
+          "guess": "SHAH"
+        },
+        {
+          "word": "8A",
+          "guess": "RAILWAYS"
+        },
+        {
+          "word": "3A",
+          "guess": "ISHANT"
+        },
+        {
+          "word": "7D",
+          "guess": "IRAN"
+        },
+        {
+          "word": "2A",
+          "guess": "DIWALI"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "TESTS"
+        },
+        {
+          "word": "6D",
+          "guess": "POLO"
+        },
+        {
+          "word": "8A",
+          "guess": "RAILWAYS"
+        },
+        {
+          "word": "5D",
+          "guess": "SHAH"
+        },
+        {
+          "word": "7D",
+          "guess": "IRAN"
+        },
+        {
+          "word": "2A",
+          "guess": "DIWALI"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "TESTS"
+        },
+        {
+          "word": "5D",
+          "guess": "SHAH"
+        },
+        {
+          "word": "8A",
+          "guess": "RAILWAYS"
+        },
+        {
+          "word": "1D",
+          "guess": "KATHA"
+        },
+        {
+          "word": "7D",
+          "guess": "IRAN"
+        },
+        {
+          "word": "2A",
+          "guess": "DIWALI"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

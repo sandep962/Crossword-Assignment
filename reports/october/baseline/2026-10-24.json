@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-10-24",
+  "news_date": "2026-10-24",
+  "grid": [
+    "MISSION##",
+    "###O###N#",
+    "#N#M###O#",
+    "DIRECTORS",
+    "#H#O###T#",
+    "#A#N#DOHA",
+    "#T#E##P##",
+    "######E##",
+    "#BHUVAN##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "MISSION",
+      "clue": "The Minister said this during an interaction with Heads of ___ from Africa in New Delhi.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "EAM Jaishankar says India-Africa partnership built on shared history and solidarity",
+        "url": "https://newsonair.gov.in/eam-jaishankar-says-india-africa-partnership-built-on-shared-history-and-solidarity/",
+        "published_date": "2026-10-24"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "SOMEONE",
+      "clue": "Did ___ Happen To Mention Me?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Did Someone Happen To Mention Me? Ending Explained: Does Gen Get His Popularity Back?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1313988",
+        "published_date": "2026-10-24"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 8,
+      "direction": "down",
+      "answer": "NORTH",
+      "clue": "___ Korean leader Kim Jong Un inaugurates new bridge with China, seeks stronger ties",
+      "topic": "current_affairs",
+      "source": {
+        "title": "North Korean leader Kim Jong Un inaugurates new bridge with China, seeks stronger ties",
+        "url": "https://newsonair.gov.in/north-korean-leader-kim-jong-un-inaugurates-new-bridge-with-china-seeks-stronger-ties/",
+        "published_date": "2026-10-24"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 2,
+      "direction": "down",
+      "answer": "NIHAT",
+      "clue": "Aditya will face Azerbaijan\u2019s ___ Gasimov in the semifinals.",
+      "topic": "sports",
+      "source": {
+        "title": "Aditya assures India\u2019s first men\u2019s medal at World Boxing U-19 Championships",
+        "url": "https://newsonair.gov.in/aditya-assures-indias-first-mens-medal-at-world-boxing-u-19-championships/",
+        "published_date": "2026-10-24"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "DIRECTORS",
+      "clue": "Health Secretaries and ___ of Heath Services of all States and UTs",
+      "topic": "current_affairs",
+      "source": {
+        "title": "DGHS warns against reuse of single-use medical devices",
+        "url": "https://newsonair.gov.in/dghs-warns-against-reuse-of-single-use-medical-devices/",
+        "published_date": "2026-10-24"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 6,
+      "direction": "across",
+      "answer": "DOHA",
+      "clue": "The sixth edition of the Asian Para Games will be held in ___ in 2030.",
+      "topic": "sports",
+      "source": {
+        "title": "India shine at Asian Para Games 2026 with record 114-medal haul",
+        "url": "https://newsonair.gov.in/india-shine-at-asian-para-games-2026-with-record-114-medal-haul/",
+        "published_date": "2026-10-24"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 6,
+      "col": 7,
+      "direction": "down",
+      "answer": "OPEN",
+      "clue": "P V Sindhu enters French ___ final after hard-fought semifinal win over Hina Akechi",
+      "topic": "sports",
+      "source": {
+        "title": "P V Sindhu enters French Open final after hard-fought semifinal win over Hina Akechi",
+        "url": "https://newsonair.gov.in/p-v-sindhu-enters-french-open-final-after-hard-fought-semifinal-win-over-hina-akechi/",
+        "published_date": "2026-10-24"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "BHUVAN",
+      "clue": "Waiting Hai: 5 Reasons To Watch Divyenndu & ___ Arora\u2019s Crime Comedy Series On Prime Video",
+      "topic": "entertainment",
+      "source": {
+        "title": "Waiting Hai: 5 Reasons To Watch Divyenndu & Bhuvan Arora\u2019s Crime Comedy Series On Prime Video",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1313972",
+        "published_date": "2026-10-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "BHUVAN"
+        },
+        {
+          "word": "7D",
+          "guess": "OPEN"
+        },
+        {
+          "word": "4D",
+          "guess": "NIHAT"
+        },
+        {
+          "word": "6A",
+          "guess": "DOHA"
+        },
+        {
+          "word": "3D",
+          "guess": "NORTH"
+        },
+        {
+          "word": "2D",
+          "guess": "SOMEONE"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "BHUVAN"
+        },
+        {
+          "word": "7D",
+          "guess": "OPEN"
+        },
+        {
+          "word": "3D",
+          "guess": "NORTH"
+        },
+        {
+          "word": "2D",
+          "guess": "SOMEONE"
+        },
+        {
+          "word": "5A",
+          "guess": "AFTERWARD"
+        },
+        {
+          "word": "4D",
+          "guess": "FIRST"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "BHUVAN"
+        },
+        {
+          "word": "7D",
+          "guess": "OPEN"
+        },
+        {
+          "word": "1A",
+          "guess": "MISSION"
+        },
+        {
+          "word": "5A",
+          "guess": "DIRECTORS"
+        },
+        {
+          "word": "3D",
+          "guess": "NORTH"
+        },
+        {
+          "word": "2D",
+          "guess": "SOMEONE"
+        },
+        {
+          "word": "4D",
+          "guess": "FIRST"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

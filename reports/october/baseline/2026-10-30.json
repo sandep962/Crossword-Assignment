@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-10-30",
+  "news_date": "2026-10-30",
+  "grid": [
+    "#BHANWALA",
+    "#H######A",
+    "#A###B##R",
+    "#R##KELLY",
+    "JAIN#C##A",
+    "#T###H##V",
+    "#I#PHAR#I",
+    "#####R##R",
+    "#PATRICK#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 2,
+      "direction": "across",
+      "answer": "BHANWALA",
+      "clue": "Manisha ___ wins historic Gold at senior world championship",
+      "topic": "sports",
+      "source": {
+        "title": "Manisha Bhanwala wins historic Gold at senior world championship",
+        "url": "https://www.siasat.com/manisha-bhanwala-wins-historic-gold-at-senior-world-championship-3567383/",
+        "published_date": "2026-10-30"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "answer": "BHARATI",
+      "clue": "Prasar ___ Wins ABU Broadcast Engineering Excellence Award 2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Prasar Bharati Wins ABU Broadcast Engineering Excellence Award 2026",
+        "url": "https://newsonair.gov.in/prasar-bharati-wins-abu-broadcast-engineering-excellence-award-2026/",
+        "published_date": "2026-10-30"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "AARYAVIR",
+      "clue": "New Delhi: Anvay Dravid and ___ Sehwag",
+      "topic": "sports",
+      "source": {
+        "title": "Sons of Dravid, Sehwag make it to U19 cricket team for Asia Cup",
+        "url": "https://www.siasat.com/sons-of-dravid-sehwag-make-it-to-u19-cricket-team-for-asia-cup-3567357/",
+        "published_date": "2026-10-30"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 6,
+      "direction": "down",
+      "answer": "BECHARI",
+      "clue": "Shraddha Kapoor Is No ___ In A Nauvari \u2013 Dances To Aasmaan Ka Mandap",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eetha Trailer Review: Shraddha Kapoor Is No Bechari In A Nauvari \u2013 Dances To Aasmaan Ka Mandap, Chaand Ki Light, Hawaaon Ka Speaker!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1313822",
+        "published_date": "2026-10-30"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 4,
+      "col": 5,
+      "direction": "across",
+      "answer": "KELLY",
+      "clue": "___ Preston, Dakota Fanning , and Spencer Breslin.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Cat In The Hat Worldwide Box Office: Here\u2019s How Much It Needs To Earn To Beat The Live-Action Flop",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1315285",
+        "published_date": "2026-10-30"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 5,
+      "col": 1,
+      "direction": "across",
+      "answer": "JAIN",
+      "clue": "They are Renuka Kanchan, Krishnamurty Mishra, Virendra Singh Rajput, Mamta ___ and Ashita Shrivastava.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SC Collegium approves\u00a0 names of 11 HC judges for Chhattisgarh and Madhya Pradesh",
+        "url": "https://newsonair.gov.in/sc-collegium-approves-names-of-11-hc-judges-for-chhattisgarh-and-madhya-pradesh/",
+        "published_date": "2026-10-30"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 4,
+      "direction": "across",
+      "answer": "PHAR",
+      "clue": "PEN Marudhar is handling its all-India distribution, while ___ Films is the overseas distributor.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Gunmaaster G9: Romantic Track \u2018Dard E Dil\u2019 Featuring Emraan Hashmi & Genelia Deshmukh Unveiled!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1315327",
+        "published_date": "2026-10-30"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "PATRICK",
+      "clue": "___ Stewart Passes Away At 86",
+      "topic": "entertainment",
+      "source": {
+        "title": "Patrick Stewart Passes Away At 86: Top Movies & TV Shows To Remember The X-Men & Star Trek Legend!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1315221",
+        "published_date": "2026-10-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BECHARI"
+        },
+        {
+          "word": "1D",
+          "guess": "BHARATI"
+        },
+        {
+          "word": "1A",
+          "guess": "BHANWALA"
+        },
+        {
+          "word": "2D",
+          "guess": "AARYAVIR"
+        },
+        {
+          "word": "7A",
+          "guess": "PATRICK"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "PHAR"
+        },
+        {
+          "word": "3D",
+          "guess": "BECHARI"
+        },
+        {
+          "word": "1D",
+          "guess": "BHARATI"
+        },
+        {
+          "word": "1A",
+          "guess": "BHANWALA"
+        },
+        {
+          "word": "4A",
+          "guess": "KELLY"
+        },
+        {
+          "word": "7A",
+          "guess": "PATRICK"
+        },
+        {
+          "word": "5A",
+          "guess": "WARM"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "JAIN"
+        },
+        {
+          "word": "3D",
+          "guess": "BECHARI"
+        },
+        {
+          "word": "1D",
+          "guess": "BHARATI"
+        },
+        {
+          "word": "1A",
+          "guess": "BHANWALA"
+        },
+        {
+          "word": "7A",
+          "guess": "PATRICK"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

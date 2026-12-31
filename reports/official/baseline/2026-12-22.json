@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline/2026-12-22",
+  "news_date": "2026-12-22",
+  "grid": [
+    "#####L#K#",
+    "R###DADA#",
+    "A##T#N#M#",
+    "KARYAKRAM",
+    "U##U#A#L#",
+    "L##T#####",
+    "###YOUTH#",
+    "###U#####",
+    "#JONATHAN"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "LANKA",
+      "clue": "India and Sri ___ call for mutually beneficial economic partnership",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India and Sri Lanka call for mutually beneficial economic partnership",
+        "url": "https://newsonair.gov.in/india-and-sri-lanka-call-for-mutually-beneficial-economic-partnership/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 8,
+      "direction": "down",
+      "answer": "KAMAL",
+      "clue": "Launching of CM ___ Yojana marks celebration of self-reliance of Nari Shakti, says PM Modi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Launching of CM Kamal Yojana marks celebration of self-reliance of Nari Shakti, says PM Modi",
+        "url": "https://newsonair.gov.in/pm-releases-first-instalment-installment-of-rs-10000-under-cm-kamal-yojana-in-varanasi-to-promote-womens-economic-empowerment/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "RAKUL",
+      "clue": "___ Preet Singh, Sonal Jha and Vivek Oberoi.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana Hindi Box Office Day 47: Hits The 850 Crore Milestone, To Wrap Up As 3rd Highest-Grossing Hindi Film",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1330476",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 2,
+      "col": 5,
+      "direction": "across",
+      "answer": "DADA",
+      "clue": "Even after Nandamuri Balakrishna\u2019s ___ releases this Thursday (December 24)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Idupu Kayitham Box Office Collection Day 11: Holds Strong On 2nd Monday, Beats Nari Nari Naduma Murari",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1330492",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 4,
+      "direction": "down",
+      "answer": "TYUTYUN",
+      "clue": "defeating Kazakhstan\u2019s Andrey ___ 142-140 in the final.",
+      "topic": "sports",
+      "source": {
+        "title": "Archery: India tops medal tally at Asian Youth Championships 2026",
+        "url": "https://newsonair.gov.in/archery-india-tops-medal-tally-at-asian-youth-championships-2026/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "KARYAKRAM",
+      "clue": "at the Nari Samman ___ in Varanasi, Uttar Pradesh.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trade pacts with Canada, US and EU to boost export opportunities for Indian artisans: PM Modi",
+        "url": "https://newsonair.gov.in/trade-pacts-with-canada-us-and-eu-to-boost-export-opportunities-for-indian-artisans-pm-modi/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 4,
+      "direction": "across",
+      "answer": "YOUTH",
+      "clue": "Khelo India ___ Games conclude with Maharashtra clinching its fourth consecutive championship title",
+      "topic": "sports",
+      "source": {
+        "title": "Khelo India Youth Games conclude with Maharashtra clinching its fourth consecutive championship title",
+        "url": "https://newsonair.gov.in/khelo-india-youth-games-conclude-with-maharashtra-clinching-its-fourth-consecutive-championship-title/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "JONATHAN",
+      "clue": "The movie was directed by ___ Levine and written by Nick Santora.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mr Irrelevant Worldwide Box Office: Can David Corenswet\u2019s Sports Biography Outgross His DCU Hit, Superman?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1330467",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "2D",
+          "guess": "KAMAL"
+        },
+        {
+          "word": "5D",
+          "guess": "TYUTYUN"
+        },
+        {
+          "word": "7A",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "DADA"
+        },
+        {
+          "word": "8A",
+          "guess": "JONATHAN"
+        },
+        {
+          "word": "1D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "2D",
+          "guess": "KAMAL"
+        },
+        {
+          "word": "7A",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "3D",
+          "guess": "RAKUL"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "2D",
+          "guess": "KAMAL"
+        },
+        {
+          "word": "7A",
+          "guess": "YOUTH"
+        },
+        {
+          "word": "6A",
+          "guess": "KARYAKRAM"
+        },
+        {
+          "word": "8A",
+          "guess": "DIALOGUE"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

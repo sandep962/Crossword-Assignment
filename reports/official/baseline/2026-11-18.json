@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-11-18",
+  "news_date": "2026-11-18",
+  "grid": [
+    "L########",
+    "ANIMATION",
+    "N########",
+    "KONG#BRAD",
+    "A##A###R#",
+    "###N###A#",
+    "DANGAL#B#",
+    "###T###I#",
+    "BALENDRA#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "LANKA",
+      "clue": "including the ___ episodes, Hanuman\u2019s chapters, and the final battle, are concentrated in Ramayana: Part 2.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: Has Ramayana Already Recovered 100% Of Its Budget? [Fact Check]",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1320754",
+        "published_date": "2026-11-18"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "ANIMATION",
+      "clue": "___ segment is one of the highlights of IFFI 2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Animation segment is one of the highlights of\u00a0 IFFI 2026",
+        "url": "https://newsonair.gov.in/animation-segment-is-one-of-the-highlights-of-iffi-2026/",
+        "published_date": "2026-11-18"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "KONG",
+      "clue": "Lakshya Sen and K Srikanth advance to Men\u2019s Singles second round of Hong ___ Super 500",
+      "topic": "sports",
+      "source": {
+        "title": "Badminton: Lakshya Sen and K Srikanth advance to Men\u2019s Singles second round of Hong Kong Super 500",
+        "url": "https://newsonair.gov.in/badminton-indian-shuttler-lakshya-sen-advances-to-second-round-of-mens-singles-of-hong-kong-super/",
+        "published_date": "2026-11-18"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 4,
+      "col": 4,
+      "direction": "down",
+      "answer": "GANGTE",
+      "clue": "An angry ___ confronted Soueidan on the pitch",
+      "topic": "sports",
+      "source": {
+        "title": "India complains to AFC over racist gesture by Palestine player",
+        "url": "https://www.siasat.com/india-complains-to-afc-over-racist-gesture-by-palestine-player-3580178/",
+        "published_date": "2026-11-18"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 6,
+      "direction": "across",
+      "answer": "BRAD",
+      "clue": "featuring ___ Pitt in the lead role.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Heart Of The Beast Worldwide Box Office: Surpasses Lifetime Total Of Denzel Washington\u2019s 2023 Action-Thriller",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1320779",
+        "published_date": "2026-11-18"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 8,
+      "direction": "down",
+      "answer": "ARABIA",
+      "clue": "Saudi ___ begins 15 pc Saudisation quota for 12 sports professions",
+      "topic": "sports",
+      "source": {
+        "title": "Saudi Arabia begins 15 pc Saudisation quota for 12 sports professions",
+        "url": "https://www.siasat.com/saudi-begins-15-pc-saudisation-quota-for-12-sports-professions-3580844/",
+        "published_date": "2026-11-18"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "DANGAL",
+      "clue": "the film is the third Bollywood film to hit this milestone after ___ and Dhurandhar 2.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana Worldwide Box Office Day 13: Delivers Not One, Not Two, But Three Major Milestones \u2013 Next Huge Target 218 Crore Away!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1320760",
+        "published_date": "2026-11-18"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "BALENDRA",
+      "clue": "Nepal: Indian Ambassador discusses forthcoming high-level visit with PM ___ Shah",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nepal: Indian Ambassador discusses forthcoming high-level visit with PM Balendra Shah",
+        "url": "https://newsonair.gov.in/nepal-indian-ambassador-discusses-forthcoming-high-level-visit-with-pm-balendra-shah/",
+        "published_date": "2026-11-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "KONG"
+        },
+        {
+          "word": "4D",
+          "guess": "GANGTE"
+        },
+        {
+          "word": "8A",
+          "guess": "BALENDRA"
+        },
+        {
+          "word": "6D",
+          "guess": "ARABIA"
+        },
+        {
+          "word": "2A",
+          "guess": "ANIMATION"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "DANGAL"
+        },
+        {
+          "word": "1D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "3A",
+          "guess": "KONG"
+        },
+        {
+          "word": "8A",
+          "guess": "BALENDRA"
+        },
+        {
+          "word": "6D",
+          "guess": "ARABIA"
+        },
+        {
+          "word": "2A",
+          "guess": "ANIMATION"
+        },
+        {
+          "word": "5A",
+          "guess": "BRAD"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "KONG"
+        },
+        {
+          "word": "8A",
+          "guess": "BALENDRA"
+        },
+        {
+          "word": "6D",
+          "guess": "ARABIA"
+        },
+        {
+          "word": "2A",
+          "guess": "ANIMATION"
+        },
+        {
+          "word": "7A",
+          "guess": "SHAPES"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": false
+    }
+  ]
+}

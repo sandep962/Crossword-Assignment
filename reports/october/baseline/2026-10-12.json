@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-10-12",
+  "news_date": "2026-10-12",
+  "grid": [
+    "##A##M##C",
+    "M#R##E##H",
+    "U#U##D##A",
+    "RANCHI##R",
+    "M##E#C##T",
+    "U##N#A##E",
+    "#SETTLE#R",
+    "###R####E",
+    "AHMEDABAD"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "ARUN",
+      "clue": "due to ongoing construction work at the ___ Jaitley Stadium here.",
+      "topic": "sports",
+      "source": {
+        "title": "BCCI denies reports of India-Sri Lanka ODI shifting to Ahmedabad",
+        "url": "https://www.siasat.com/bcci-denies-reports-of-india-sri-lanka-odi-shifting-to-ahmedabad-3556579/",
+        "published_date": "2026-10-12"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "answer": "MEDICAL",
+      "clue": "\u2026 package rates for international patients visiting India on ___ and Ayush Visas.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Centre urges States and UTs to ensure prominent display of rates at clinical establishments",
+        "url": "https://newsonair.gov.in/centre-urges-states-and-uts-to-ensure-prominent-display-of-rates-at-clinical-establishments/",
+        "published_date": "2026-10-12"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "CHARTERED",
+      "clue": "which included representatives from the Institute of ___ Accountants of India",
+      "topic": "current_affairs",
+      "source": {
+        "title": "JPC deliberates with stakeholders on FCRA",
+        "url": "https://newsonair.gov.in/jpc-deliberates-with-stakeholders-on-fcra/",
+        "published_date": "2026-10-12"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "MURMU",
+      "clue": "President ___ appoints Governors in six states",
+      "topic": "current_affairs",
+      "source": {
+        "title": "President Murmu appoints Governors in six states",
+        "url": "https://newsonair.gov.in/president-murmu-appoints-governors-in-six-states/",
+        "published_date": "2026-10-12"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "RANCHI",
+      "clue": "the West Indies beat India by six wickets in ___ to level the series.",
+      "topic": "sports",
+      "source": {
+        "title": "India beat West Indies by 14 runs in third T20I, take 2-1 lead in five-match series",
+        "url": "https://newsonair.gov.in/india-beat-west-indies-by-14-runs-in-third-t20i-take-2-1-lead-in-five-match-series/",
+        "published_date": "2026-10-12"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 4,
+      "direction": "down",
+      "answer": "CENTRE",
+      "clue": "___ decides to cap Cancer drug margins at 30%",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Centre decides to cap Cancer drug margins at 30%",
+        "url": "https://newsonair.gov.in/centre-decides-to-cap-cancer-drug-margins-at-30/",
+        "published_date": "2026-10-12"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 2,
+      "direction": "across",
+      "answer": "SETTLE",
+      "clue": "Comedy Films ___ Out Of The Top 5 Comedy and ensemble biggies \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: Highest Grossing Bollywood Films Of 2026 In North America \u2013 Drishyam 3, Mirzapur The Movie & Hanuman Ansh Enter Top 5 Spots!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1311820",
+        "published_date": "2026-10-12"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "AHMEDABAD",
+      "clue": "BRICS Traditional and Indigenous Sports Demonstration Games 2026 inaugurated in ___",
+      "topic": "sports",
+      "source": {
+        "title": "BRICS Traditional and Indigenous Sports Demonstration Games 2026 inaugurated in Ahmedabad",
+        "url": "https://newsonair.gov.in/brics-traditional-and-indigenous-sports-demonstration-games-2026-inaugurated-in-ahmedabad/",
+        "published_date": "2026-10-12"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "RANCHI"
+        },
+        {
+          "word": "1D",
+          "guess": "ARUN"
+        },
+        {
+          "word": "4D",
+          "guess": "MURMU"
+        },
+        {
+          "word": "6D",
+          "guess": "CENTRE"
+        },
+        {
+          "word": "8A",
+          "guess": "AHMEDABAD"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SETTLE"
+        },
+        {
+          "word": "4D",
+          "guess": "MURMU"
+        },
+        {
+          "word": "6D",
+          "guess": "CENTRE"
+        },
+        {
+          "word": "8A",
+          "guess": "AHMEDABAD"
+        },
+        {
+          "word": "2D",
+          "guess": "CONTROL"
+        },
+        {
+          "word": "1D",
+          "guess": "FILM"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "CHARTERED"
+        },
+        {
+          "word": "2D",
+          "guess": "MEDICAL"
+        },
+        {
+          "word": "8A",
+          "guess": "AHMEDABAD"
+        },
+        {
+          "word": "4D",
+          "guess": "MURMU"
+        },
+        {
+          "word": "6D",
+          "guess": "CENTRE"
+        },
+        {
+          "word": "1D",
+          "guess": "FILM"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

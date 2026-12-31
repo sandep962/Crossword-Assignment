@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-10-21",
+  "news_date": "2026-10-21",
+  "grid": [
+    "#K#SINGH#",
+    "#I#H####P",
+    "#N#E##D#U",
+    "AGREEMENT",
+    "###T##F#I",
+    "###A##E#N",
+    "#GOLD#N##",
+    "######C##",
+    "###LIVELY"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "answer": "KING",
+      "clue": "with Ramayana and ___ still to come.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Exclusive Interview: Drishyam 3 Writer Aamil Keeyan Khan Talks About The Franchise & If There Will Be A Drishyam 4, \u201cSam Aur Drishyam Ki Kahani Ko Dafan Kar Dena Chahiye\u2026!\u201d",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1312702",
+        "published_date": "2026-10-21"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 4,
+      "direction": "across",
+      "answer": "SINGH",
+      "clue": "Agriculture Minister Shivraj ___ Chouhan to Launch Nationwide \u2018Khet Bachao Abhiyan\u2013Rabi 2026\u2019 Tomorrow",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Agriculture Minister Shivraj Singh Chouhan to Launch Nationwide \u2018Khet Bachao Abhiyan\u2013Rabi 2026\u2019 Tomorrow",
+        "url": "https://newsonair.gov.in/agriculture-minister-shivraj-singh-chouhan-to-launch-nationwide-khet-bachao-abhiyan-rabi-2026-tomorrow/",
+        "published_date": "2026-10-21"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "answer": "SHEETAL",
+      "clue": "Armless compound archer ___ Devi, who is on course for multiple medals as well",
+      "topic": "sports",
+      "source": {
+        "title": "Asian Para Games: Athletes take India to 5th spot with 18 medals",
+        "url": "https://www.siasat.com/asian-para-games-athletes-take-india-to-5th-spot-with-18-medals-3562144/",
+        "published_date": "2026-10-21"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "PUTIN",
+      "clue": "___ Agrees to Resume Trilateral Talks with US and Ukraine to End War",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Putin Agrees to Resume Trilateral Talks with US and Ukraine to End War",
+        "url": "https://newsonair.gov.in/putin-agrees-to-resume-trilateral-talks-with-us-and-ukraine-to-end-war/",
+        "published_date": "2026-10-21"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 7,
+      "direction": "down",
+      "answer": "DEFENCE",
+      "clue": "MoS ___ Sanjay Seth Accuses Opposition of Misleading Youth and Destabilising Economy",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MoS Defence Sanjay Seth Accuses Opposition of Misleading Youth and Destabilising Economy",
+        "url": "https://newsonair.gov.in/mos-defence-sanjay-seth-accuses-opposition-of-misleading-youth-and-destabilising-economy/",
+        "published_date": "2026-10-21"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "AGREEMENT",
+      "clue": "technological cooperation and opportunities under the India-EU Free Trade ___ negotiations.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Commerce Minister Piyush Goyal to Visit Germany and the Netherlands",
+        "url": "https://newsonair.gov.in/commerce-minister-piyush-goyal-to-visit-germany-and-the-netherlands/",
+        "published_date": "2026-10-21"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 2,
+      "direction": "across",
+      "answer": "GOLD",
+      "clue": "India Clinch 27 Medals, Including 5 ___, on Day 3 of Asian Para Games",
+      "topic": "sports",
+      "source": {
+        "title": "India Clinch 27 Medals, Including 5 Gold, on Day 3 of Asian Para Games",
+        "url": "https://newsonair.gov.in/india-clinch-27-medals-including-5-gold-on-day-3-of-asian-para-games/",
+        "published_date": "2026-10-21"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 4,
+      "direction": "across",
+      "answer": "LIVELY",
+      "clue": "The latest release is still far away from surpassing the Blake ___ starrer thriller.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Verity Worldwide Box Office: Dakota Johnson\u2019s Thriller Becomes Colleen Hoover\u2019s 2nd Biggest Adaptation \u2014 How Far Is It From #1?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1313380",
+        "published_date": "2026-10-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "GOLD"
+        },
+        {
+          "word": "2A",
+          "guess": "SINGH"
+        },
+        {
+          "word": "2D",
+          "guess": "SHEETAL"
+        },
+        {
+          "word": "4D",
+          "guess": "DEFENCE"
+        },
+        {
+          "word": "3D",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "1D",
+          "guess": "ADIL"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "SINGH"
+        },
+        {
+          "word": "6A",
+          "guess": "GOLD"
+        },
+        {
+          "word": "7A",
+          "guess": "LIVELY"
+        },
+        {
+          "word": "4D",
+          "guess": "DEFENCE"
+        },
+        {
+          "word": "3D",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "1D",
+          "guess": "KING"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "GOLD"
+        },
+        {
+          "word": "2A",
+          "guess": "SINGH"
+        },
+        {
+          "word": "4D",
+          "guess": "DEFENCE"
+        },
+        {
+          "word": "5A",
+          "guess": "AGREEMENT"
+        },
+        {
+          "word": "3D",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

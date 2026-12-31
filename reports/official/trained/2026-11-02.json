@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-02",
+  "news_date": "2026-11-02",
+  "grid": [
+    "#OPEN###S",
+    "##A##MODI",
+    "##R##U##N",
+    "GATHERING",
+    "E#H##A##H",
+    "O#A##S###",
+    "R#V#DUBAI",
+    "G#I######",
+    "E########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 2,
+      "direction": "across",
+      "answer": "OPEN",
+      "clue": "Hylo ___ 2026: Lakshya Sen & PV Sindhu win Men\u2019s and Women\u2019s Singles titles",
+      "topic": "sports",
+      "source": {
+        "title": "Hylo Open 2026: Lakshya Sen & PV Sindhu win Men\u2019s and Women\u2019s Singles titles",
+        "url": "https://newsonair.gov.in/hylo-open-2026-lakshya-sen-pv-sindhu-win-mens-and-womens-singles-titles/",
+        "published_date": "2026-11-02"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "PARTHAVI",
+      "clue": "It also stars Yuvina ___, Raja Prajwal, Nivetha Pethuraj, and others.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Aadarsha Kutumbam House No: 47 Box Office Day 3: Lags Behind F3: Fun And Frustration\u2019s Opening Weekend By 26%",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1314993",
+        "published_date": "2026-11-02"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "SINGH",
+      "clue": "Asian Hockey Championship: Harmanpreet ___ hat-trick helps India beat Malaysia 4-2",
+      "topic": "sports",
+      "source": {
+        "title": "Asian Hockey Championship: Harmanpreet Singh hat-trick helps India beat Malaysia 4-2",
+        "url": "https://newsonair.gov.in/asian-hockey-championship-harmanpreet-singh-hat-trick-helps-india-beat-malaysia-4-2/",
+        "published_date": "2026-11-02"
+      }
+    },
+    {
+      "id": "4A",
+      "row": 2,
+      "col": 6,
+      "direction": "across",
+      "answer": "MODI",
+      "clue": "India manages high growth rate amid unprecedented global challenges, says PM ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India manages high growth rate amid unprecedented global challenges, says PM Modi",
+        "url": "https://newsonair.gov.in/pm-modi-says-indias-solar-energy-journey-is-opening-up-new-opportunities/",
+        "published_date": "2026-11-02"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 6,
+      "direction": "down",
+      "answer": "MURASU",
+      "clue": "Odisha steps up evacuation and disaster preparedness measures in wake of Cyclone ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Odisha steps up evacuation and disaster preparedness measures in wake of Cyclone Murasu",
+        "url": "https://newsonair.gov.in/odisha-steps-up-evacuation-and-disaster-preparedness-measures-in-wake-of-cyclone-murasu/",
+        "published_date": "2026-11-02"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "GATHERING",
+      "clue": "Speaking at HSBC India\u2019s Third Annual Financial Inclusion ___ in Mumbai",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Capital expenditure remains important part of\u00a0 govt\u2019s growth strategy: FM Sitharaman",
+        "url": "https://newsonair.gov.in/capital-expenditure-remains-important-part-of-govts-growth-strategy-fm-sitharaman/",
+        "published_date": "2026-11-02"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 1,
+      "direction": "down",
+      "answer": "GEORGE",
+      "clue": "regardless of how Lewis Hamilton and his Mercedes teammate ___ Russell performed.",
+      "topic": "sports",
+      "source": {
+        "title": "\u2060Italian Kimi Antonelli becomes Formula One\u2019s youngest world champion \u2060at 20 years",
+        "url": "https://newsonair.gov.in/%e2%81%a0italian-kimi-antonelli-becomes-formula-ones-youngest-world-champion-%e2%81%a0at-20-years/",
+        "published_date": "2026-11-02"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 5,
+      "direction": "across",
+      "answer": "DUBAI",
+      "clue": "___ announces two initiatives to enhance tourism",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Dubai announces two initiatives to enhance tourism",
+        "url": "https://newsonair.gov.in/dubai-announces-two-initiatives-to-enhance-tourism/",
+        "published_date": "2026-11-02"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SINGH"
+        },
+        {
+          "word": "5D",
+          "guess": "GEORGE"
+        },
+        {
+          "word": "4A",
+          "guess": "MODI"
+        },
+        {
+          "word": "4D",
+          "guess": "MURASU"
+        },
+        {
+          "word": "6A",
+          "guess": "DUBAI"
+        },
+        {
+          "word": "1A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SINGH"
+        },
+        {
+          "word": "2D",
+          "guess": "PARTHAVI"
+        },
+        {
+          "word": "4A",
+          "guess": "MODI"
+        },
+        {
+          "word": "1A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "4D",
+          "guess": "MURASU"
+        },
+        {
+          "word": "6A",
+          "guess": "DUBAI"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SINGH"
+        },
+        {
+          "word": "5A",
+          "guess": "GATHERING"
+        },
+        {
+          "word": "4A",
+          "guess": "MODI"
+        },
+        {
+          "word": "4D",
+          "guess": "MURASU"
+        },
+        {
+          "word": "6A",
+          "guess": "DUBAI"
+        },
+        {
+          "word": "1A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-11-22",
+  "news_date": "2026-11-22",
+  "grid": [
+    "ANUPAMA#S",
+    "####S###P",
+    "F###I#C#A",
+    "O#PRAVEEN",
+    "R###N#N#I",
+    "U##B##T#S",
+    "MANOHAR#H",
+    "###Y##E##",
+    "###S#####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "ANUPAMA",
+      "clue": "___ Ramachandran retains IBSF World Women\u2019s Snooker title",
+      "topic": "sports",
+      "source": {
+        "title": "Anupama Ramachandran retains IBSF World Women\u2019s Snooker title",
+        "url": "https://newsonair.gov.in/anupama-ramachandran-retains-ibsf-world-womens-snooker-title/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "ASIAN",
+      "clue": "India thrash Thailand 7-0 to register third consecutive win in Women\u2019s ___ Champions Trophy",
+      "topic": "sports",
+      "source": {
+        "title": "India thrash Thailand 7-0 to register third consecutive win in Women\u2019s Asian Champions Trophy",
+        "url": "https://newsonair.gov.in/india-thrash-thailand-7-0-to-register-third-consecutive-win-in-womens-asian-champions-trophy/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "SPANISH",
+      "clue": "___ film producer Silvia Carvalho appreciates IFFI for showcasing diverse cinematic narratives",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Spanish film producer Silvia Carvalho appreciates IFFI for showcasing diverse cinematic narratives",
+        "url": "https://newsonair.gov.in/spanish-film-producer-silvia-carvalho-appreciates-iffi-for-showcasing-diverse-cinematic-narratives/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 1,
+      "direction": "down",
+      "answer": "FORUM",
+      "clue": "First SCO Civilisational Dialogue ___ adopts \u2018Indraprastha Communiqu\u00e9\u2019 to strengthen cultural cooperation",
+      "topic": "current_affairs",
+      "source": {
+        "title": "First SCO Civilisational Dialogue Forum adopts \u2018Indraprastha Communiqu\u00e9\u2019 to strengthen cultural cooperation",
+        "url": "https://newsonair.gov.in/first-sco-civilisational-dialogue-forum-adopts-indraprastha-communique-to-strengthen-cultural-cooperation/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 7,
+      "direction": "down",
+      "answer": "CENTRE",
+      "clue": "___ aims to expand India\u2019s textile market to 350 billion dollars by 2030-31",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Centre aims to expand India\u2019s textile market to 350 billion dollars by 2030-31, says Union Minister Giriraj Singh",
+        "url": "https://newsonair.gov.in/centre-aims-to-expand-indias-textile-market-to-350-billion-dollars-by-2030-31-says-union-minister-giriraj-singh/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "PRAVEEN",
+      "clue": "Directed by ___ Vijay, the film also stars Mysskin in a pivotal role.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sathyavan Savithiri Box Office: Keerthy Suresh\u2019s Film Fails To Match Revolver Rita\u2019s Opening Day In 2 Days",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1321913",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 6,
+      "col": 4,
+      "direction": "down",
+      "answer": "BOYS",
+      "clue": "India\u2019s ___\u2019 Under-19 team enters semifinals at ITTF World Youth Championships in Istanbul",
+      "topic": "sports",
+      "source": {
+        "title": "India\u2019s Boys\u2019 Under-19 team enters semifinals at ITTF World Youth Championships in Istanbul",
+        "url": "https://newsonair.gov.in/indias-boys-under-19-team-enters-semifinals-at-ittf-world-youth-championships-in-istanbul/",
+        "published_date": "2026-11-22"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "answer": "MANOHAR",
+      "clue": "As time passes, she forms a close friendship with ___ and learns about his past.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Haiku Movie Review: A Rather Cumbersome Route To Just Answer \u2018Hum Aapke Hain Koun\u2019",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1320630",
+        "published_date": "2026-11-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "FORUM"
+        },
+        {
+          "word": "2D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "7D",
+          "guess": "BOYS"
+        },
+        {
+          "word": "3D",
+          "guess": "SPANISH"
+        },
+        {
+          "word": "1A",
+          "guess": "ANUPAMA"
+        },
+        {
+          "word": "5D",
+          "guess": "CENTRE"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "FORUM"
+        },
+        {
+          "word": "8A",
+          "guess": "MANOHAR"
+        },
+        {
+          "word": "2D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "6A",
+          "guess": "PRAVEEN"
+        },
+        {
+          "word": "7D",
+          "guess": "BOYS"
+        },
+        {
+          "word": "3D",
+          "guess": "SPANISH"
+        },
+        {
+          "word": "1A",
+          "guess": "ANUPAMA"
+        },
+        {
+          "word": "5D",
+          "guess": "CENTRE"
+        }
+      ],
+      "words_solved": 8,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "FORUM"
+        },
+        {
+          "word": "2D",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "7D",
+          "guess": "BOYS"
+        },
+        {
+          "word": "1A",
+          "guess": "ANUPAMA"
+        },
+        {
+          "word": "3D",
+          "guess": "SPANISH"
+        },
+        {
+          "word": "5D",
+          "guess": "CENTRE"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

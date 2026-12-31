@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-12-08",
+  "news_date": "2026-12-08",
+  "grid": [
+    "####KHELO",
+    "CINDA####",
+    "A###S####",
+    "S#SCHOOL#",
+    "T#U#M##E#",
+    "I#M#I##A#",
+    "N#M#R##G#",
+    "G#I####U#",
+    "##T#GIVEN"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 5,
+      "direction": "across",
+      "answer": "KHELO",
+      "clue": "Mandaviya, chaired the ___ India National Conclave for Sports Academies in New Delhi today.",
+      "topic": "sports",
+      "source": {
+        "title": "Govt to establish 1000 accredited academies for athletes across the country",
+        "url": "https://newsonair.gov.in/govt-to-establish-1000-accredited-academies-for-athletes-across-the-country/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "KASHMIR",
+      "clue": "Jammu and ___ win fifth Indian Deaf Cricket Association National Championship in New Delhi",
+      "topic": "sports",
+      "source": {
+        "title": "Jammu and Kashmir win fifth Indian Deaf Cricket Association National Championship in New Delhi",
+        "url": "https://newsonair.gov.in/jammu-and-kashmir-win-fifth-indian-deaf-cricket-association-national-championship-in-new-delhi/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "CINDA",
+      "clue": "Did ___ Canning Leave Mabel Mora A Murder Clue Disguised As A Frozen Egg?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Only Murders In The Building Season 6: Did Cinda Canning Leave Mabel Mora A Murder Clue Disguised As A Frozen Egg?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1326055",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "CASTING",
+      "clue": "HBO\u2019s Harry Potter Series: Francesca Gardiner Shares Her Vision & Talks ___ Hagrid & Vernon Dursley",
+      "topic": "entertainment",
+      "source": {
+        "title": "HBO\u2019s Harry Potter Series: Francesca Gardiner Shares Her Vision & Talks Casting Hagrid & Vernon Dursley, Says \u201cWanted To Make Hogwarts Feel Real\u201d",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1326347",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "SCHOOL",
+      "clue": "The exercise began on November 25 at the Nepal Army Battle ___ in Saljhandi, Rupandehi district.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India-Nepal joint Military exercise SURYAKIRAN concludes",
+        "url": "https://newsonair.gov.in/india-nepal-joint-military-exercise-suryakiran-concludes/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 4,
+      "col": 3,
+      "direction": "down",
+      "answer": "SUMMIT",
+      "clue": "Nitin Gadkari to participate in Nepal Infrastructure ___ as Guest of Honour",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nitin Gadkari to participate in Nepal Infrastructure Summit as Guest of Honour",
+        "url": "https://newsonair.gov.in/nitin-gadkari-to-participate-in-nepal-infrastructure-summit-as-guest-of-honour/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 4,
+      "col": 8,
+      "direction": "down",
+      "answer": "LEAGUE",
+      "clue": "List A and Indian Premier ___ (IPL) in the last couple of seasons.",
+      "topic": "sports",
+      "source": {
+        "title": "\u2018Keep focus on cricket\u2019: Amit Shah tells Vaibhav Sooryavanshi",
+        "url": "https://www.siasat.com/keep-focus-on-cricket-amit-shah-tells-vaibhav-sooryavanshi-3595908/",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 9,
+      "col": 5,
+      "direction": "across",
+      "answer": "GIVEN",
+      "clue": "One game at a time: Gukesh ___ the way the match has unfolded",
+      "topic": "sports",
+      "source": {
+        "title": "Gukesh eyes momentum as World Championship enters decisive phase",
+        "url": "https://www.siasat.com/gukesh-eyes-momentum-as-world-championship-enters-decisive-phase-3596363/",
+        "published_date": "2026-12-08"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "GIVEN"
+        },
+        {
+          "word": "4D",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "3D",
+          "guess": "SUMMIT"
+        },
+        {
+          "word": "2D",
+          "guess": "CASTING"
+        },
+        {
+          "word": "1A",
+          "guess": "KHELO"
+        },
+        {
+          "word": "1D",
+          "guess": "KASHMIR"
+        },
+        {
+          "word": "2A",
+          "guess": "CINDA"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SUMMIT"
+        },
+        {
+          "word": "2D",
+          "guess": "CASTING"
+        },
+        {
+          "word": "1D",
+          "guess": "KASHMIR"
+        },
+        {
+          "word": "2A",
+          "guess": "CINDA"
+        },
+        {
+          "word": "5A",
+          "guess": "ENDED"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CASTING"
+        },
+        {
+          "word": "3A",
+          "guess": "SCHOOL"
+        },
+        {
+          "word": "3D",
+          "guess": "SUMMIT"
+        },
+        {
+          "word": "1D",
+          "guess": "KASHMIR"
+        },
+        {
+          "word": "2A",
+          "guess": "CINDA"
+        },
+        {
+          "word": "5A",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

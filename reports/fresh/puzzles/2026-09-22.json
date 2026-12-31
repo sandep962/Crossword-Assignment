@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "puzzles/2026-09-22",
+  "news_date": "2026-09-22",
+  "grid": [
+    "######M#D",
+    "A#J#L#O#H",
+    "SCALE#D#A",
+    "I#P#ASIAN",
+    "A#A#D####",
+    "D#N#E####",
+    "####R####",
+    "DADASAHEB",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "MODI",
+      "clue": "PM ___ Unveils Logo for Birth Centenary Celebrations of Sri Vishwesha Tirtha Swamiji",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi Unveils Logo for Birth Centenary Celebrations of Sri Vishwesha Tirtha Swamiji",
+        "url": "https://newsonair.gov.in/pm-modi-unveils-logo-for-birth-centenary-celebrations-of-sri-vishwesha-tirtha-swamiji/",
+        "published_date": "2026-09-22"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "DHAN",
+      "clue": "it will push Salman Khan\u2019s Prem Ratan ___ Payo out of the top 5",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office: Ranbir Kapoor\u2019s Ramayana Aims To End Salman Khan\u2019s Rule In The Biggest Diwali Openers\u2019 List After 4013 Days!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1307904",
+        "published_date": "2026-09-22"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "answer": "ASIAD",
+      "clue": "This is India\u2019s first gold medal at the ongoing ___ and overall seventh medal.",
+      "topic": "sports",
+      "source": {
+        "title": "Asian Games: Indian Women\u2019s Cricket Team Wins Country\u2019s First Gold in Aichi-Nagoya, Medal Tally Rises to 7",
+        "url": "https://newsonair.gov.in/asian-games-indian-womens-cricket-team-wins-countrys-first-gold-in-aichi-nagoya-medal-tally-rises-to-7/",
+        "published_date": "2026-09-22"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 3,
+      "direction": "down",
+      "answer": "JAPAN",
+      "clue": "India Beat ___ by Two Runs in Rain-Hit T20I in Nagoya",
+      "topic": "sports",
+      "source": {
+        "title": "India Beat Japan by Two Runs in Rain-Hit T20I in Nagoya",
+        "url": "https://newsonair.gov.in/india-beat-japan-by-two-runs-in-rain-hit-t20i-in-nagoya/",
+        "published_date": "2026-09-22"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 2,
+      "col": 5,
+      "direction": "down",
+      "answer": "LEADERS",
+      "clue": "UN Secretary-General Guterres Urges World ___ to Strengthen Cooperation and Address Global Challenges",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UN Secretary-General Guterres\u00a0Urges World Leaders to Strengthen Cooperation and Address Global Challenges",
+        "url": "https://newsonair.gov.in/un-secretary-general-guterres-urges-world-leaders-to-strengthen-cooperation-and-address-global-challenges/",
+        "published_date": "2026-09-22"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 3,
+      "col": 1,
+      "direction": "across",
+      "answer": "SCALE",
+      "clue": "\u2026 in Ayurvedic Sciences and Ayurveda Gyan Naipunya Initiative Assessment ___ Web Portal.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "11th Ayurveda Day to be Celebrated in Nagpur Tomorrow",
+        "url": "https://newsonair.gov.in/11th-ayurveda-day-to-be-celebrated-in-nagpur-tomorrow/",
+        "published_date": "2026-09-22"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 4,
+      "col": 5,
+      "direction": "across",
+      "answer": "ASIAN",
+      "clue": "India\u2019s women\u2019s cricket team wins first ___ Games gold, beats Sri Lanka by 147 runs",
+      "topic": "sports",
+      "source": {
+        "title": "India\u2019s women\u2019s cricket team wins first Asian Games gold, beats Sri Lanka by 147 runs",
+        "url": "https://newsonair.gov.in/indias-womens-cricket-team-wins-first-asian-games-gold-beats-sri-lanka-by-147-runs/",
+        "published_date": "2026-09-22"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 1,
+      "direction": "across",
+      "answer": "DADASAHEB",
+      "clue": "National Film Awards: Actor Anant Nag Honoured with ___ Phalke Award",
+      "topic": "current_affairs",
+      "source": {
+        "title": "National Film Awards: Actor Anant Nag Honoured with Dadasaheb Phalke Award; Article 370 Wins Best Feature Film",
+        "url": "https://newsonair.gov.in/president-murmu-presents-72nd-national-film-awards-at-ekta-nagar-in-gujarat/",
+        "published_date": "2026-09-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "LEADERS"
+        },
+        {
+          "word": "7A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "3D",
+          "guess": "ASIAD"
+        },
+        {
+          "word": "8A",
+          "guess": "DADASAHEB"
+        },
+        {
+          "word": "1D",
+          "guess": "MODI"
+        },
+        {
+          "word": "4D",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "LEADERS"
+        },
+        {
+          "word": "7A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "2D",
+          "guess": "DHAN"
+        },
+        {
+          "word": "8A",
+          "guess": "DADASAHEB"
+        },
+        {
+          "word": "1D",
+          "guess": "MODI"
+        },
+        {
+          "word": "4D",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "3D",
+          "guess": "ODELA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "LEADERS"
+        },
+        {
+          "word": "7A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "6A",
+          "guess": "SCALE"
+        },
+        {
+          "word": "8A",
+          "guess": "DADASAHEB"
+        },
+        {
+          "word": "1D",
+          "guess": "MODI"
+        },
+        {
+          "word": "4D",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

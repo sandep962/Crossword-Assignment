@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-10-21",
+  "news_date": "2026-10-21",
+  "grid": [
+    "SPECIAL##",
+    "#A######P",
+    "#R####G#U",
+    "#ABHIJEET",
+    "K#A###R#I",
+    "I#C###M#N",
+    "N#H###A##",
+    "GHAT##N##",
+    "##O###Y##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "answer": "SPECIAL",
+      "clue": "Supporting the ___ Intensive Revision (SIR) of electoral rolls",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MoS Defence Sanjay Seth Accuses Opposition of Misleading Youth and Destabilising Economy",
+        "url": "https://newsonair.gov.in/mos-defence-sanjay-seth-accuses-opposition-of-misleading-youth-and-destabilising-economy/",
+        "published_date": "2026-10-21"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "answer": "PARA",
+      "clue": "Asian ___ Games: India achieve spectacular podium sweep",
+      "topic": "sports",
+      "source": {
+        "title": "Asian Para Games: India achieve spectacular podium sweep, clinching gold, silver, and bronze in men\u2019s shot put F46 event",
+        "url": "https://newsonair.gov.in/asian-para-games-india-achieve-spectacular-podium-sweep-clinching-gold-silver-and-bronze-in-mens-shot-put-f46-event/",
+        "published_date": "2026-10-21"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "answer": "PUTIN",
+      "clue": "___ Agrees to Resume Trilateral Talks with US and Ukraine to End War",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Putin Agrees to Resume Trilateral Talks with US and Ukraine to End War",
+        "url": "https://newsonair.gov.in/putin-agrees-to-resume-trilateral-talks-with-us-and-ukraine-to-end-war/",
+        "published_date": "2026-10-21"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 7,
+      "direction": "down",
+      "answer": "GERMANY",
+      "clue": "Commerce Minister Piyush Goyal to Visit ___ and the Netherlands",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Commerce Minister Piyush Goyal to Visit Germany and the Netherlands",
+        "url": "https://newsonair.gov.in/commerce-minister-piyush-goyal-to-visit-germany-and-the-netherlands/",
+        "published_date": "2026-10-21"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "ABHIJEET",
+      "clue": "Naveen Sivakumar and ___ Sakhuja advanced to the semifinals.",
+      "topic": "sports",
+      "source": {
+        "title": "Asian Para Games: Athletes take India to 5th spot with 18 medals",
+        "url": "https://www.siasat.com/asian-para-games-athletes-take-india-to-5th-spot-with-18-medals-3562144/",
+        "published_date": "2026-10-21"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 3,
+      "direction": "down",
+      "answer": "BACHAO",
+      "clue": "Agriculture Minister Shivraj Singh Chouhan to Launch Nationwide \u2018Khet ___ Abhiyan\u2013Rabi 2026\u2019 Tomorrow",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Agriculture Minister Shivraj Singh Chouhan to Launch Nationwide \u2018Khet Bachao Abhiyan\u2013Rabi 2026\u2019 Tomorrow",
+        "url": "https://newsonair.gov.in/agriculture-minister-shivraj-singh-chouhan-to-launch-nationwide-khet-bachao-abhiyan-rabi-2026-tomorrow/",
+        "published_date": "2026-10-21"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 5,
+      "col": 1,
+      "direction": "down",
+      "answer": "KING",
+      "clue": "with Ramayana and ___ still to come.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Exclusive Interview: Drishyam 3 Writer Aamil Keeyan Khan Talks About The Franchise & If There Will Be A Drishyam 4, \u201cSam Aur Drishyam Ki Kahani Ko Dafan Kar Dena Chahiye\u2026!\u201d",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1312702",
+        "published_date": "2026-10-21"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 1,
+      "direction": "across",
+      "answer": "GHAT",
+      "clue": "Varanasi Set to Witness IAF Air Show at Namo ___ on October 22, 24 and 25",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Varanasi Set to Witness IAF Air Show at Namo Ghat on October 22, 24 and 25",
+        "url": "https://newsonair.gov.in/varanasi-set-to-witness-iaf-air-show-at-namo-ghat-on-october-22-24-and-25/",
+        "published_date": "2026-10-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "BACHAO"
+        },
+        {
+          "word": "8A",
+          "guess": "GHAT"
+        },
+        {
+          "word": "4D",
+          "guess": "GERMANY"
+        },
+        {
+          "word": "5A",
+          "guess": "ABHIJEET"
+        },
+        {
+          "word": "2D",
+          "guess": "PARA"
+        },
+        {
+          "word": "3D",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "BACHAO"
+        },
+        {
+          "word": "8A",
+          "guess": "GHAT"
+        },
+        {
+          "word": "4D",
+          "guess": "GERMANY"
+        },
+        {
+          "word": "2D",
+          "guess": "PARA"
+        },
+        {
+          "word": "7D",
+          "guess": "KING"
+        },
+        {
+          "word": "3D",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "BACHAO"
+        },
+        {
+          "word": "8A",
+          "guess": "GHAT"
+        },
+        {
+          "word": "4D",
+          "guess": "GERMANY"
+        },
+        {
+          "word": "1A",
+          "guess": "SPECIAL"
+        },
+        {
+          "word": "2D",
+          "guess": "PARA"
+        },
+        {
+          "word": "3D",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

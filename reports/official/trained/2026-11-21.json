@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained/2026-11-21",
+  "news_date": "2026-11-21",
+  "grid": [
+    "######S#N",
+    "TEST##A#A",
+    "##A###V#R",
+    "##BIRLA#E",
+    "##H###R#N",
+    "RYAN##K#D",
+    "#U####A#R",
+    "#A##KOREA",
+    "#N#######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "answer": "SAVARKAR",
+      "clue": "3rd All India Police Badminton Cluster 2026-27 underway at Veer ___ Sports Complex in Gujarat",
+      "topic": "sports",
+      "source": {
+        "title": "3rd All India Police Badminton Cluster 2026-27 underway at Veer Savarkar Sports Complex in Gujarat",
+        "url": "https://newsonair.gov.in/3rd-all-india-police-badminton-cluster-2026-27-underway-at-veer-savarkar-sports-complex-in-gujarat/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "NARENDRA",
+      "clue": "CM Yogi Adityanath said that Prime Minister ___ Modi launched the Skill India Mission in 2015",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Skill development and technical training key to empowering youth and driving country\u2019s progress: PM Modi",
+        "url": "https://newsonair.gov.in/skill-development-and-technical-training-key-to-empowering-youth-and-driving-countrys-progress-pm-modi/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "answer": "TEST",
+      "clue": "KL Rahul becomes first Indian opener to score ___ centuries in all SENA countries",
+      "topic": "sports",
+      "source": {
+        "title": "KL Rahul becomes first Indian opener to score Test centuries in all SENA countries",
+        "url": "https://newsonair.gov.in/kl-rahul-becomes-first-indian-opener-to-score-test-centuries-in-all-sena-countries/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 3,
+      "direction": "down",
+      "answer": "SABHA",
+      "clue": "VP Radhakrishnan expresses concern over health condition of BJP Rajya ___ MP Ramrao Sakharam Wadkute",
+      "topic": "current_affairs",
+      "source": {
+        "title": "VP Radhakrishnan expresses concern over health condition of BJP Rajya Sabha MP Ramrao Sakharam Wadkute",
+        "url": "https://newsonair.gov.in/vp-radhakrishnan-expresses-concern-over-health-condition-of-bjp-rajya-sabha-mp-ramrao-sakharam-wadkute/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 3,
+      "direction": "across",
+      "answer": "BIRLA",
+      "clue": "LS Speaker Om ___ stresses importance of women\u2019s leadership in development",
+      "topic": "current_affairs",
+      "source": {
+        "title": "LS Speaker Om Birla stresses importance of women\u2019s leadership in development",
+        "url": "https://newsonair.gov.in/ls-speaker-om-birla-stresses-importance-of-womens-leadership-in-development/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 1,
+      "direction": "across",
+      "answer": "RYAN",
+      "clue": "Directed by ___ Coogler the film features a solid star cast including Michael B.",
+      "topic": "entertainment",
+      "source": {
+        "title": "I Play Rocky Worldwide Box Office: Can It Beat The Lowest-Grossing Creed Movie Of All Time?",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1321625",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 6,
+      "col": 2,
+      "direction": "down",
+      "answer": "YUAN",
+      "clue": "21-16 victory over China\u2019s Hu Ke ___ and Lin Xiang Yi in the quarterfinals.",
+      "topic": "sports",
+      "source": {
+        "title": "Hong Kong Open: Lakshya Sen to take on Denmark\u2019s Anders Antonsen in Men\u2019s Singles\u2019 Semifinal",
+        "url": "https://newsonair.gov.in/hong-kong-open-lakshya-sen-to-take-on-denmarks-anders-antonsen-in-mens-singles-semifinal/",
+        "published_date": "2026-11-21"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 5,
+      "direction": "across",
+      "answer": "KOREA",
+      "clue": "India defeat South ___ 2-1 in Women\u2019s Asian Champions Trophy",
+      "topic": "sports",
+      "source": {
+        "title": "India defeat South Korea 2-1 in Women\u2019s Asian Champions Trophy",
+        "url": "https://newsonair.gov.in/india-defeat-south-korea-2-1-in-womens-asian-champions-trophy/",
+        "published_date": "2026-11-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "TEST"
+        },
+        {
+          "word": "4D",
+          "guess": "SABHA"
+        },
+        {
+          "word": "7D",
+          "guess": "YUAN"
+        },
+        {
+          "word": "1D",
+          "guess": "SAVARKAR"
+        },
+        {
+          "word": "5A",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "8A",
+          "guess": "KOREA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "TEST"
+        },
+        {
+          "word": "4D",
+          "guess": "SABHA"
+        },
+        {
+          "word": "1D",
+          "guess": "SAVARKAR"
+        },
+        {
+          "word": "5A",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "8A",
+          "guess": "KOREA"
+        },
+        {
+          "word": "6A",
+          "guess": "RYAN"
+        },
+        {
+          "word": "7D",
+          "guess": "YASH"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NARENDRA"
+        },
+        {
+          "word": "3A",
+          "guess": "TEST"
+        },
+        {
+          "word": "4D",
+          "guess": "SABHA"
+        },
+        {
+          "word": "1D",
+          "guess": "SAVARKAR"
+        },
+        {
+          "word": "5A",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "8A",
+          "guess": "KOREA"
+        },
+        {
+          "word": "7D",
+          "guess": "SETU"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

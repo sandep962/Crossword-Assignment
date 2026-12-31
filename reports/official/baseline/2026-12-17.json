@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline/2026-12-17",
+  "news_date": "2026-12-17",
+  "grid": [
+    "S#CHESTA#",
+    "R#O######",
+    "I#U#E##L#",
+    "NARENDRA#",
+    "A#T#G##N#",
+    "T###L##K#",
+    "H##NIKHAT",
+    "####S####",
+    "SHUBHAM##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "answer": "SRINATH",
+      "clue": "ENE Repeat Movie Review Rating: Star Cast: Vishwak Sen, ___ Maganti",
+      "topic": "entertainment",
+      "source": {
+        "title": "ENE Repeat Movie Review: Not Quite The Original, But Team Kanyarasi Still Knows How To Have Fun!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1328627",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "2A",
+      "row": 1,
+      "col": 3,
+      "direction": "across",
+      "answer": "CHESTA",
+      "clue": "while teammates ___ Yaduvanshi, Jannat, Udham Singh Raghav",
+      "topic": "sports",
+      "source": {
+        "title": "Maharashtra leads Khelo India Youth Games 2026 medal tally with 43 gold, Haryana remains second",
+        "url": "https://newsonair.gov.in/maharashtra-leads-khelo-india-youth-games-2026-medal-tally-with-43-gold-haryana-remains-second/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "answer": "COURT",
+      "clue": "Supreme ___ bans construction work in entire 100-year floodplain zone of river Ganga",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Supreme Court bans construction work in entire 100-year floodplain zone of river Ganga",
+        "url": "https://newsonair.gov.in/supreme-court-bans-construction-work-in-entire-100-year-floodplain-zone-of-river-ganga/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 5,
+      "direction": "down",
+      "answer": "ENGLISH",
+      "clue": "Not just in the original ___ version",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday India Box Office Day 1 (Early Trends): Records 4th Biggest Opening In History With An Earth-Shattering Start!",
+        "url": "https://www.koimoi.com/wp-json/wp/v2/posts/1328845",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 8,
+      "direction": "down",
+      "answer": "LANKA",
+      "clue": "Men\u2019s Cricket: India beat Sri ___ by 96 runs in second ODI in Bengaluru",
+      "topic": "sports",
+      "source": {
+        "title": "Men\u2019s Cricket: India beat Sri Lanka by 96 runs in second ODI  in Bengaluru",
+        "url": "https://newsonair.gov.in/mens-cricket-india-beat-sri-lanka-by-96-runs-in-second-odi-in-bengaluru/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "NARENDRA",
+      "clue": "Prime Minister ___ Modi met Ukrainian President Volodymyr Zelensky in Brussels today.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi meets Ukrainian President Zelensky, King Philippe of Belgium on final day of four-nation tour",
+        "url": "https://newsonair.gov.in/pm-modi-meets-ukrainian-president-zelensky-king-philippe-of-belgium-on-final-day-of-four-nation-tour/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 4,
+      "direction": "across",
+      "answer": "NIKHAT",
+      "clue": "___ Zareen off to a winning start in Elite Women\u2019s National Boxing",
+      "topic": "sports",
+      "source": {
+        "title": "Nikhat Zareen off to a winning start in Elite Women\u2019s National Boxing",
+        "url": "https://www.siasat.com/nikhat-zareen-off-to-a-winning-start-in-elite-womens-national-boxing-3602780/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "SHUBHAM",
+      "clue": "Haryana shooters ___ Chauhan, Himanshi win gold at Khelo India Youth Games",
+      "topic": "sports",
+      "source": {
+        "title": "Haryana shooters Shubham Chauhan, Himanshi win gold at Khelo India Youth Games",
+        "url": "https://newsonair.gov.in/haryana-shooters-shubham-chauhan-himanshi-win-gold-at-khelo-india-youth-games/",
+        "published_date": "2026-12-17"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "7A",
+          "guess": "SHUBHAM"
+        },
+        {
+          "word": "2A",
+          "guess": "CHESTA"
+        },
+        {
+          "word": "2D",
+          "guess": "COURT"
+        },
+        {
+          "word": "6A",
+          "guess": "NIKHAT"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "7A",
+          "guess": "SHUBHAM"
+        },
+        {
+          "word": "2D",
+          "guess": "COURT"
+        },
+        {
+          "word": "3D",
+          "guess": "ENGLISH"
+        },
+        {
+          "word": "6A",
+          "guess": "NIKHAT"
+        },
+        {
+          "word": "1D",
+          "guess": "SRINATH"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "5A",
+          "guess": "NARENDRA"
+        },
+        {
+          "word": "7A",
+          "guess": "SHUBHAM"
+        },
+        {
+          "word": "2D",
+          "guess": "COURT"
+        },
+        {
+          "word": "6A",
+          "guess": "NIKHAT"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}
